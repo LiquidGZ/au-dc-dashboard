@@ -1,25 +1,25 @@
 {
- "fetched_at": "2026-11-28T02:59:28Z",
- "added_this_run": 58,
- "total_items": 3222,
+ "fetched_at": "2026-11-29T01:44:40Z",
+ "added_this_run": 18,
+ "total_items": 3240,
  "earliest": "2019-03-18",
  "errors": [],
  "per_source": {
   "gnews-dc-au": {
-   "in_feed": 100,
-   "new": 15
+   "in_feed": 75,
+   "new": 12
   },
   "gnews-dc-au-2": {
-   "in_feed": 64,
-   "new": 29
+   "in_feed": 29,
+   "new": 2
   },
   "gnews-operators": {
-   "in_feed": 58,
-   "new": 6
+   "in_feed": 57,
+   "new": 1
   },
   "gnews-grid": {
-   "in_feed": 13,
-   "new": 2
+   "in_feed": 10,
+   "new": 0
   },
   "gnews-zh": {
    "in_feed": 0,
@@ -34,12 +34,12 @@
    "new": 0
   },
   "afr": {
-   "in_feed": 52,
-   "new": 6
+   "in_feed": 59,
+   "new": 3
   }
  },
  "by_month": {
-  "2026-11": 1535,
+  "2026-11": 1553,
   "2026-10": 1569,
   "2026-09": 53,
   "2025-07": 1,
@@ -61,6 +61,106 @@
  },
  "note": "Append-only archive. meta.news_days_to_keep controls the site's default window, not storage.",
  "items": [
+  {
+   "title": "Topic | Sharemarket | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jcmxHTnJDT2xISHBaTXhtS2UyU3FBYmE5UTVPVkVpRHgySUo1VVliSGFkdVROMlg5NlRqTjVyYkJNVXRwS3NMZUhiSWU5c05qT1FJ?oc=5",
+   "summary": "Topic | Sharemarket | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2026-11-28T23:59:16Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-11-29T01:44:40Z"
+  },
+  {
+   "title": "Topic | Regulation | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JUVJTN0lUR0Znd0MtNmNiVDliT3o3WTEtdnFvNUdGUGFJWDY0c1FsbkV5d1ZmZUJUZG1xRDZFTDRwbzUyREJJSkJBZE0yaXJ2SkE?oc=5",
+   "summary": "Topic | Regulation | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2026-11-28T21:09:42Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-11-29T01:44:40Z"
+  },
+  {
+   "title": "What Could Anthropic (ANT) Gain From Its Australia AI Hub And Cybersecurity Push? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYnFwenZ0anN3aXd4eTZDZTdIRXMtbXBVUWhOSnk1bWtjQjY0TXBSRU5USHJKQWEtaU9WMmg3NTJRVUg0cHVGU0NCRmFtQXRhalZ2c2t3Nng4Tkg5TVlSSWZnYzlwV2JsMTVDMUtWNkJ1amlHbkpGM3Q0bmR4ZDJBZjNKMmVaZ3hnVHZKNkJzNkI4WjFYd3Q0MnVKREZxSGs?oc=5",
+   "summary": "What Could Anthropic (ANT) Gain From Its Australia AI Hub And Cybersecurity Push?    Yahoo Finance",
+   "publisher": "Yahoo Finance",
+   "published": "2026-11-28T21:08:28Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-11-29T01:44:40Z"
+  },
+  {
+   "title": "$450,000 in debt a day: How long does Australia’s AI champion have left? - SMH.com.au",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa2FubXZwdHJIT09IUUl6WDl0SGllWEY1NDdJWXEtSFJmSjBaaURiM2ptU2EyeXdxbzlDS3R3VWlLajJ2VUlTVEpuRV9WWjFKeDNBNXNPQVk3TkdaX2JQMXVQZmdsUFpjSjRvT3E1RTRXN1FPejAwNGVRcldmMVJVTmxfMlNmMzdYU0U4YjJaS2F2WmJZRHhZdmk2U1k0NzhnSVJWalFUWW00aWQxME9lRXVkdE1ZVnJMb3pYTzBZRnpKQQ?oc=5",
+   "summary": "$450,000 in debt a day: How long does Australia’s AI champion have left?    SMH.com.au",
+   "publisher": "SMH.com.au",
+   "published": "2026-11-28T18:00:00Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-11-29T01:44:40Z"
+  },
+  {
+   "title": "Federal state of Vienna, Austria, publishes new data center strategy - BeBeez International",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUDRZeDVYT3AwU2o1bVpZZVd3dE9lQjFmS3ZadS14LXBhQkZpNHM0LUtIcEJYM3k3MGNURlVaN2lBUkQyajFGcE8zYkJ1c3h3QkxlcExzWGRoU194T2JUNk85WVZXMktQU2h1ckl3cFhCbFJmTG9JYTdZZ1ppWVdqbVdBSndFeHgxRkRKZC1vOHRTUV90WjljeVhMVkI?oc=5",
+   "summary": "Federal state of Vienna, Austria, publishes new data center strategy    BeBeez International",
+   "publisher": "BeBeez International",
+   "published": "2026-11-28T12:09:58Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-11-29T01:44:40Z"
+  },
+  {
+   "title": "Raised Revenue Guidance Is Altering The Investment Case For NEXTDC (ASX:NXT)? - Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZ2Rzd2JGX3NZQTdGTXlhYWg5dUZZYUowY1lSSm0wYk5Sc01NWkZGVmxPajJENXBweE9zbHg5enRfUHNveEx4UWdNSzA1TVZjaF9uakZJUkJXeDUzOXJibmV2a1ZlWndiTWd3VG43SmQ3NmhDdGt4UEgza3UycjkzMkl4aXJVbnNCQ04wZU5hSHc5NUo0OEpybnFyb1BOdE5VYUtuODdZbFNDeXc3MG1yQlpKRU5SWjVWM3FGVXprRldnelo1OWdTcHZaZ9IBywFBVV95cUxNZ2Rzd2JGX3NZQTdGTXlhYWg5dUZZYUowY1lSSm0wYk5Sc01NWkZGVmxPajJENXBweE9zbHg5enRfUHNveEx4UWdNSzA1TVZjaF9uakZJUkJXeDUzOXJibmV2a1ZlWndiTWd3VG43SmQ3NmhDdGt4UEgza3UycjkzMkl4aXJVbnNCQ04wZU5hSHc5NUo0OEpybnFyb1BOdE5VYUtuODdZbFNDeXc3MG1yQlpKRU5SWjVWM3FGVXprRldnelo1OWdTcHZaZw?oc=5",
+   "summary": "Raised Revenue Guidance Is Altering The Investment Case For NEXTDC (ASX:NXT)?    Simply Wall St",
+   "publisher": "Simply Wall St",
+   "published": "2026-11-28T10:10:22Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-11-29T01:44:40Z"
+  },
+  {
+   "title": "Australian business investment surges as data centre spending drives capital expenditure - PropNewsTime",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQd2ZQZ292aHNTaTBFLWNWYUdaM2tWTWJMaXhjTV9MRWtyWmlOTHJ5bGdTNkE2SEUtSGFwelFyQkM4TGxZY0pmemxWMko3cjcwOEVoUGZnbmdPUDRjQ2tyUUtjQlVaa0g4QzJVeG43T2FXeXR4a0NERlctUDh4bWNaRnV3SFNweGlGdnA3alJDR2I2LTFldDdJNFZkYnBEWm5uWGlNbk9lWld0VF9KeHZEOXc1SWhiZjBIR3hGRU5hRnRwcGRoM3RZdURJZU93NnhRWjdoZl91QQ?oc=5",
+   "summary": "Australian business investment surges as data centre spending drives capital expenditure    PropNewsTime",
+   "publisher": "PropNewsTime",
+   "published": "2026-11-28T09:04:04Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-11-29T01:44:40Z"
+  },
+  {
+   "title": "Anthropic Queensland Data Centre Gets Environmental Nod - Mingtiandi",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdGFlU0VLNVJ2blNaVXRZaHl0RkhmZVRpa0QtUTJtVm9nbTNHX1ZJei1NZDBiQXh0eVVGbk1vN1R3N1VKdXN2WU5UOWJrUm95VkJUYzJTaHR6eVZyWHpnUTJNS09jbG9LTzEtMDFEenJWbVhNcUhUNDFxdzFEZVUzeTdFX1hkb3p2LXB4cmVYcm1TX1hXSlFtVl91NEZZSlNneE0wOWZkSmdtWnJT?oc=5",
+   "summary": "Anthropic Queensland Data Centre Gets Environmental Nod    Mingtiandi",
+   "publisher": "Mingtiandi",
+   "published": "2026-11-28T03:39:40Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "QLD"
+   ],
+   "first_seen": "2026-11-29T01:44:40Z"
+  },
   {
    "title": "‘Pollution bomb’: Climate questions over $32bn data centre - Toowoomba Chronicle",
    "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQN3NYM2ZoWmJHY2hEWjRzT0t5Rlp1UjBiX2FCN2VjSVBCaW94eGs1WDVpd0pmbFZncGlxVFFXY3dBSE5QOGpGYjZFTTg4MDgwY3U3X2hBaEFmcEtHbVFCMzJmTWMya294RFBuYUFyUElKTkotRWkwRmw1S1o5TFdkMG5HVTJ3aThsTXJBVUh5YmNYdFRVZDhOWnZBLWRfRmJDYTdNcldoWGZlZWVWWDBZVUFFbDlza1RBSHNqaWdPUWFSMm9LbUN3b2JPbzd6bTU5OG93YXF4NFpFWW1OZGp4VlB2MWVSa19lSkEtdkozQVZZOUpmOWZzTDRpb0dYT3hRRmJ3ODRHelhMR0h5SGc4ZW5mcFlVN3VDc1ZN?oc=5",
@@ -444,6 +544,18 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-11-27T03:21:34Z"
+  },
+  {
+   "title": "Commonwealth Bank of Australia : Data centre boom drives biggest jump in business investment in 15 years - www.marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbFA4NFhmVW1uY2NqeTZ6QzRLRy1mT0pqQ1hKcGlRQ3NJWWNPOGRHMG9TelRaZEdFYlRkcVBmazBfSG5yS2p5Vm9RNTJSVTVlUTk3SGk5S01valIyQ0JsODNPS2UwcnBDYzlwREFmcURrZS1xUHBWQjRTd1d4YWREby1IeEl4RHVxVjMzTGlOSEEtMzlkS1VZQk5teFh5U2hDdURmeElkeXVGdHBGNllQNjRkYXIyZm9LZUlEQlVLTlF1ZFdtdHFaSGNKTHFJbnlEeWlrbkI1SE41S2RBbVV2WGlXQkdnQQ?oc=5",
+   "summary": "Commonwealth Bank of Australia : Data centre boom drives biggest jump in business investment in 15 years    www.marketscreener.com",
+   "publisher": "www.marketscreener.com",
+   "published": "2026-11-27T02:31:03Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-11-29T01:44:40Z"
   },
   {
    "title": "The data centre black hole that could swallow Labor’s gas reservation policy - Renew Economy",
@@ -954,6 +1066,20 @@
    "first_seen": "2026-11-27T03:21:34Z"
   },
   {
+   "title": "X2M Connect signs 10MW Queensland data centre deal - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcmlOM1FVVTlBcFZydE4zS0N3MDk5bGU5cUVYWVQzbk1lcnF5bEFwYV9aX0tpVERPRHhNSjlWM29OeFZ0bjk4UVpkak1hbF9CVHZ2Qjhmel9yQjhMaWJ1d0VlR3lldUVZT19CZjNYb2FxalZ5enJkNmJyV1ppa21KX1FNcEsta0FxMjR1TUtucU5pelpUZEFId2NialRSUjFPWW5mZThqbV9VMnU4Ty1peVFRZ0k4VTBj?oc=5",
+   "summary": "X2M Connect signs 10MW Queensland data centre deal    grafa.com",
+   "publisher": "grafa.com",
+   "published": "2026-11-26T05:04:36Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "QLD"
+   ],
+   "first_seen": "2026-11-29T01:44:40Z"
+  },
+  {
    "title": "Australia's business investment jumps 12.2% on a data centre buying spree - MLQ.ai",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlpzb0dWRjU5TmZKQkVrUF9DRzYzY2Fhd3d3bjEzSHdYd3RLODVjLTliZHVXNVcydTZiT3E0NGYzUGNtaHdZQlRjal9qR3V6ZHpRTzJ4WFBFVU9ocWdJVXhtbmhJM2V6TU9nV1FaX2VlaHJ1Q0duRnlvT1gycHhVYzc5ZEFsNkFhREE4RW51UlUyeW5kZUE?oc=5",
    "summary": "Australia's business investment jumps 12.2% on a data centre buying spree    MLQ.ai",
@@ -1000,6 +1126,18 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-11-27T03:21:34Z"
+  },
+  {
+   "title": "Australian dollar finds support in data centre boom, kiwi edges away from 17-year low - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc195T2pGS0hUVldpWERyUzUtUllwbUdtNk0tVWhIMWlqaWdJdHh0WGxqb0pCVTVJUjVKdmpvYjdsVlQxbGtEUTFiM2lWWDQ4c3dVcmdZaFZESGFGM2pXQW5fWHVQMEU5V2g3UThHRU1adTgtbUFabkZzLW1PNnVrazVhM0w4RkJLOExqbDMxNEFRN1R3TnNxeUxaZk5TaVBnRjRndy1veWg5UjJfcUxkTk43bGQ0UVBWVzNCRUR2V09QNkU0aGpFbndpcUlhZlVTYkpR?oc=5",
+   "summary": "Australian dollar finds support in data centre boom, kiwi edges away from 17-year low    marketscreener.com",
+   "publisher": "marketscreener.com",
+   "published": "2026-11-26T04:05:14Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-11-29T01:44:40Z"
   },
   {
    "title": "Australia Capex Surges 12.2% in Q3 2026 on Data Centre Equipment Spending - News and Statistics - IndexBox",
@@ -1088,6 +1226,18 @@
    "first_seen": "2026-11-26T03:17:02Z"
   },
   {
+   "title": "Flight Centre probes data breach of third-party booking system - iTnews",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR2Vaa0FOZTQtNGQwMUtReWN0X0dvMU9mNTVEZ3UtQmpESWFmQWZHVDNDVGpLWHFjZmFKcHFmdm5GNnVRbTBxdWhYR2g1NG1RZDROYTFVSWZuR2d1c0xRalNaTHpYYnVNOG9qN2lOVnQxM25qd2poX29EcWFZOVpLNUxfejlJdTRWLU1JbXc2bU1wWkpZU3d1R3BaNkxScmNPaUE?oc=5",
+   "summary": "Flight Centre probes data breach of third-party booking system    iTnews",
+   "publisher": "iTnews",
+   "published": "2026-11-26T02:51:00Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-11-29T01:44:40Z"
+  },
+  {
    "title": "Australia Capex Jumps 12.2% on Data Centers, Most Since 2011 - FourWeekMBA",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZEUyQlBQVWtTX0xlOElkVmVHQzFFSUJpcjVOemtqakYwdUpJbV9Cd1RyRldYR2cxNVVLUmVXU3N1MkdpNXlHS3pYcEsxSmxIS1ZvRmZuOVlQSUJCQ3ZRNDQyY1FQeTFnVkZ6X1VRenlzZnFmVkh0MnRLd0hwVy1KS0lKZnBndVFBSFZRV2ppSQ?oc=5",
    "summary": "Australia Capex Jumps 12.2% on Data Centers, Most Since 2011    FourWeekMBA",
@@ -1110,6 +1260,20 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-11-27T03:21:34Z"
+  },
+  {
+   "title": "National EPA Clears Western Downs Data Centre - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV3QxQzFhRWVMbUl2NUpYdFJjZEtPWnU3ZTMxSlpVUUExVmlrTm9ha25PVk9wUHVBVGp0Zldkb2g1QWlEOXdEa2M0LThsQ0JaYnJnOXA2Q0ZRQVBRcUh2RUhnbzVjN0QwTUdZcEgzdS1nSjRmWUNYT2tWWWFYeTdhWEhOalRQdUQtcGc?oc=5",
+   "summary": "National EPA Clears Western Downs Data Centre    Wisevoter",
+   "publisher": "Wisevoter",
+   "published": "2026-11-26T02:33:19Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "QLD"
+   ],
+   "first_seen": "2026-11-29T01:44:40Z"
   },
   {
    "title": "Data centre rush drives biggest rise in Australian business investment since mining boom - CNA",
@@ -1158,6 +1322,30 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-11-26T03:17:02Z"
+  },
+  {
+   "title": "Australian business capex rises 12.2% in September quarter - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQellBTVFpaW4wQnZkOVc3OTdxX0EydFhjMDRnM29RQkc0RVRMMlQ5eEJpX3gwQjgzMl9wTlZDRG9YOFhDZzBRVkl2cHh5OTJPc0dneDVNQ29KNE9fNFpwdjZJLTdCVXdLNkExY0tQY1Y4Snk0emMwZjE5cXY5VUZBaHJTZEpuUzVoY2huOHFjZ2xFd1d6MG56aA?oc=5",
+   "summary": "Australian business capex rises 12.2% in September quarter    grafa.com",
+   "publisher": "grafa.com",
+   "published": "2026-11-26T01:39:26Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-11-29T01:44:40Z"
+  },
+  {
+   "title": "Australia Capex Surges 12.2%, Biggest Rise Since 2011 as Data-Centre Investment Booms - Action Forex",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPOXM3aTgtZjY4MU9PT2VlLXItYi1ka3lOcElIR1NpZE1iREkxOWlidkZRTkktV056TnJseUtrWGdkM1h6REpaM1NJM0FSdnlZd1dnM0VieGtQeFpubFA4aE1pUTZUb0JSM19ZQmV4YWdDeEp1UWx5SXRucGFYQ3V0bEZObzZVMlpMX3QydzhFZnFiRVJUdE1JZUFvRGFIZ1pwaW9RaWdFOXdScTBHRjZJSmpLVUc3cnZSMTIyeEtyU0RDczZBcXd4T2RMRm50QQ?oc=5",
+   "summary": "Australia Capex Surges 12.2%, Biggest Rise Since 2011 as Data-Centre Investment Booms    Action Forex",
+   "publisher": "Action Forex",
+   "published": "2026-11-26T01:33:19Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-11-29T01:44:40Z"
   },
   {
    "title": "Billions in Data Center Deals Grind to Halt After AI Chip Curbs - Bloomberg.com",
@@ -1246,6 +1434,18 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-11-26T03:17:02Z"
+  },
+  {
+   "title": "Australia Q3 business investment booms on data centre bonanza - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdXN2ZE56S19fRzJPZ3cybU5SU0I1cVJmbDBOUTM0b09zVURPWjdoR050ZGp3THQ3dm9XWnRaTEJZaUVkYVl4TlZCVWZkaXU5WDBpdXJJS3o0cnpTY0l5NGRwQVZSa1F2b3M3MEFuWW5FelYzaUFCcURXaE9NUmhOWnZGRTY4azcwZW11YURHNXBIcExIN2JPSjI0X0toQkNBaV9QeG80b19VUXk1dGtQVFBvT2wxOUhDWk9XbGhYUS0xcVdyVm1wNlQ5VQ?oc=5",
+   "summary": "Australia Q3 business investment booms on data centre bonanza    TradingView",
+   "publisher": "TradingView",
+   "published": "2026-11-26T00:43:00Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-11-29T01:44:40Z"
   },
   {
    "title": "Data Centre Investment Drives Australian Capital Spending - Mirage News",
@@ -2256,6 +2456,18 @@
    "first_seen": "2026-11-26T03:17:02Z"
   },
   {
+   "title": "Hunter Horizon Park data centre pairs 300MW with a battery - Certified Strategic",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUG5kaFQtcGdPTjVJVEdFcGl6LU5jckVnNDN0TWp5Y0FhMzNCVy1qcElJb2J6ZUtGWS11MGNfVkdRbVl5WmY3bkdLczhCamg5S2hhb01QelJrYXVGejdCTFU4SDR2SjE3SmZVX28xUDA2RjFqRW1jZ3lyQ1JZalpCQ3pEX2J2ZmVibEFn?oc=5",
+   "summary": "Hunter Horizon Park data centre pairs 300MW with a battery    Certified Strategic",
+   "publisher": "Certified Strategic",
+   "published": "2026-11-24T05:59:15Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-11-29T01:44:40Z"
+  },
+  {
    "title": "Tasmea Shares Rally Nearly 9% as Industrial Services Stock Rebounds With Broad ASX Rally After Pullback - International Business Times Australia",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zcWlUVWhXMnRUSVdvd19WY2VSVGt6UmxyOThBQzRqMjJQQnl6aGtQUmw4MF9DbHRZOWR2d2dxaGxBSzJlNHhBR29WM3liVUVUT3diY0c1V1FWcndhLVFHZy03bkQtT0FlQ0lYQWxfZ1VYUXB0?oc=5",
    "summary": "Tasmea Shares Rally Nearly 9% as Industrial Services Stock Rebounds With Broad ASX Rally After Pullback    International Business Times Australia",
@@ -2604,6 +2816,18 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-11-24T05:03:30Z"
+  },
+  {
+   "title": "Former teal MP Zoe Daniel shadow launches another Goldstein tilt against Tim WIlson - AFR",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQclpEUVAzQ3dtejM5Q0tTcWtnMDlLalR0YUwyWmkybVJhbVpxYmNBT01QRXFlQVA5VURKa1I1eWF5VFVDaTBGbGQtWFc2Ni13N0xUOXZidWlFdjNCbXZKbFZleUl0R1NBQmN3T0V1d0lkTHVKMnBsSkNGTGttdlJhSzhzZFJUSTlxSl9JcXFvbzFBRXM0Vms0b1Q0MXFfZw?oc=5",
+   "summary": "Former teal MP Zoe Daniel shadow launches another Goldstein tilt against Tim WIlson    AFR",
+   "publisher": "AFR",
+   "published": "2026-11-23T18:00:00Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-11-29T01:44:40Z"
   },
   {
    "title": "Applied Digital lands $5.4 billion AI lease: now comes the hard part - Invezz",
