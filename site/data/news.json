@@ -1,25 +1,25 @@
 {
- "fetched_at": "2026-12-04T10:28:21Z",
- "added_this_run": 73,
- "total_items": 3651,
+ "fetched_at": "2026-12-05T02:43:06Z",
+ "added_this_run": 28,
+ "total_items": 3679,
  "earliest": "2019-03-18",
  "errors": [],
  "per_source": {
   "gnews-dc-au": {
-   "in_feed": 85,
-   "new": 23
+   "in_feed": 100,
+   "new": 7
   },
   "gnews-dc-au-2": {
-   "in_feed": 57,
-   "new": 22
+   "in_feed": 58,
+   "new": 11
   },
   "gnews-operators": {
-   "in_feed": 76,
-   "new": 18
+   "in_feed": 82,
+   "new": 7
   },
   "gnews-grid": {
-   "in_feed": 12,
-   "new": 0
+   "in_feed": 15,
+   "new": 1
   },
   "gnews-zh": {
    "in_feed": 0,
@@ -34,13 +34,13 @@
    "new": 0
   },
   "afr": {
-   "in_feed": 76,
-   "new": 10
+   "in_feed": 65,
+   "new": 2
   }
  },
  "by_month": {
-  "2026-12": 224,
-  "2026-11": 1702,
+  "2026-12": 250,
+  "2026-11": 1703,
   "2026-10": 1569,
   "2026-09": 53,
   "2025-07": 1,
@@ -54,6 +54,7 @@
   "2020-11": 4,
   "2020-10": 69,
   "2020-07": 1,
+  "2019-09": 1,
   "2019-08": 1,
   "2019-07": 3,
   "2019-06": 2,
@@ -63,6 +64,183 @@
  },
  "note": "Append-only archive. meta.news_days_to_keep controls the site's default window, not storage.",
  "items": [
+  {
+   "title": "Topic | Succession planning | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1WEFVdTRISzl4azZCMlpzQjNYT3FYM3dtYzZDRkcxV3c3UVZQZEhKb29FbE1EN19rWVJPZFAxSFV4cjRNODVFalpCdVJ4b3BpNVZOeklremp0Z0pBN184?oc=5",
+   "summary": "Topic | Succession planning | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-05T01:04:23Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-05T02:43:06Z"
+  },
+  {
+   "title": "Urban Digest Weekly: 70 NSW SSD Updates – 30 November –4 December 2026 - Urban Digest",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaUx6ZFBXUHFFX1F4MHFROVltZl9FQi01anBvVi1mSnJmbmJWX3Zud3NCQlBDNU1Odmp6enlxQW4xaTlCMm5aYnFwVWZwTEdZMDFZR1JNMEo3b1hQMVQtRGNxMmRQWVJaLXREbkxOWHpGdnNLX0c0Z0NsRWZIS0haMUZMNkhzRmNHTm9LOXlOVmM3VHBIVS1xTTVR?oc=5",
+   "summary": "Urban Digest Weekly: 70 NSW SSD Updates – 30 November –4 December 2026    Urban Digest",
+   "publisher": "Urban Digest",
+   "published": "2026-12-05T00:33:45Z",
+   "source_id": "gnews-grid",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "NSW"
+   ],
+   "first_seen": "2026-12-05T02:43:06Z"
+  },
+  {
+   "title": "25,000 oppose a $32b Queensland data centre. Most don’t live there - AFR",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQckdodHhKUFJDQnVVcU1DZHR6RkR5bXVla193QWV5dGVMVVdGSjFxRVdvRjlFQVZDM2Vmd2NXS21jdXZpWEtSWGVZM044U001WC1wNDM4UGtvOVhWY21OZ3VCclA5OV93Y1VNWGdLaWVub2hYdHBEZkZGVWJWODF3QUMxMEpob3pWeUN0bVFKOXZ4YlU3NVFYdTBCbjJqY1FnNnU3SlgxYWQ1TFhQNG5Scw?oc=5",
+   "summary": "25,000 oppose a $32b Queensland data centre. Most don’t live there    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-04T18:00:00Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "QLD"
+   ],
+   "first_seen": "2026-12-05T02:43:06Z"
+  },
+  {
+   "title": "Why SpaceX stock is falling 5% despite fresh Bernstein backing? - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd3pGd3hRX0t2NUdDSUtDQk5qV3h4MGxyV3Q1SGZBRkkzRXdLU0J3YUdDZVNnZDNaWFQycDk1QU0yMmgwWUh4TlVRY0hhT21SZXotX1JUTnI4bmR4YklSc3B4c0RpRExSRHQ3Ti04S0didEdxQ3pDRThjaDBCRFBRSFhJc2pPOGN6MWRsdkZNa0J6Z2hDV1BLbDliVDZEWGxTV3lXbGc4YngwN2s?oc=5",
+   "summary": "Why SpaceX stock is falling 5% despite fresh Bernstein backing?    Invezz",
+   "publisher": "Invezz",
+   "published": "2026-12-04T17:47:45Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-05T02:43:06Z"
+  },
+  {
+   "title": "Letter: We should slow data center construction - Post and Courier",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMkFpdkdxNVpiM1VaWlRTOGdMRUxHSENIdHU0Z1dGUzVsb0hZTWpWQzBWaXdJLS14cHloMktPMEJNanpLME4tcGhyVC1RYVpVSmRzSlJGdGlvSjZLdlB3dGJxTVVjLUVHRFdwYlZuR1daNk53Rms4Wi05VC1MX3RWTGxkVlB3TW9zVUJxWWhOeWRxTE1qckdVWGdiSUVlR1BlU0RlRDQ2QVpVSkl4LWFpUXJVclpFaHl0SGJPbl8weTh4RF9HV0xzZjNvTTZjUXFHOWhFTDkwSUtjdDBoWFRsUVFGWFhOUlNVYkwxVTJR?oc=5",
+   "summary": "Letter: We should slow data center construction    Post and Courier",
+   "publisher": "Post and Courier",
+   "published": "2026-12-04T14:26:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-05T02:43:06Z"
+  },
+  {
+   "title": "Oracle stock is going down today: here’s why OpenAI is to blame - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVXdFUkk2SzI0NGhhNkxrRjR0bmpMQWRyOXFFVXNOVkpYclhjVUI5THBxS1pUaGNQZjNYVU5QZWlWMzJxY1ZXcTh1bU5Nc2p4SHdBMjc3eEFDQVk3Sjgzc19EamhmTF9PeHNtN2lsQ3RxMjl0WDN3WkJxZElaZE1zRTd1QldnRnpxeVpJbWdFZzM3TDY1OFZLdUVqX3diY0QwYnc?oc=5",
+   "summary": "Oracle stock is going down today: here’s why OpenAI is to blame    Invezz",
+   "publisher": "Invezz",
+   "published": "2026-12-04T13:53:53Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [
+    "Oracle"
+   ],
+   "states": [],
+   "first_seen": "2026-12-05T02:43:06Z"
+  },
+  {
+   "title": "Vocus-occupied data center in Sydney sold to Australian real estate investor - Data Center Dynamics",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdmpPelRDOFZuTnByaGVfeHFNOTEyMkxsYl9SR2otc00yS1lwNW5fY0hCWG9qV1FCajZkQUVhcFEwMXEzdmRhNEZ5VW5PYUYxZDBTNEw1QUg5c2djQXg0SU4zVGR0SWtUNHFYd3U4bTI5Yi1CWWZyRE9vNENPZ25PQnM3bV82T1Z6UnVUZHZSMTlFUjNYUUVCbmhMRVN5aU5PbUpMRGpObGNXRVNEbVM2SmFQRmVaU3FiN2RpRg?oc=5",
+   "summary": "Vocus-occupied data center in Sydney sold to Australian real estate investor    Data Center Dynamics",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-12-04T13:02:21Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [
+    "Vocus"
+   ],
+   "states": [
+    "NSW"
+   ],
+   "first_seen": "2026-12-05T02:43:06Z"
+  },
+  {
+   "title": "AirTrunk Plans $20 Billion Japan Expansion With 900 MW of Capacity - www.tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PUHVOTWhSQ1BvUk1jQjRkQnBsaXJTdkFEQW9Hak0zNmhmTGtfUW9nWVZPX1ZVTXBTeDVzOVNuV2htNkdmb1piWW0wRkc2akYwOE9OZF84TlBBWDg?oc=5",
+   "summary": "AirTrunk Plans $20 Billion Japan Expansion With 900 MW of Capacity    www.tokenpost.com",
+   "publisher": "www.tokenpost.com",
+   "published": "2026-12-04T11:54:44Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "AirTrunk"
+   ],
+   "states": [],
+   "first_seen": "2026-12-05T02:43:06Z"
+  },
+  {
+   "title": "AirTrunk to invest $20bn adding 900MW of data center capacity in Japan - Data Center Dynamics",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbDJGYVpoUkxwNDgyalRXQWNmLW1EVDhWLUZ4ci1DYzZtNWZESXpyYUswMk8xS2RRMWhlbEo0LWJ5VEdBNXJOVzhpUjR4LTk0QUFZMk9KSWIxQk1MVHp6eUhkRFh1UkZrY25KdmpMeHZIdHlmODAtM29jV1JLWUV0M2I5RU05N0prQlllelRWclVQVnZzaWJGZHJRUXVyaEJTbmZUV3RpWUV3WEV4dVZhbHRhMA?oc=5",
+   "summary": "AirTrunk to invest $20bn adding 900MW of data center capacity in Japan    Data Center Dynamics",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-12-04T11:47:35Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "AirTrunk"
+   ],
+   "states": [],
+   "first_seen": "2026-12-05T02:43:06Z"
+  },
+  {
+   "title": "Blackstone stock: AirTrunk plans USD 20 billion Japan expansion - AD HOC NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTXpFMVFiUF92YjR3NWowUkYyQlFNaEx6UGkzU1RZbFFSdEg3ZnBGOUNpbzVJT05oNkFwY1dGR3U2bXdkQkZRdzFPSGlsTmY4Q2ptMDdDSHNyclBQQ01xVnJGSUJlVnBieHFUNmJ0QldlcHAxSEtWY3pQUjh5Sk5EOTYyWm0ydFI4ZGFTcXJqbVRyX0hRaDdwOTJCbWs2bTlmbm9lQmlHQnhkTjJUQ0FXbHl2RkVtcnloeTBNbHZsYUlUd3M?oc=5",
+   "summary": "Blackstone stock: AirTrunk plans USD 20 billion Japan expansion    AD HOC NEWS",
+   "publisher": "AD HOC NEWS",
+   "published": "2026-12-04T11:44:55Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "AirTrunk",
+    "Blackstone"
+   ],
+   "states": [],
+   "first_seen": "2026-12-05T02:43:06Z"
+  },
+  {
+   "title": "Bipartisan coalition for clearer data centre planning rules - WAMN News",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY3dZWmlHNXRITXFDejRoT1NreDBQMmllbmNNZTJDeU53Wmw4SElWUzFDV2pjRGR3ZUtuNkcxRndPRzk5WVhUWXZZQmJrTlpMdXNMalFMM3hrS3U2ZlF2UVh2SE5scnl2VVBlOUI4NmZKNFptTS05MDZyTEtaZ2dkUG5OWEVzMHZFOWdxVtIBkgFBVV95cUxNVTI5SEtNbjdZTHFJWEpCV3c0UHY2ekdxVDR1eDZvb2dWUUlqTDRhNURlWFh1d2Rvd240Nmc4OTFtaUo3eVJ3R2hrMkVhOWtKb1VWZF9VN3YxRjZ3dnNZQV9IX25WNXZmRm03TTV0V2NsdDQzemNGZWlzbTY4T2tsV296OTFOUlE5Ulo4bTN3TWNTZw?oc=5",
+   "summary": "Bipartisan coalition for clearer data centre planning rules    WAMN News",
+   "publisher": "WAMN News",
+   "published": "2026-12-04T11:42:47Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-05T02:43:06Z"
+  },
+  {
+   "title": "AirTrunk To Invest $20B In Japan AI Data Centers By 2029 - Forbes Middle East",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNX2RXZnZyVGVfdU45Slk4ekRBa2NYVVVnWlpfMGhXVmFLSzZKdnJZNkkwc2pVWFhNZkpIVG5rbHEzSHdnNTdlMnVRVVlNeXpMdW9DbjNDLWNDc3pyb1hBVG9CYTI0Z2ZtVnJrZzAtMFFTOUlyZkgwVndRN1F4OEkwWEs0b0lnNm5TZGExOE1wOGJsSEV5MUhubE1iaHlhTlp3VWppQXlUcmdFZkFNaG9rWUdmZDRPb2dlUmY2OTVhaFFOaDFjdk5Yd19FeFVQdlk3TUFBOFpQMjhuYXBHQ0FEX0t4cHE?oc=5",
+   "summary": "AirTrunk To Invest $20B In Japan AI Data Centers By 2029    Forbes Middle East",
+   "publisher": "Forbes Middle East",
+   "published": "2026-12-04T11:10:25Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [
+    "AirTrunk"
+   ],
+   "states": [],
+   "first_seen": "2026-12-05T02:43:06Z"
+  },
+  {
+   "title": "Inside AirTrunk's US$20bn Investment for Japan Data Centres - Data Centre Magazine",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZGlQTHR2QU4tNWRCRTlRZlRXZGpObzhTbnk4UWtNdzdVb3NWMDhhYzM2ZFNpd2VLN3MxWWdSVElFY0VEaXJUX2Q3MDZQbnR2RGJsNG56TnR6Z2luelFxNk5GTEVWaG9VTGVSdUFwa2IxdE1MaThBeC1BVnhZTjF3RXg0YjZXb2thZ2hib19USlB5djZWWWF6NFBnc1VJa0dKd2tON2trOVpqOHM2aFNj?oc=5",
+   "summary": "Inside AirTrunk's US$20bn Investment for Japan Data Centres    Data Centre Magazine",
+   "publisher": "Data Centre Magazine",
+   "published": "2026-12-04T10:27:24Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "AirTrunk"
+   ],
+   "states": [],
+   "first_seen": "2026-12-05T02:43:06Z"
+  },
   {
    "title": "Goodman Group (ASX:GMG): How Is Its Data Centre Pipeline Taking Shape? - Kalkine",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbGJzQWNpTGgzYkUyUUZOc2EybDBEYXZtaHVTZjZ4aWVlX0plUTB2dEdjcmVPVjduTlA0c25uNjY1bmtqcHFQSG1CLWR4ZzlxU05DNXdRaWtuc1lWSUpnS0FYR2VnRzVPR295WlR5U3pkMDR5Q3RBOE00emxzRkctUk1kQWI5ZzZmSmkxbjhOREgtVWpiSXZTQkpldFZMV2h5VmZMVEN0enY?oc=5",
@@ -76,6 +254,20 @@
    ],
    "states": [],
    "first_seen": "2026-12-04T10:28:21Z"
+  },
+  {
+   "title": "DigiCo Infrastructure REIT (ASX:DGT): When Will Contracted Data Centre Capacity Begin Generating Income? - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNblRNNS1zcy00MFFYbjFLOTQ4SW5DNFQ1dFYyZTI2WmpGRGxDeG1KajVGcWQ0a0dKa3FILW5KdU5mUDZ0SFN2dmFnbGc1RVZJNHk4NmNUelRNcWJQaVNmSjFuWlh1OHYxZ3FDTTluOVNQOE9sQ1VQbGQxUUZPY1Y1OVNEek9XSjNiamlVYmlWd3RQZmN5ekhjZnFwWkZhX19TY1NPcWoxMmJWSXlaNEdIVHI1YWJtcTluQmdqRFlFQVJuaVQyNWZKTnI2MXVUTVFVYWxhdXZR?oc=5",
+   "summary": "DigiCo Infrastructure REIT (ASX:DGT): When Will Contracted Data Centre Capacity Begin Generating Income?    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-04T10:11:00Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [
+    "DigiCo Infrastructure REIT"
+   ],
+   "states": [],
+   "first_seen": "2026-12-05T02:43:06Z"
   },
   {
    "title": "AirTrunk to Invest ¥3 Trillion in Japan, Adding 900 Megawatts of Data Center Capacity on AI Demand - BigGo Finance",
@@ -345,6 +537,20 @@
    "first_seen": "2026-12-04T10:28:21Z"
   },
   {
+   "title": "Billionaire Robin Khuda’s AirTrunk to spend $30.4 billion on data centres in Japan - Forbes Australia",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZlNrVUlTSGQ3TXBEWTU2V1VyeDJuaS1nMEE1VTJEam5ObWI0Q0x5SVFybngxZGFvODNlSmtpVlZfOFNBSjM3STc3NzM1aURVQ1NBTDVWbGUyWXRNdFM3QzhUMWt3ZzQ0cUZUNUktRzQtSDMwNUE0amhjcGhVSENCMmhRb0tiRWoyZVJRa0lKOU8xRzVDRkJRTVlpa3JwYWJvS3hMMjZn?oc=5",
+   "summary": "Billionaire Robin Khuda’s AirTrunk to spend $30.4 billion on data centres in Japan    Forbes Australia",
+   "publisher": "Forbes Australia",
+   "published": "2026-12-04T04:47:37Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "AirTrunk"
+   ],
+   "states": [],
+   "first_seen": "2026-12-05T02:43:06Z"
+  },
+  {
    "title": "AirTrunk plans US$ 20 billion investment in Japan data center expansion - W.Media",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVksxY0ZUNlFuLTlfTlBqVHBRbjE2SHdDYzduTnFKYkJVdVhaaVBsTG5kQWlkZVd2UFpCdzVHcUFWY3BhNDNfSVdLWkhteFM2NmZ3cHMyRkFrZ0lNQmtLYURMeUI5UzBocTlpcUx2bTNIWmxLTDhOQ3pmSnhnbWZzQ21QV0t4SzVFeGZNLTR4X0I?oc=5",
    "summary": "AirTrunk plans US$ 20 billion investment in Japan data center expansion    W.Media",
@@ -385,6 +591,18 @@
    "first_seen": "2026-12-04T10:28:21Z"
   },
   {
+   "title": "Tech Bytes: Australia accelerates fibre broadband rollout with A$690 million apartment upgrade programme - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVHRZRmFGemZRLWVqdEJvZmM1QnRyV0FTelp3dDJweGd4cmd4WmkyX3FuU1RobHpMVEItV3NVTkdibGNmb1hlaVZyd1k5cG80amJheThGaE5TRnZCcFRfZkFKTFE3WndnU0dZa2Q4UkhYU3l0MDRkd096bS04QWJKRE5YcmVLYzFYZmptTEtTbWo?oc=5",
+   "summary": "Tech Bytes: Australia accelerates fibre broadband rollout with A$690 million apartment upgrade programme    Yahoo Finance Australia",
+   "publisher": "Yahoo Finance Australia",
+   "published": "2026-12-04T04:00:00Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-05T02:43:06Z"
+  },
+  {
    "title": "AirTrunk plans $30B Japan data centre expansion - grafa.com",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRWFIVUJnNVduc21EZlFoTnhfWjZtTXdJeWMxMGUtNlNzdVZPQ3JKTGI4OHMwSjFaampIT05RVWdoclI1akJHMzJNeE8xYVdzMzBjNG9kb1pOVXJIeWdxVEp1SFZkR2dEczhPWm16VHVsaDlqQWt6dXY3ekx6cThDYW1pelVEUQ?oc=5",
    "summary": "AirTrunk plans $30B Japan data centre expansion    grafa.com",
@@ -423,6 +641,20 @@
    ],
    "states": [],
    "first_seen": "2026-12-04T10:28:21Z"
+  },
+  {
+   "title": "AirTrunk plans about US$20 billion for Japan data centre build-out - The Business Times",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSmxjVmhrSGg5Vi15a1lZMWo5LXZJVW9QU1p2UHVpaTVFR2JwT1o3X0djaU91SzN1RWdQS21YdDdkNFJiYldxQkZ3WFNLc1N6TWVHNUJrblRnT21XMWZQLVlWTDFmYWRpaWo4cF9jNDJjbVdFUURKamM3d2g3RllPSzI1NFh0aW10MXk5aWZYRTRldWVQcVFHSmZYYWdocy11T2hiRENHZEVVUGY3?oc=5",
+   "summary": "AirTrunk plans about US$20 billion for Japan data centre build-out    The Business Times",
+   "publisher": "The Business Times",
+   "published": "2026-12-04T03:42:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "AirTrunk"
+   ],
+   "states": [],
+   "first_seen": "2026-12-05T02:43:06Z"
   },
   {
    "title": "Western Australia panel rejects CDC data centre over scale and grid pressure - ET Datacenters",
@@ -582,6 +814,20 @@
    "first_seen": "2026-12-04T10:28:21Z"
   },
   {
+   "title": "WA panel rejects CDC's A$337m Hazelmere data centre - Certified Strategic",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZHhVZFRIbnpSNGdPeHQwOFFaVTRSVVEwU3hfX1RCYWhzdHZiTWZFUmFxNXVjVkExMkFhOXpvTkE2WVNNTDB4S2tjbTBVUkthREM3ZVo1cG5yWld3RS1tSXJDYnVxQlRPY25ZNFBPYjNJc0RPa2JFSHdlRkxFRFFVTnF2UVUxZw?oc=5",
+   "summary": "WA panel rejects CDC's A$337m Hazelmere data centre    Certified Strategic",
+   "publisher": "Certified Strategic",
+   "published": "2026-12-04T00:45:29Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "WA"
+   ],
+   "first_seen": "2026-12-05T02:43:06Z"
+  },
+  {
    "title": "Company | NFLX | Netflix News, Analysis, Announcements and Results | Australian Financial Review - AFR",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VRHdsN2RLbWZud0R5VF9keTh3UzVyV3FyU3RQUXBmYnRSTGU1Yzl1RmZoRTlMM2ZwdGJCMG16dXNWMkZQUHhsWC1EdFJlUzFV?oc=5",
    "summary": "Company | NFLX | Netflix News, Analysis, Announcements and Results | Australian Financial Review    AFR",
@@ -696,6 +942,20 @@
     "NSW"
    ],
    "first_seen": "2026-12-04T10:28:21Z"
+  },
+  {
+   "title": "AirTrunk Pledges ¥3T for Japan Data Centers - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUnRhTlJvWWp1OE9OQjF3N3hHX05SemM2Um5jemwzbk4yWFF0VTFKRHQ4bTAwY1pEcUhTT3RCaW5MWUoydHJEWVo0ak5JOHoxNjRfUzNkanRUR1FkVy1ZcFoyNEJnTXRpbGNkTGZsNC0zVFNLeGlKWGZEVDZ5aEVMbDh0M1RvZEsxMGxmU2piRQ?oc=5",
+   "summary": "AirTrunk Pledges ¥3T for Japan Data Centers    Briefs Finance",
+   "publisher": "Briefs Finance",
+   "published": "2026-12-03T22:38:50Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "AirTrunk"
+   ],
+   "states": [],
+   "first_seen": "2026-12-05T02:43:06Z"
   },
   {
    "title": "What’s Planned for the Cooke Plains Data Centre? - Power FM SA",
@@ -862,6 +1122,18 @@
     "QLD"
    ],
    "first_seen": "2026-12-03T20:47:31Z"
+  },
+  {
+   "title": "Data centres threaten to drive up energy costs - MacroBusiness",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd3lhbXBVYWZENjlxWW82dGo0ZW42eGRqTjQ2QkRERTBxU2M0empPWmRKT2EzZWZ5REtUZGN0S3ZSY0ZGSHZjVVhSYmJBWC16ZXd2bjktaUVhNGJ1dG5pakdPUzc2YldYa1ZsSjZzZ3lwckxkSVZPVUpVR29iaFhvRDltWkZZSGg0V1BiMFM4OVRxdw?oc=5",
+   "summary": "Data centres threaten to drive up energy costs    MacroBusiness",
+   "publisher": "MacroBusiness",
+   "published": "2026-12-03T12:00:24Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-05T02:43:06Z"
   },
   {
    "title": "$337M Hazelmere Data Center Project Rejected Following Community Opposition in Australia - Construction Review",
@@ -1058,6 +1330,20 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-04T10:28:21Z"
+  },
+  {
+   "title": "Infrastructure NSW points data centres to old power stations - Certified Strategic",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSzFSUFNubXBjaVdCbDJlNTVYT3hCRzNOZGdnZUllSnVoNU9UNWJCcFVoemEwaE82bTR2bHpHNEVZamFrdl93TGpmOTgtM1hNSjVpdlFrbGpkX3JBOUpMMGZsbFljTkhaWEhnX2JsZWJDWHl3SHZwVl92NWN1NnZIQ096d1ZxSXBHN2pfVUFOd3BmNFdha0E?oc=5",
+   "summary": "Infrastructure NSW points data centres to old power stations    Certified Strategic",
+   "publisher": "Certified Strategic",
+   "published": "2026-12-03T06:43:20Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "NSW"
+   ],
+   "first_seen": "2026-12-05T02:43:06Z"
   },
   {
    "title": "The key to establishing which security flaws attackers can exploit - AFR",
@@ -1702,6 +1988,18 @@
    "first_seen": "2026-12-02T16:29:35Z"
   },
   {
+   "title": "Data Center Cooling Market Forecast (2026–2036) - Future Market Insights",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlbFJ1Y3JsWFZ6RVBTR0xXdVpjUE1aR2V6QkxhWU1lZXN2N2lpTUI2bVNVNW4yNTFnZFFWbGhNMDVQOGtuRWRyQ2ptS0Z2ZmhGYmZFdWxhTkVKaW5SLW9GamRKdVBqRXNQMDhuajlULXJyblVFb01hUEozRQ?oc=5",
+   "summary": "Data Center Cooling Market Forecast (2026–2036)    Future Market Insights",
+   "publisher": "Future Market Insights",
+   "published": "2026-12-02T06:17:06Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-05T02:43:06Z"
+  },
+  {
    "title": "Data Centre Spending Lifts Australian Growth as Households Curb Discretionary Consumption - Kalkine",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVjhuY1doYjh3V0tsd3VqYkd5aUhWQnZENTljcXoxOXVDUE5CVUR2Z1ltWnJGLUM4bXI0d1dQeXA3RTZMZXJ3YXQwQnZwcWVyaDl0ckV3RWIyVTFmcmlfdmZ6SHFLVV9CN2NGc0I2RmNrWTRKX0g3UXc4NlRWSUhzMnh4UFI4dDBKQmQ5NGJRZG80Vkh0U3NHZmYzbkI3bldvWnY4U2RaQnBGLXo3dFdBTDhTRGM4a1VPX0FpZl9sRlZKNGVwN2p0VW9maw?oc=5",
    "summary": "Data Centre Spending Lifts Australian Growth as Households Curb Discretionary Consumption    Kalkine",
@@ -1750,6 +2048,20 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-02T16:29:35Z"
+  },
+  {
+   "title": "AWS, Google Back Training Frontier AI Models Abroad - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQjFlUTRKd0xzZ0tVSjdfM2c2bTZZZVpkZUpDSGd0dW8tdngyeE51ZWI1a2dGNDY1NFIwUWpyU0FvZEFmVmZKSzFoSkJTaEFreWpaQ0NxcEhGVUIxWVFMdl9mdGJrMkZyLXBJZTZJUHpjWUtjODVERDAwRnJTSzdTd2hfemJCMUZQd3c?oc=5",
+   "summary": "AWS, Google Back Training Frontier AI Models Abroad    Wisevoter",
+   "publisher": "Wisevoter",
+   "published": "2026-12-02T05:10:23Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [
+    "AWS"
+   ],
+   "states": [],
+   "first_seen": "2026-12-05T02:43:06Z"
   },
   {
    "title": "People power stops Cooks River data centre—now for national moratorium - Solidarity",
@@ -1926,6 +2238,18 @@
     "SA"
    ],
    "first_seen": "2026-12-02T16:29:35Z"
+  },
+  {
+   "title": "Australia's Economy Undershoots Q3 Growth Forecasts as Consumers Grow Cautious on Spending - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcXJXeGVtWGlpNGxmTlpHRzFuc1NMMk5Lanc5ZTIxU0pFT25zTUNPS2VOdEFzLVA4OFY2SXNxOXNYMlU0N0dIQ3dJal9DbndKbWVUU3hvTVNtelItX0RPbWdqc3hkQ0Y4VnpyMUFsZGpiS2lVWXJ6Q3BUaGxBemhrbzdhQ3ZXRzhzLUhtZkkwUQ?oc=5",
+   "summary": "Australia's Economy Undershoots Q3 Growth Forecasts as Consumers Grow Cautious on Spending    Yahoo Finance Australia",
+   "publisher": "Yahoo Finance Australia",
+   "published": "2026-12-02T01:31:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-05T02:43:06Z"
   },
   {
    "title": "Topic | Specialist investments | Australian Financial Review - AFR",
@@ -2276,6 +2600,18 @@
    "first_seen": "2026-12-02T16:29:35Z"
   },
   {
+   "title": "Micron stock rises: can earnings and buybacks fuel a December rally? - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZlVMUC0zQzZtSzh0VHdzNm5ncENhZ1JQdVc1NnFtS2k0d3h3T0pETFdScnlvTXYwRmotSF81ZVhGQW5Pb2dPX1lvakVsUVgtUFNnTkxuUm5LR0hDMnM5MXpsb0dzNkY3TDRQbm5MTWk5RVpMY1phNFo4NjYtR09fZnQwUFVzTnNPYjhKOGZKZzlWamk1QV90a1ZkNlAyMWQzNk5uYmx2bGk?oc=5",
+   "summary": "Micron stock rises: can earnings and buybacks fuel a December rally?    Invezz",
+   "publisher": "Invezz",
+   "published": "2026-12-01T11:01:34Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-05T02:43:06Z"
+  },
+  {
    "title": "Standard Life doubles down on Australia with £62m CDC Data Centres deal - Alternative Credit Investor",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVFRXcGtlU0ZMNll5d0hjV050OHAydGV3Sk9JUXpFZ0ZaSmk3bHphSjMzbW1ncS00RUtSMmxodEFKdDdyTm5ZSzUwMXN2d296MHNPRmxpTU9xWFlQbDRGWlM0OGN3NjV1OWFpSWdxWU9FOHJodllXbFpRQVpzU1V6emxvNlZwanRkY2V4YzZkcEk1ME5yZ3ZQMnRnVG5kbTVIVGxRYTA1UlFfaXpZdG5jME5QWTNLM3AtWXpQRA?oc=5",
    "summary": "Standard Life doubles down on Australia with £62m CDC Data Centres deal    Alternative Credit Investor",
@@ -2472,6 +2808,18 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-01T09:38:58Z"
+  },
+  {
+   "title": "Australia: Anthropic's $10,5 billion data center project put on hold. - Agenzia Nova",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa3JONEZKZXJGczVjdzNPS05hWGI4RHFiaVVJc25sdGs5WTVSX2sxU3JMVk0tbmVfNndHVTVyeTBXUHBjeGFhNnRQZFRfeE5yM2FwLWN6RmhUck5qVkQ5M01uQ0hadzc5NkRXQWVld0hQUmhPbTQxejV6Z1ZPejhtSTJlLWJYMFNKUUZrRUtVMWJsNzNJOGs5Umd3LVI0WXM5MVE?oc=5",
+   "summary": "Australia: Anthropic's $10,5 billion data center project put on hold.    Agenzia Nova",
+   "publisher": "Agenzia Nova",
+   "published": "2026-12-01T06:20:27Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-05T02:43:06Z"
   },
   {
    "title": "Data centre imports shave nearly a percentage point off GDP growth - AFR",
@@ -3088,6 +3436,20 @@
     "QLD"
    ],
    "first_seen": "2026-12-01T09:38:58Z"
+  },
+  {
+   "title": "Top 5 AI Data Center Hosts and Bitcoin Miners Advancing Today: TeraWulf (NASDAQ:WULF), IREN (NASDAQ:IREN) and More - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOR1ZQeTh5aE1oODNuWEdQTFFyaFpEay1TZm1ZNklILWNTYlJLWG9RSzV4c1lXYUhhSjhMeklqNHFTR1FUYmdPRnJzQWNaX2VGd3gwZGZsT1VVbGI0czhmakxSd2VxLU1ZWF9lOXJLR2stc0hqRzBWb2pNVmpKenkyLUd5X1VzV0hOUmlyVkNXYTlWZzhSQk5JYmI5WGNXZDhJb0ZKVW10NGdFY1JhM3VfdmR5ZlBQTDQwbHNNdFJKTi1BLTduMVJsM2lzeDRyUTVHRGtKc01XY0hvMUNvOXFEeA?oc=5",
+   "summary": "Top 5 AI Data Center Hosts and Bitcoin Miners Advancing Today: TeraWulf (NASDAQ:WULF), IREN (NASDAQ:IREN) and More    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-11-30T19:45:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [
+    "IREN"
+   ],
+   "states": [],
+   "first_seen": "2026-12-05T02:43:06Z"
   },
   {
    "title": "Western Sydney residents fight mega data centre planned near homes, schools - ABC News & Headlines – Australian Broadcasting Corporation",
@@ -46518,6 +46880,18 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-10-13T21:15:03Z"
+  },
+  {
+   "title": "Topic | Building insurance | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fdEVYVlNjTkRCNV85X0h2TGllVElWYXBvTWx1WHl4Nkp6V2xjZ05HQS1RT0QtcTFEeWR3Yk1QOGxvajFUUmRkOHZ5Uk1EMEgwRVFSdl9MbV9UbWFTV2c?oc=5",
+   "summary": "Topic | Building insurance | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2019-09-10T12:15:44Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-05T02:43:06Z"
   },
   {
    "title": "Topic | Cardiovascular health | Australian Financial Review - AFR",
