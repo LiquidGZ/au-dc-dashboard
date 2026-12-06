@@ -1,24 +1,24 @@
 {
- "fetched_at": "2026-12-05T02:43:06Z",
- "added_this_run": 28,
- "total_items": 3679,
+ "fetched_at": "2026-12-06T01:57:39Z",
+ "added_this_run": 38,
+ "total_items": 3717,
  "earliest": "2019-03-18",
  "errors": [],
  "per_source": {
   "gnews-dc-au": {
    "in_feed": 100,
-   "new": 7
+   "new": 6
   },
   "gnews-dc-au-2": {
-   "in_feed": 58,
-   "new": 11
-  },
-  "gnews-operators": {
-   "in_feed": 82,
+   "in_feed": 60,
    "new": 7
   },
+  "gnews-operators": {
+   "in_feed": 73,
+   "new": 3
+  },
   "gnews-grid": {
-   "in_feed": 15,
+   "in_feed": 12,
    "new": 1
   },
   "gnews-zh": {
@@ -34,13 +34,13 @@
    "new": 0
   },
   "afr": {
-   "in_feed": 65,
-   "new": 2
+   "in_feed": 100,
+   "new": 21
   }
  },
  "by_month": {
-  "2026-12": 250,
-  "2026-11": 1703,
+  "2026-12": 286,
+  "2026-11": 1705,
   "2026-10": 1569,
   "2026-09": 53,
   "2025-07": 1,
@@ -65,6 +65,286 @@
  "note": "Append-only archive. meta.news_days_to_keep controls the site's default window, not storage.",
  "items": [
   {
+   "title": "Inside the Australian talent boom fuelling San Francisco’s AI race - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdVppSzRfUHY0U1hRcXFBWHNfalItdk5IbFp1bWVBZjNJTlctXzVWSDhudTQ2Ykx5ZzVNR19kQTZnV19KSGpnTzJvQ3BYV3hrd19nZWRrOGQtVjV0dC1jOV83M0dSemdRc1VPM0tIaDRCTlhkcXZPY3NnRzhjVmpfSEdDSjI4VGtQTmcwVTdHczFCb1pNbTVhQkhma180UUpuZmpuamhvS3lHRENiR052WWJzdw?oc=5",
+   "summary": "Inside the Australian talent boom fuelling San Francisco’s AI race    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-06T00:04:00Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
+   "title": "AI euphoria is over, but there’s money to be made in the next phase - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTWRSeVczQklpa3ZMTEFhY294Rmt2bmdrOVJyOEtZc0pCZ1RvTWg5ZTNxbFFUOE9uMjJ2RWVTeFk3TGtXZG5NV3NSNU4yb2htV2p1UzBGVng4dTdINmx5YW1sOFhEcE15TGJHZEstRkJGbHhqaVBXbkdRbTJ4Nk91MEpPREZmOUFyY2NEQjY3akJ2NmNGSHB6N091enJlZWNyaXhYTjNnRzcycC1nTTJOWUQwMXlqci16eXpFLXdsVDZPUTg?oc=5",
+   "summary": "AI euphoria is over, but there’s money to be made in the next phase    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-05T21:59:00Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
+   "title": "Topic | Perspective | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNNUdOWGlYLVdNRnEzdkRSdnA2REJPMVhPY3Q5QlNEMEJZVHBoYjdmMnJVLV95cnpyTDBObXlvTVRvWndCaHBodU5hU2Vqb1JOWFczbg?oc=5",
+   "summary": "Topic | Perspective | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-05T16:05:16Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
+   "title": "Topic | Robin Khuda | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VRUM5S2JBTkNlbTJOQmRib1lZYzdIU3QxLVFwenprcHRyWWZ0RjcxaUV6OS1LVlFzdUQ0M3cyM1o4ejRxX3FPbllmS196MFQ0QXZBQQ?oc=5",
+   "summary": "Topic | Robin Khuda | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-05T15:54:28Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
+   "title": "Topic | Software | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvYXd4eGh6dS1nOHdadW1Qd09BWklLVlpoeXU4cUc3TzhVeUhsMklESTRvNWQzWkowWG95bzFldGtLdmpyYnlfdk9mSHNzSGc?oc=5",
+   "summary": "Topic | Software | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-05T15:06:51Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
+   "title": "Brisbane | Latest News Headlines | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxLVc4N29xNlBaYTNOX21VOUROZnFZLThnYkgtY2gyekZqV2NrUmZSVURoeTBUQWNPM1QtOG5NZjZLNFV2bml4UmpCb2ZlOGc?oc=5",
+   "summary": "Brisbane | Latest News Headlines | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-05T14:18:40Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "QLD"
+   ],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
+   "title": "Topic | AFR newsletters | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoNGFDT18zZlBhc2szR3F4OHdjdU9MeVFhN2VyQ3YtbTVwMGp5WHVxNVdxdHFoWUwwWU10dFI3LTZ1NlJOLU1EbDlGLWhUNG5CU3A4YlNpbllTUQ?oc=5",
+   "summary": "Topic | AFR newsletters | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-05T13:59:07Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
+   "title": "Topic | Business Person of the Year | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0aGV1WFhUNmRhaC1GbjN2d0tsQ3ZxcmIxVloyNlU4Ni1VZTNVZjcxbUtyd2pXNXlTSUhjazJiNWo3QmJ6bk1ka0c4UjdHalRkZm93dzdfV0k5bUtiUWdSRm5sdVZKWnBVNFE?oc=5",
+   "summary": "Topic | Business Person of the Year | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-05T13:42:32Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
+   "title": "Company | Huawei News, Analysis, Announcements and Results | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKM3R2b0UyMDJzVmV1MHVjTVRZLVhnR1hscnhLSXUybnA0SkN4c2RpaEpTakN0LUw2V1ExN0dqbXgwVmdEXzk1SDBsUkxPYTRC?oc=5",
+   "summary": "Company | Huawei News, Analysis, Announcements and Results | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-05T13:16:54Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
+   "title": "CIM News, Analysis, Announcements & Results | CIMIC Group - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85Q014TDlVNG52NnVzRnZFaWFaQWxyV0VjbFowU0RwRi1pcHFZTmxhNHlPYzZuc2JtTEM4WERYWEFCd0lPaElRNHUtNA?oc=5",
+   "summary": "CIM News, Analysis, Announcements & Results | CIMIC Group    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-05T13:01:10Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
+   "title": "Topic | Photography | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VYkJmSFlOT0JlUEhSTmVtalo0SXlGbS1weDF1SGxtS0wwOUNSZlZ6ODMyWkZZSi1JZEQ1eVBpLU1pNjF4dGg4NFNVdHROa0ZWZGpSTw?oc=5",
+   "summary": "Topic | Photography | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-05T12:56:11Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
+   "title": "Topic | Start-ups | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjSEVZU0t3ZHYwUFF3LVIyT2I2bmNMWXdfWkJNUlZMckJ5cVpGYmNMV3J6eFhuSG9xdXJNbTg3a0VCd21wMDV4TDR2Y0huUXlj?oc=5",
+   "summary": "Topic | Start-ups | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-05T12:26:09Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
+   "title": "Energy | Latest News & Analysis | The Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93a2NTYTR2bXl0VTlWWlMzcmR0S2s5SDJFWmpTT0lHZWlPc3h1YmE5aVNPLWVkSUJrLUhiSmp6R3dqWXRzemdEWGt3eTI?oc=5",
+   "summary": "Energy | Latest News & Analysis | The Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-05T12:26:09Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
+   "title": "Topic | Inside China | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SWWdTM3pfVHk1Zk93dDJUU3BRUHVQSGliWkZHM2NpX1BDckdfS2RqS05oanNENUZEOXhpV25SeE1qdDJ1bmFKaHJpMjB4bXhZazBfQWpR?oc=5",
+   "summary": "Topic | Inside China | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-05T12:26:08Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
+   "title": "Amelia McGuire - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqNFdmMExkX05CcmlERktSQVNVUzlqQl9aZ2VLT0tjd25odHdJSzhLcEhCVkg5VWcxOE94dEpvSFlzNXVYTGxUemJtbElFYTAzbU1OSkRTMA?oc=5",
+   "summary": "Amelia McGuire    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-05T09:49:20Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
+   "title": "People | Pru Goward News, Features and Galleries | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4ZzJseU84czFtWmhSWnRURkN1M1BuVjdWQWxweDN6WkNJbGNZTVFnUnBlN1doOVNJVzM0NnFISGpCRGZ3cXF0bWtEWnRZbGIwYmc?oc=5",
+   "summary": "People | Pru Goward News, Features and Galleries | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-05T08:50:19Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
+   "title": "Topic | Wes Maas | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zenFudzUzRHVhZ2EzU1lqMVNKaHM3TlN6aHdBcWVhcnllNjFKMnozbXZaWHFjaF82X20wUXI1NWtTSDBSUVJERUxuTGZDRXF6?oc=5",
+   "summary": "Topic | Wes Maas | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-05T07:56:25Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
+   "title": "Topic | David Di Pilla | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBra0x6bUluSXo3MktvYzQydlVVSWpZX0V6QU5Damh4UUhZMmVRQU1OajdZdTJEM1kwNTZkQ0V5WTNidVlILVRReWtQblBxTEJ1TWFJbi1xWk1vdw?oc=5",
+   "summary": "Topic | David Di Pilla | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-05T06:48:42Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
+   "title": "Company | Deutsche Bank News, Analysis, Announcements and Results | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WMF90QmUzaXk4MEd3SGtaand0bjF5QXNpTW9SSUk3azBEQkdSa19hWUJWVEhZUzFnMUpnWUtDbXItbDNWeFcwNklQbVFocUc5el9KSWlpUXhQSnQ1bFE?oc=5",
+   "summary": "Company | Deutsche Bank News, Analysis, Announcements and Results | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-05T06:29:39Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
+   "title": "74 Mentmore Avenue - Data Center Dynamics",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XMzhMaXM3dHkxanJrM3VVSUYwLWgwN3BOOVNEVlIyZ3llUFVqVTFnVERNUGVMTHBIZHpZN1g5VEdHZjM3SzJpMTdDeFhyOV8tVDdIN2RQcWxxNHR1QktlTV9oaGNaWUprSHA2cXpjWQ?oc=5",
+   "summary": "74 Mentmore Avenue    Data Center Dynamics",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-12-05T06:28:24Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
+   "title": "AirTrunk plans about $20B for 900MW of new data centres in Japan - Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPODZSVGUzSWpOaEp4ZW5CX05faUJZbVc0V0dQTUZPOXh4ZHg4NTgtZ19Vdy1BM1RSbHIySmJraUo4dWpwQ0JIM3U1MjZ1NXRkMHIzcEhfQktZYnJBZ1AzNUMxZWtlZGZjYzcxMldURjlKMmIwVTVIcXVtRzVaWWZMeHluU3J5NlhhTXpLUFRpLTFjalZFNXhKbkVDMDV4Zw?oc=5",
+   "summary": "AirTrunk plans about $20B for 900MW of new data centres in Japan    Dealroom",
+   "publisher": "Dealroom",
+   "published": "2026-12-05T05:45:52Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "AirTrunk"
+   ],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
+   "title": "Community demands moratorium on data centre approvals - Yahoo News Australia",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUzRMeVdQYmpWbVR3ekxWRzBOVkk0Qmd6QkpHaWNCTXBhNFVSZURQa0lNNXlOc2VoT0tuUUduLXNuaC1Oajg4NTBCRnE1Slhqd0hIVDNxX2s3V0VkNFJFUFlJWGFFdm9Ua0JSR083b29kVHdKQ24wRWNCcWlZTHBGUkxrYzZVbU9u?oc=5",
+   "summary": "Community demands moratorium on data centre approvals    Yahoo News Australia",
+   "publisher": "Yahoo News Australia",
+   "published": "2026-12-05T04:45:00Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
+   "title": "Grace Lagan - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Ec3hSY1dubmo5WTI0TDBuRUk5V0lnMWtqWDlTcWJmeUtBN3BPM0luOVZxZ1dtRGVXcG5rNDJEZGJwTGd0eTdvRnhIWG9RVmF3Rjd3?oc=5",
+   "summary": "Grace Lagan    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-05T04:28:43Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
    "title": "Topic | Succession planning | Australian Financial Review - AFR",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1WEFVdTRISzl4azZCMlpzQjNYT3FYM3dtYzZDRkcxV3c3UVZQZEhKb29FbE1EN19rWVJPZFAxSFV4cjRNODVFalpCdVJ4b3BpNVZOeklremp0Z0pBN184?oc=5",
    "summary": "Topic | Succession planning | Australian Financial Review    AFR",
@@ -75,6 +355,18 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-05T02:43:06Z"
+  },
+  {
+   "title": "People | Taylor Swift News, Features and Galleries | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45OThULU9XZ3htWDMzbUVnRTU0NzBmS01LWVA5dkdGT1FPYWxoYTF0YWFwNUlXM21ydXliY2dfQkxtcGh3YkxDMG1UanFsS3Q5ZW5PWg?oc=5",
+   "summary": "People | Taylor Swift News, Features and Galleries | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-05T00:50:55Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
   },
   {
    "title": "Urban Digest Weekly: 70 NSW SSD Updates – 30 November –4 December 2026 - Urban Digest",
@@ -89,6 +381,20 @@
     "NSW"
    ],
    "first_seen": "2026-12-05T02:43:06Z"
+  },
+  {
+   "title": "NextDC stock to leave S&P/ ASX 50 after December review - AD HOC NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY0doZ2lvSHBEcTBVeDFUdDh4NGFlblFGS01wZV9pLWgxaW1oc1c5VXJMZWQ1M19la1ZoMEI1UnM5T3hBbWlBOGxnYmpXblJTV2NERC1pME5QaVpBclkxVXBtSnJvX05DQm56eF9Qd242Y3lvRVI5R1ZYYmlmZmRsSGd2VXoyQnh5NGNjRVVuUHdxSWZYeXlMNm5NS3M0dDNlMmR5clRIZWduMnFyY3Z1b0dBR1pNUmk5?oc=5",
+   "summary": "NextDC stock to leave S&P/ ASX 50 after December review    AD HOC NEWS",
+   "publisher": "AD HOC NEWS",
+   "published": "2026-12-04T19:51:28Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
   },
   {
    "title": "25,000 oppose a $32b Queensland data centre. Most don’t live there - AFR",
@@ -509,6 +815,18 @@
    "first_seen": "2026-12-04T10:28:21Z"
   },
   {
+   "title": "EnergyAustralia lodges data centre application near Yallourn - Certified Strategic",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVEFKdXNmT1NIdVlrNm1uY3NmaWp3dU1lYWxlMFppVmNaSmdLaUFjNEdtSFNhRk1jQkQ4MUhmZjJJWmlmMXU0NzhKV051enN0RUtQMEVzWWxqY0dTTUQyZ3g1VGpCcnl2SFZManVEQUw3OHdpRjc2U0hRUnpJeURvUDdYSW5La3dQRjNzeUo3clk2cFhOUDhyODRHT3RZLVZn?oc=5",
+   "summary": "EnergyAustralia lodges data centre application near Yallourn    Certified Strategic",
+   "publisher": "Certified Strategic",
+   "published": "2026-12-04T05:09:50Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
    "title": "AirTrunk to Allocate 3 Trillion Yen for New Japan Data Center Developments - marketscreener.com",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOEduZW5oQnRqZEFuZ3lmSkpQcjZnXzBoQ1lvWjhvWjJreWxzVG5FYzhBSFh4ZDQyNm4yR2JWc3o3Q0NvYkdXYW9MRGtUdnhHakRyRFd1d3JFdDBNXzlQX1JGZllTbVFERWVELWhuTGFkRmpsRmZCYUY3SDBfdnBxTWNmMjRIWDdCYVA3VDU4dTVEeTd4TmV4aDZwbkpub1lhbWNWdlBaNTQwMU5YOXRFTnRXRTl0N0lKdHROUGNwaGlwMDdYbGc?oc=5",
    "summary": "AirTrunk to Allocate 3 Trillion Yen for New Japan Data Center Developments    marketscreener.com",
@@ -904,6 +1222,18 @@
    "first_seen": "2026-12-04T10:28:21Z"
   },
   {
+   "title": "Let’s get organised for 21st century electricity - Energy Source & Distribution",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CZlAydVJiOVB6a08yMzJMUHF3WGoxQUcyb1oyNnBVQVd6R2Q2bGRiSGxlalAybXA1TFludl9nNFlIWWpnTFBLdnpWUFJ6bGpYc0NldnppZGw0SXVaNWduR3lYdlhkUnQwalBZWElrNWtjbTVZVFRVeXBEOA?oc=5",
+   "summary": "Let’s get organised for 21st century electricity    Energy Source & Distribution",
+   "publisher": "Energy Source & Distribution",
+   "published": "2026-12-03T23:30:32Z",
+   "source_id": "gnews-grid",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
    "title": "Western Australia Rejects Data Center After Local Pushback - Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRVBWeml1Yl8yQ0pVVloyWUtBcFhaUWtaTXlySnZpQmhWb19UWVhNamMwX3BiUEllR3JVekljeURpdWlLTndDTU1Tb2VXeDFMcEZFUnp5M2hGTmdlbWJTSlRFM1JIRk53WDlvM0k4Rkh5S2Q1aTd3NGZEU3YyQUc2WjEwWlY5QVphYmhuTkttVU5XY0F3Ry0zVXo5ZHlQanFtS1Y2MTNmVGJxYklnTmFlMVptUQ?oc=5",
    "summary": "Western Australia Rejects Data Center After Local Pushback    Bloomberg.com",
@@ -1108,6 +1438,18 @@
    "first_seen": "2026-12-03T20:47:31Z"
   },
   {
+   "title": "Credit Investments Group: The Red Thread – Alternatives - UBS",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQaGw3ZmxSLVAza1BFNUJPNXdpSEZmV25SZ2lzZ3dQMlB4UENZTk9lYzFGbnZHZURtSUVNVkNJb2FweUg4cDlUV0NPOFNVZDhGRnBfSnM4dm1hZTNKekR6WS02Vk5jYVJEZldaYW1mLTNXSXN2Zmh2Q2tTWTAtc0xxSUVJbjZ5TTJxVkp6ZnVjZmhPSi1tMG42eThWSWV2aHFleG45UWdGTU5taXZBV0VSM2VJVmdDd0ZvM2FtblBObTFKeXlNejFOSHF4ZmNlMWFscWVwZXNJcXQ2VjFpV0FyQ204MFA5a2daVDI2c1NaZ25MTG5XTUZPNHc5WmxMZw?oc=5",
+   "summary": "Credit Investments Group: The Red Thread – Alternatives    UBS",
+   "publisher": "UBS",
+   "published": "2026-12-03T12:23:28Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
    "title": "Queensland Freezes Zerra DC’s $10B Anthropic-Leased Data Centre Project - Mingtiandi",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTUNzU3BOXzhXSXdQZkVWVGhKdlFGV21sUVgxbzMzcFp3TXRtM0ZoZ090MVpfMlprTUk1dnduSXFuR0RLTG5NUkpob0dRWWg5WlNLcjg5V3l5NV9Ca3pobjgyM1pnMGNDQkdkeU5oVTFpS3ZhTEltSm9ORHo4em5PMGZuNnl0aXhGS0V6d3FvanRmWHJHMGUzWXUxTHNxdm1fdGR4b1ZkXzBNbzdYUlgtYUxwY0FLNlY4dklMWnlvSQ?oc=5",
    "summary": "Queensland Freezes Zerra DC’s $10B Anthropic-Leased Data Centre Project    Mingtiandi",
@@ -1266,6 +1608,20 @@
    "first_seen": "2026-12-03T20:47:31Z"
   },
   {
+   "title": "NextDC Number of Employees 2026 | Employee Count & Headcount Data - Revelio Labs",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92ckdQam1hNy1hNGhqWHhjM2h6YWlpUS1RS1JFZklmMTZURGEtTDZqa3NVWTBsMHB5LUxCRzBCMVdKT2xKdFdUSEp6SVo1WVZUS283UVdfZUFSRzBIbTlrSW5CaDBnTW9KZVE?oc=5",
+   "summary": "NextDC Number of Employees 2026 | Employee Count & Headcount Data    Revelio Labs",
+   "publisher": "Revelio Labs",
+   "published": "2026-12-03T08:00:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
    "title": "Data centre proposal 100m from homes rejected amid protest - ABC News & Headlines – Australian Broadcasting Corporation",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNjlGQXZlMUZVU2FmWUpEMEhydHkxRDNDTjVFV1lNWUVOUHdma3ZnYzFuRC1VcGxqdVBmZFg4UTBWYzMtdmdyR0Ziem9kSDVyUld6SV9sRWZBbVM2bmNtZVJmbnpxTWgydU9tekR1RFNES1ZmbmlEOFFsNDNRaXp2YWxvSVBZdUJNUkdjSEJkaXBrTk5LaHVWQnJXRl9PZV80X3Zla0Rncw?oc=5",
    "summary": "Data centre proposal 100m from homes rejected amid protest    ABC News & Headlines – Australian Broadcasting Corporation",
@@ -1370,6 +1726,18 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-03T20:47:31Z"
+  },
+  {
+   "title": "Rat brain cells help play blackjack in biocomputing demonstration - Chosunbiz",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zT1c3b3R1enJRVkNZaTZBcjFyMjZLMURwcW96RUMxaUFIRWlxOXoyQXZqVC1NUHJ4cW5FSkRHeW5aaWRVQWZmUU1iSDdZMHdpUEI3ZW9wekJJem8zSUg3TGY5bG5SOUNwWDlDRGUtei13YjdlMUlZX3dR0gGOAUFVX3lxTE5NcGpGVjJya1Q5SWVPdmd2SDFVdldzeWtWYnJhYUpWd3hNSjBWSE9JTFRQX1BOaWhqTHFfYnBWdEd5RENuXzA1aEZES1gwR1ZvUE1jWWF6LThkODNZTDRzdWpIS3lzbVI2OFBEbGRYT2R2T3ZTZ0xibEZFeGhUSGhpY1dKUkVqLWhjR0ZpTkE?oc=5",
+   "summary": "Rat brain cells help play blackjack in biocomputing demonstration    Chosunbiz",
+   "publisher": "Chosunbiz",
+   "published": "2026-12-03T05:52:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
   },
   {
    "title": "To regulate AI, Australia must license AI companies as well as data centres - ABC News & Headlines – Australian Broadcasting Corporation",
@@ -1572,6 +1940,18 @@
    "first_seen": "2026-12-03T20:47:31Z"
   },
   {
+   "title": "Coal in the Christmas stocking as Albanese Government approves HVO - Climate Council",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTHFUUzVVQWdEdzB6Q0FVMm9uMVVQVVBpWWhBdkhtYVcxZVViNVN5WEFrZDRtSVNSTU1YQjJ6TTk3VXowaFVJUXJvNXdHYjVqaVZZMmotVkxmc3RRTXVZSi1jWDdQa3MtOTdmRElOZ2gxdXlSekRvZmJLNVlZT1hrdzhOVQ?oc=5",
+   "summary": "Coal in the Christmas stocking as Albanese Government approves HVO    Climate Council",
+   "publisher": "Climate Council",
+   "published": "2026-12-02T23:14:28Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
    "title": "ZeroSound Opens Asia-Pacific Hub in Melbourne - Wisevoter",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNanpPODJxN0hLZzlTcWJKYlNZVlVhLTliYVhPY0ZfUEtPeFhIV3VDdE5iUWx4X0MyRkZ3RGFYbXN6SnFWYXBIMy1TRUtXbTU3LU9GU0xkblIxbng5MkQ0czBjZ0lJbU9YQmNfMjd4YTdKcHpNeG5MRWJxeFc0YkxRN0lOSTByc04wdlFCXw?oc=5",
    "summary": "ZeroSound Opens Asia-Pacific Hub in Melbourne    Wisevoter",
@@ -1612,6 +1992,18 @@
    "first_seen": "2026-12-03T20:47:31Z"
   },
   {
+   "title": "Fact Sheet: The Safeguard Mechanism needs reform to drive abatement - Institute for Energy Economics and Financial Analysis (IEEFA)",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSF9Vb0hzT0JfemhIeGc0LWsyb1F3RVo5OGpiN3FkSG5sWXpXVjVWNWdOOU5nU3VseVFQX3Ftd29ZSXJIRHBmdllpT3Fib2NJQ2NOZ2JnSVJkcDUxbWowWGc3eHRkN0xyVXhLUXpHSVI0aXc5ck1LV3BheHdINlJxT0RHMTdYZGdwekpDbGEtYVA?oc=5",
+   "summary": "Fact Sheet: The Safeguard Mechanism needs reform to drive abatement    Institute for Energy Economics and Financial Analysis (IEEFA)",
+   "publisher": "Institute for Energy Economics and Financial Analysis (IEEFA)",
+   "published": "2026-12-02T22:16:45Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
    "title": "Surging cost to SA households of data centre explosion - InDaily South Australia",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWUM4ekllYWtDdGNtSXB0UkF1bWhXaGtrTkF1cl9WX1F6N2xhNEFHUlRCUmtHVEZ3M01mUS1JanpvQ000UnFNWkdaVGVjWTQ4V2hGdm95M1FWRVB0MVExYnpkYkhPZHlqNk9CbEF2TEY1em52Z2ZkVTN3aXdUNTlKUDVQUE13X3czbE4w?oc=5",
    "summary": "Surging cost to SA households of data centre explosion    InDaily South Australia",
@@ -1648,6 +2040,18 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-04T10:28:21Z"
+  },
+  {
+   "title": "Australia’s GDP Growth Slows to 1.9% Despite a 14.2% Business Investment Surge - CEO Magazyn",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbmFWTUpjb0dydHpvd3pfd09UbElLd3Rhd2tBQmlVR2hYdDZRR3YyNm9aSTBXTU9ya2dyMFlISHZiTW0ydUdBTzJSeTdOS3FBUUJjaURFcWhGS1pZdVNfZ09EeFh0cjFVZUh2Wmw3ZVlEOWluek1uX2JPaE10eDllWXlUVF96NmlFQUxlWHc0UnltTDVIVi1Sdzd5TFZtZw?oc=5",
+   "summary": "Australia’s GDP Growth Slows to 1.9% Despite a 14.2% Business Investment Surge    CEO Magazyn",
+   "publisher": "CEO Magazyn",
+   "published": "2026-12-02T20:13:39Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
   },
   {
    "title": "Australia’s AI Energy Demand Problem: What It Means for Your Power Bills - Energy Matters",
@@ -2050,6 +2454,18 @@
    "first_seen": "2026-12-02T16:29:35Z"
   },
   {
+   "title": "JPMorgan recommends owning these 3 stocks for 2027 - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUDlNbW96WExNYlpwc1N3aXdVT2tRTHhnX3p2LWZzQjdCVTM2THYyZ0pOT1dUdmxseWFGWm9PWWV1UkViQUJrRWk3NXkwQmNaQWJUVFV0bGhLT0FrbUNKeTY1WVEyWmtHYWxQbTl2MElHRFl2X3VxTUVvZUo0bnU0eThpeE50a01lQWpzYmh6UVoteW8?oc=5",
+   "summary": "JPMorgan recommends owning these 3 stocks for 2027    Invezz",
+   "publisher": "Invezz",
+   "published": "2026-12-02T05:30:30Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
    "title": "AWS, Google Back Training Frontier AI Models Abroad - Wisevoter",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQjFlUTRKd0xzZ0tVSjdfM2c2bTZZZVpkZUpDSGd0dW8tdngyeE51ZWI1a2dGNDY1NFIwUWpyU0FvZEFmVmZKSzFoSkJTaEFreWpaQ0NxcEhGVUIxWVFMdl9mdGJrMkZyLXBJZTZJUHpjWUtjODVERDAwRnJTSzdTd2hfemJCMUZQd3c?oc=5",
    "summary": "AWS, Google Back Training Frontier AI Models Abroad    Wisevoter",
@@ -2200,6 +2616,18 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-02T16:29:35Z"
+  },
+  {
+   "title": "Australia's GDP Growth Slows to 1.9% as Rate Hikes Weigh on Households - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10ZWwxU0RnTFdTMTJCa0stbmp0clAweDVNcDRQaHd5ZHhhQ3BMRHM1OFUwdUVxbW9sSVZJNDVQS0xZMUJ4UUhpNlpvanUtQ1RTdTExWDIwWGlkQWtzRGhTajJKVUd0SVlpTVQ4cWlUbHI3eHhobFE?oc=5",
+   "summary": "Australia's GDP Growth Slows to 1.9% as Rate Hikes Weigh on Households    BigGo Finance",
+   "publisher": "BigGo Finance",
+   "published": "2026-12-02T01:55:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
   },
   {
    "title": "Australia’s Economic Growth Misses Estimates After RBA Hikes - Bloomberg.com",
@@ -3030,6 +3458,18 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-01T09:38:58Z"
+  },
+  {
+   "title": "State pulls the plug on $32bn AI mega-hub - News.com.au",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSTE1NzRseDBZR2dTTmVadWxLSUpJTHFfUkkySkJRLUM3YnItU2x4alFzZG5IQVl4R2pPY1dQUkhRckNTemNLOUlzMGJBX2NHNVdBeVYxQk1GMldBTW5udF9oNHZOODhnSGx4b3JCNVNOMmk0QmdMakVHNTcxenV3VGVfcVdRNjRmcUxCcTFneUMwckpFRmtEMVRqNWlvWVQzc2VuaElRRHpfODJWejl6ZXp2SnFLbFItQ1FQOWhCSklVV2IxYkpKeUxuN1dsMVMwcnJpWUxUMkFsX3dHT0c5dVY4M2lKMWvSAewBQVVfeXFMTk1PNldhSEZXRU1SV0U2bkRYalNfRmlJWUVrUHBXR1pkOVI1ZUFuVmJkQVdZRkZIMFB2UU81cWdkR283VzlvTFR0NjFPZl9aajFsNHI3Q3dnQThqTzJZM0NKRjIxWmJvZnIybUNFNnZFM2FFUlB2aDRVNHNic1FrQVltbmlsSHJIQTlhVVNWVlZYQlZ2TGZodDl2cE92MGpZNnpmNl9XVElJbzJlUjh0YUdPVkNTS184M2t5NnhCUFUtYUg1cEJ1OVYzQ0o4YzlYU0VwWU9DT2haX3ZIRFhsQ2F0VEIydzdsM1E5S1A?oc=5",
+   "summary": "State pulls the plug on $32bn AI mega-hub    News.com.au",
+   "publisher": "News.com.au",
+   "published": "2026-12-01T03:02:02Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
   },
   {
    "title": "State orders 60-day freeze on huge data centre plans amid community backlash - Renew Economy",
@@ -3906,6 +4346,20 @@
    "first_seen": "2026-12-01T09:38:58Z"
   },
   {
+   "title": "Queensland pauses decision on Anthropic's Dalby data centre - Certified Strategic",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSVhrbkpRbm5sdHhiSmZHdnJSZmNmaGF5dGREeG9wZ1BfOVBtTEhoZG5nNnBBNUxRNUFSaDlaeUNZS0p0cEh6eFNIUDRDTFBlMkFwN2RkQ2I0X2E0ZHVpTmtBYnV3akFYd0FtS0dPZjhac3VDaFRTb0JLY3BSaldUTzZBOXVDdTNxbTlkbHNUQnh1a2FIV2c?oc=5",
+   "summary": "Queensland pauses decision on Anthropic's Dalby data centre    Certified Strategic",
+   "publisher": "Certified Strategic",
+   "published": "2026-11-30T08:05:12Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "QLD"
+   ],
+   "first_seen": "2026-12-06T01:57:39Z"
+  },
+  {
    "title": "NextDC (ASX:NXT) or Goodman Group (ASX:GMG): Which Offers Better Data Centre Exposure? - Kalkine Media",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYURZMVVNQnN2Z0VMUjBuVF9qVUNxaUNHRUo5VExmUW1sWEpGSGZZYmM4eDZDOEhGaHlFUWtpSkVGU2c0N1FwdzZHN1g2UURaSFF3czMtWk1WSDZWQnh1M2dzNlVhby1pUjA0Z09kYmhRY3JacG9wQVNnMkl1QkpvS1NsdzRNN0FzMmZya3NCdzhXcDBpd3lBbTNya2xQbG1wZWFZcjN3WGd1dXZ6T2FEeEl3VUFraWpudWMtOXBWWGtsYjR2ckllN0kydE05V0JLdDBF?oc=5",
    "summary": "NextDC (ASX:NXT) or Goodman Group (ASX:GMG): Which Offers Better Data Centre Exposure?    Kalkine Media",
@@ -3993,6 +4447,18 @@
    ],
    "states": [],
    "first_seen": "2026-12-01T09:38:58Z"
+  },
+  {
+   "title": "Ampol Hits Pause on Australia’s Largest Green Fuel Refinery Plan - Energy Connects",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc01rYmNzUzZmblRvRWdnZXVwUXp6ZXAwcmhDUzFPWGIyckhxSzc2UG1UUHZUV1N0ck9SNC00SDNjdmFaR19uM0F1TUFScWpfYWVScHN3aURiNVJiQWsta2RjT1BfWHRLYkF4cy1FRjU4NWJqZ09jWUQySTE0bFVUUFVNaWhxNnY4Tml0ZDJ6NmlqMXlZYkJpdFg0V0hXdzFDaG15aXlKRlV4ZGZacVBlVUh6Q0JIOFQ5SHVj?oc=5",
+   "summary": "Ampol Hits Pause on Australia’s Largest Green Fuel Refinery Plan    Energy Connects",
+   "publisher": "Energy Connects",
+   "published": "2026-11-30T05:27:16Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-06T01:57:39Z"
   },
   {
    "title": "Queensland pauses decision on Anthropic-anchored A$32B data centre - MLQ.ai",
