@@ -1,25 +1,25 @@
 {
- "fetched_at": "2026-12-09T05:12:50Z",
- "added_this_run": 72,
- "total_items": 3919,
+ "fetched_at": "2026-12-10T09:06:24Z",
+ "added_this_run": 94,
+ "total_items": 4013,
  "earliest": "2019-03-18",
  "errors": [],
  "per_source": {
   "gnews-dc-au": {
-   "in_feed": 89,
-   "new": 15
+   "in_feed": 78,
+   "new": 12
   },
   "gnews-dc-au-2": {
-   "in_feed": 64,
+   "in_feed": 67,
    "new": 19
   },
   "gnews-operators": {
-   "in_feed": 73,
-   "new": 13
+   "in_feed": 100,
+   "new": 53
   },
   "gnews-grid": {
-   "in_feed": 9,
-   "new": 0
+   "in_feed": 10,
+   "new": 4
   },
   "gnews-zh": {
    "in_feed": 0,
@@ -34,12 +34,12 @@
    "new": 0
   },
   "afr": {
-   "in_feed": 79,
-   "new": 25
+   "in_feed": 48,
+   "new": 6
   }
  },
  "by_month": {
-  "2026-12": 485,
+  "2026-12": 579,
   "2026-11": 1708,
   "2026-10": 1569,
   "2026-09": 53,
@@ -64,6 +64,1158 @@
  },
  "note": "Append-only archive. meta.news_days_to_keep controls the site's default window, not storage.",
  "items": [
+  {
+   "title": "NEXTDC (ASX:NXT) Puts the Spotlight on When Customers Start Paying - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUlFIMVQ3RzZJTjFlNnlUU2c4LWZ0UzQ0VzEzdkRnNnJxMVpLbWtkdWYtR0NYSlloMVZkcTJ0TXJBcXhGTEs5eDRqeHJERjNYaDVvSGJBWUF0NFNaMXRaMlZyZ2U1Vm5hWXJFbFFLWlhrbTMyeXI0LTdDUnNUVEk4ZXB3TGJ5ell6MmpGeFJvVDBJbUtQZDdIWTRrNWZTdlJiUkFMcnl2eTRteTFL?oc=5",
+   "summary": "NEXTDC (ASX:NXT) Puts the Spotlight on When Customers Start Paying    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-10T08:13:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NEXTDC (ASX:NXT) Details Goodman and Digital Realty’s Share Purchases and the Terms Behind Them - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeGJmZTNPRF9KVC1uZzh4TEQ3bmJCV3dqc3BxaXhKLWt3SHI5R0Y3VVdLLVFwSEZyQ2czZXg0cFpPY1BhS2pzQjA0TzA3TVRoNkpjRUkxRExqY3kwTnNjZEV3UDVGS0JNWGoxSTJNbU5UMlNtNVFMbW1hYUtZMzhOZ3hCel8zdkV0djNrWFVfai1rX0FrRmRrRzFJbndjcnhPeEEwODQtTl91VVRXYXZ6QTU5dl9TZDkycjM2UDZjdGt1ajEwWm5RLS13?oc=5",
+   "summary": "NEXTDC (ASX:NXT) Details Goodman and Digital Realty’s Share Purchases and the Terms Behind Them    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-10T08:02:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Tech rally lifts ASX out of red - The Courier Mail",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQcm00R3R2VGFvcUJZY2ZvR25BeDQzS1NWNjZaWndVOVlxZWJDaEkwakxEYUpseVRWb3MtNWVucHlPOW0xRFplN2J0UGZ1S0FQTjd2dm1mLWh3Y3Y0NTlEWWRDckhLX2lvZ3VBeGtEX28wYlFBMHQ1azFtMDQ3SnZjaF8zUVRjazNValpqSjZzZnRGbE5lNUdEQmFDUFVjY2drbHpSUlFMOUJhcWJPbDUtRGlEQ1dFb0t4cl9tME5YMlhucF8wbThrVTI2aE1mSWJwRGk4dUhhNWNlcDdqc1BRRUxhWnFHc0RmQWIyMElMemNRYlhwdU1jUGhhQ3FpMUpZSG0yZWJ3?oc=5",
+   "summary": "Tech rally lifts ASX out of red    The Courier Mail",
+   "publisher": "The Courier Mail",
+   "published": "2026-12-10T07:08:11Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NextDC board pushes back against Goodman and Digital Realty, explores rival interest - Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQmhtc1lvemViMi1Db0YxdFdwd1J3YlFFWG82WThKdjY4M1JGejdCZzJlSGoxYnhiWkwxbDJMTTAydVB0cnZoNkNHcHRKNGJYRzR1Umx3ZlIwTmgwTzJmSlQtNWszNUxjX2Rfc05OQmlZcldaT1ZHMFdjX0JSbzlqTFdBSmY5enhxa0lBSWNsOVlSbERodk9Ndy1VaGhrbnBVNEpKZFFWZUJwcVZXY3pyeFVrSXBtMm5qcElLRnd1QWhSbW03?oc=5",
+   "summary": "NextDC board pushes back against Goodman and Digital Realty, explores rival interest    Telecompaper",
+   "publisher": "Telecompaper",
+   "published": "2026-12-10T06:22:32Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Australia's NextDC in talks with other suitors after shares raided, stock surges - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYnlwUldmbGZrZGxrSHh2TElwY3h1ZVlQYmNudkNqMTRfYnFHMTBVbFBIM1k5bmNZUmpucXg1Z2R0MDY5MHZwd0dDMWFnY1B6eDZEbkVpbEJOc1hGeWJlUG40MmNsUE9wTzBiNmdVb05DTUFhSmFBd2MtYWFoZm4zZUl1cUVzM2lVREFMZmZnMUpJUlBtenpuMEV1SndwNnNESjkwa01hZ1B5Z3JEV3JfQ1Y2NkpFLTl2OXNRSFhocEpvTkV3YmtCcll3?oc=5",
+   "summary": "Australia's NextDC in talks with other suitors after shares raided, stock surges    Reuters",
+   "publisher": "Reuters",
+   "published": "2026-12-10T06:18:38Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Breakingviews - COMMENTARY: Raiders save beleaguered data centre CEO's bacon - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdmJacmhybGZYOWJWNk54Q3ZyODdhdzNidWZ5eEZDM0VhUmJxTDF3anhJRHNzQnl3Yk9CY1ZIdlFxZ3Z4UXZpQmZpMVJndDV5OXNtUURQb3NEbnY4MWxaVVJyT2ZjeFpibldHNVdpRFlONHpRTHBIdlJqOF9HYlg4cGktLWFVY3NNWDAySjZXX3V6b2ltS1d3UzdhekZyMXNhbkdBanNfSHczeXZV?oc=5",
+   "summary": "Breakingviews - COMMENTARY: Raiders save beleaguered data centre CEO's bacon    Reuters",
+   "publisher": "Reuters",
+   "published": "2026-12-10T06:18:37Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Goodman’s NextDC play hints at bigger ambitions - The Australian",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVDJjR21uVnVQWVIwWWZZVElEN3dBSjZRcDQzMUViSGdLcVFOTm5QVGlSMi1ZaFV0cGw4dVRWVzRwRUFVVlFLSGNObmhiNGZGeFFBZ2Jsc3RMNnJGdGZST3ZNanJHdlR6cU01QnVpdFc4RmhhSHR5MnBNN3NEMGZVS2N4TC1VaWEwa0VJOHR0NlUyNXo3aVNhZWhRQzBIalFvR1BfS3NOZEhpeWM2b0FZUExrelFuQWZkWHVDUm9ZTVlYSW5uX2Q1UUpjUU9wZURjSGpOV0o0c0Q?oc=5",
+   "summary": "Goodman’s NextDC play hints at bigger ambitions    The Australian",
+   "publisher": "The Australian",
+   "published": "2026-12-10T06:08:40Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Australia's NextDC Open to Takeover as Digital Realty, Goodman Build Stake -- 2nd Update - marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWi1kOUhnWnFfNUFoNkpVV2VRenlMQllqd2N4QmhXbkdxYnNGZmg3WGNtT25yejE3UkpObmozQmNsVEVPUm1SZ2QtNmJSRzgyZjZTTzEtRm5xdGc2NU15X3k2RVlTa004QUU2SDVhTnJxQ2F5UmdkOS1xMnljQW8takM3cTNjam1VelltU0FoZVBxdlhlSlVIbVFKYmhIRy0xSGRmdm9OdUl6RENkTDZwVjMtTE9TWFlqc3VLOUQ2S1U2d1JnTmFaVnl1MmdFOUVHbHRF?oc=5",
+   "summary": "Australia's NextDC Open to Takeover as Digital Realty, Goodman Build Stake -- 2nd Update    marketscreener.com",
+   "publisher": "marketscreener.com",
+   "published": "2026-12-10T05:48:19Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Firmus Technologies and Iren (AI Infrastructure): Why Their Nvidia Talks in Washington Matter - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNW5LS1ctMERvZzItZkZZcFo5ZktqR1hGcGUxcVdSSlBxa2JST2w5WlhfNEtOWDhINVR1OE9sTnRQUHF6TnBSZmEyVjV0N1J5cGlac0ZPRzJGcHRob29EZUFjRURWa21qcW53czNyR0FkbEE3OUFNMTBUdzhnOXpHZGZaS0duMDBVZ0h4U0xnLWFKWV9GS1NWVlpYOE5XZ2phbkQ2a1kzZkRtMnBqNU9lN1NoRFJaQUUtWVpHTFc4UFlublpIRVI2X19iXzFoUGZDQ1RqMFFNN2ROZw?oc=5",
+   "summary": "Firmus Technologies and Iren (AI Infrastructure): Why Their Nvidia Talks in Washington Matter    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-10T05:42:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Firmus Technologies",
+    "IREN"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NEXTDC (ASX:NXT): How a Timber Pole Redesign Restarts the Power Link to Melbourne's M3 - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSGI4clhfR0hBLUJFOG84Uk5qN3FYVEtLN1lOMEFXZ1oxOE9mbWJpZDlhcjFLWmdpeWRlSmVOaWFSRlNQNFJITmM5Y1lxbzF2VTRrWXhlajN5RGR6TEJCYV91N3QyNkVucFNjeHBlWEt1VWpLUHIzUTZsOURJbnh1UERvaGRjM21ocWJqWW9iWFZZYWp3Q2M3a1dXNDdWSU1GbWU3SkQ4OXdxdkdlZHczVHZhdEJzcVRkdE00?oc=5",
+   "summary": "NEXTDC (ASX:NXT): How a Timber Pole Redesign Restarts the Power Link to Melbourne's M3    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-10T05:42:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [
+    "VIC"
+   ],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Australian Shares Close Flat; NextDC Surges After Expressing Concern Over Competitor Influence - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxON3NXUFBXMUF3cHhIZ2R5NEF0aGZHbWJsQ2daUGp3bHJkMFFCR1VQV0lacWFrODIyXzI1RnQtamxxSDg2MG9YYUZfTm1qVUpwbWxqMGNLZ1pOMk1vblNIU3lrZUM5M0xvb2tzQ0lvNW9HTUw3UkRYZnpnLWZDYlYxbDd1M2F4UVBabkMyQQ?oc=5",
+   "summary": "Australian Shares Close Flat; NextDC Surges After Expressing Concern Over Competitor Influence    Yahoo Finance Australia",
+   "publisher": "Yahoo Finance Australia",
+   "published": "2026-12-10T05:33:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "JPMorgan Chase & Co. Reduces Substantial Holding in NEXTDC to 5.92% - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUUo5Q0p2VVRlQVdKSXlHUXN0VXp6U3pXVzFYN0RiT19rZUE2MmlxaWJsSlJtMlM0ZUQ5Y3BsdkpiODBKcU11b18tMTd5MWgxd0ZjcGlPQTdjd1FZSjVUNGVyWW11ci1TSFVzS2xlYXF4bi00NVAzRFJxSUZVLVduUGNMMFpFY2NnVHRmTW5DVmQ1RV8zTkgweFF4WUQ0RHVWXzdfUUItTQ?oc=5",
+   "summary": "JPMorgan Chase & Co. Reduces Substantial Holding in NEXTDC to 5.92%    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-10T05:26:33Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NextDC hunts for rival suitors after Goodman secures 19.9pc - AFR",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdmI0MW15YTh3YldyNlFLM2swaW1ucTdqS3dTVHdXRWg0bU9HT3E5WHQ3cVl1eHFmUnZsSFBTQWNTem5fdzk4ZkJWZVZfODlKVENDNG1ReHhiOF83X3A1SDFRV2hTcWRKdDhGa3JxMzVXdmhhT3RnTXQ4aDNqWmkxdDlTNGdhMS1NQ0pMYXFEQkt0anc1bFFHanJNVFBudEd6ZG1nd19UaHFFZ0lYUXBKbEt0TUxITktLVDRiMw?oc=5",
+   "summary": "NextDC hunts for rival suitors after Goodman secures 19.9pc    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-10T05:14:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NextDC opens sale process after Goodman and Digital Realty take 19.9% - MLQ.ai",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNelo2YzVFemk5VVNKZldEcDY1bW9GNnJNSDZBQ1Fxek9KdTlTSEZVNk5pNmJIM3V0VGhEY2pzQzZQbHpMNDEzX3F5aklRMm1rUDlNR3FDdG5iM041Y0JwbE5kSFoxaGRQc0dUVDFYOHdxRlJJNXJfbEd2cEdYblBxOEUxMzNESzRFMGMyeDYzWTE3elQ2ZE96UkZ1dW54SVFfaWhUSGh3Z0FudEtOcVg1dEVn?oc=5",
+   "summary": "NextDC opens sale process after Goodman and Digital Realty take 19.9%    MLQ.ai",
+   "publisher": "MLQ.ai",
+   "published": "2026-12-10T05:07:25Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Broadcom earnings: is AVGO stock undervalued? - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYkxSNGtzbERLZDVZbzlzUmg3aUVFeHZHc0wwZkRDX21BTHRVLVlCVGE5YVlldXE3OExod3pjUEMwNEhzUVdWQ2dIQUZzdnlTMEVLMnJEVjZPRzNlN3l4SkVMQXNQLV83cFJUbEY3Rzh0UUNBYVBMODM0ZkpKVVkxcEt4UFVYbTh1cmpnOTZFWnB5WlZWOUIxbzhKRlMzRDhJZnRtOWtaUjBPUQ?oc=5",
+   "summary": "Broadcom earnings: is AVGO stock undervalued?    Invezz",
+   "publisher": "Invezz",
+   "published": "2026-12-10T05:02:50Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NEXTDC Demands Full Control Premium After Rivals Build 19.9% Interest - Securities.io",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc3NRQndSSXk2blYwWDgwdjUyWXFhUlBnREd3Ynh3NDlqX2N4RVB0aVR4R010Z1dWMzBSU2VNZHNMaGxoTHBhM3ptWE9qTTVNZ0Y4VFgyYmlzVEpmNEppc2g0aEx6VXBrOUFLUlhBdFpsNU11cUFPZU16MTl6SkZmUDFfcmlXR25MRVZiQlo5MXpUMmNaMURsbjJTZw?oc=5",
+   "summary": "NEXTDC Demands Full Control Premium After Rivals Build 19.9% Interest    Securities.io",
+   "publisher": "Securities.io",
+   "published": "2026-12-10T05:00:38Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Australian-run Nscale halts $68b data centre build after cash crunch - AFR",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSm5yTmh1NmZlNkI2TnU2Zng2RU5iMDMwMjhUOTZyRk9VbzNSYVI1OGtXc2d1ejh0ckR5cmxOcWtLV19RVVZyaHBZY1BDTzB4cW5NakFRalZBQmVKYlNYOTZ4bmxYQW5uaUtLbEJHX09DN3dGQVplWU9nOTN4ZUo3NVk4MzRfeHRkZEN5dTVjaGdwM2FFRHJVZjJNeXNnSEwzN2xNbFQ0MW5sZ0hKRTNONWc5MkV4dkhHM0p2Tm4zaw?oc=5",
+   "summary": "Australian-run Nscale halts $68b data centre build after cash crunch    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-10T05:00:00Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Jensen Huang’s warning for Firmus arrived in two paragraphs - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRThhWF9lYVIzWlBHNWNrbHBjVS03enIxN3dBdWh6V1dRZHYwOGlVZUpKWTRLaWtQcy1PWVZRdENpZUF2dHF4Mk04ZC1EaEZraVh5VmxZX1E2NnBpNHNMYVJTUHpCWFpFN1duMng5SmxoWWxrOUhmaXpUQTljM1lIV2xzWEx5MG1NOE54OXFKNXNpQWJoRHlhUEV0RW1KODNwbFRpbzNfNTdlRG8?oc=5",
+   "summary": "Jensen Huang’s warning for Firmus arrived in two paragraphs    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-10T05:00:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NEXTDC (ASX:NXT): What Does Goodman and Digital Realty's Stake Mean for the Data Centre Operator? - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN3lLcjE4R3lUVnFEcnJjcTFGRWdDZl9oamZ4UVNWTkNqZVZLN1hMd2RBTk9CdndDbmM2R2RRMFRJak13OXJOUHBhbW5IYU1VVDd6VlhsOVp6d201SUpxTTVYTmhRX3N6MS1OVGEyWkR4QkRHNTYzSEFoZE1ZdXBZc0hrS3hoMGFvTmdWZTh6MXRNcnRBZWdSei1aVFV1cXVfQW43cThaSkpUaGdpR0JtNHZVdElDRjV5SGRuSUYzM0lhZmZUM09HWElwRQ?oc=5",
+   "summary": "NEXTDC (ASX:NXT): What Does Goodman and Digital Realty's Stake Mean for the Data Centre Operator?    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-10T05:00:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NEXTDC pushes back against Goodman and Digital Realty as stake reaches 19.9% - W.Media",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZWQ2REU1SG45b0I0SnRPTzhHMXQxWjZxb2V0d3VpNkVRcVpSSDdoREpYcTE0ZFlWQndvdW1kZ1RWSjJSUjdfRVNmQzZfRXRjOWZjS2RZeDhIM3VMOW1YVDNUaEM2QjFBRndhRE8wSjRhMnlnSFZHQnlZRkdmTUQ5V29EYXlzZ3QxTEdyeGpyWkRVTDAxU0tJ?oc=5",
+   "summary": "NEXTDC pushes back against Goodman and Digital Realty as stake reaches 19.9%    W.Media",
+   "publisher": "W.Media",
+   "published": "2026-12-10T04:59:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NextDC Courts Suitors After Goodman-Digital Realty Hit 19.9% - AI Weekly",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOckdGelByT1QwTGIxWDVHS0JGZ2NDcmVwdWVEaUt6SXRtYWRsZE9DU01lamlBWmNpOEZxbVhSdWktbGxRVDJvTnBobERkYmFTSTBEMHNjTkg3NUVGZjdMQ3NScDhUVmRXdktLSjlucEJrWmJWQUNTRXU3UGFIbHByelB2eDlKRUUyMFRWUlJn?oc=5",
+   "summary": "NextDC Courts Suitors After Goodman-Digital Realty Hit 19.9%    AI Weekly",
+   "publisher": "AI Weekly",
+   "published": "2026-12-10T04:55:45Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NEXTDC Board Rejects Goodman and Digital Realty Share Raid at A$12.25 Per Share - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeDh5Mk93VllyNVVvQ1NFNU1XT1d6NFhxTkh0OWZYcVFKT2QtdlhwZjJXb2drQzUxR1ZJLW43VDdqaWFRY0piRGJza05sdW5reUFTRVRhOFN4LWxoSVA4ampQSmZmbEFYcmkxclEyLUZLUFlXQmNjSllLZ1FLaXFUeVg2elNTbk9hRXUyMzlxRWh6SkxDekh6bFFBYVZVaGZFTmFPMEI2ZnU2c2tTZ0RwblROUVNVM2dUcVNr?oc=5",
+   "summary": "NEXTDC Board Rejects Goodman and Digital Realty Share Raid at A$12.25 Per Share    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-10T04:25:31Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Up 30%: Are NextDC shares still in the buy zone? - The Motley Fool Australia",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRHU0N19GVWJ0c0hJbFNTLXlaZV9BdTlTZ1YyZjlMNEg2YlBpdm9QcnBTeDNwUGJjWTB5N2x4MDc5Zmt0RVRmTWh4ZTRxMDFUbWQzb0xQdGFfQjRYZ2ZKanNEYjRjTDY1alI2SUt4cXZLcVMwLUNuMlA0aURNdnpSS1ZQZU9VV3Zl?oc=5",
+   "summary": "Up 30%: Are NextDC shares still in the buy zone?    The Motley Fool Australia",
+   "publisher": "The Motley Fool Australia",
+   "published": "2026-12-10T03:31:38Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Why Are NEXTDC (ASX:NXT) Shares Up 19% Today? - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNam1UamFtS2paMkxmSFlSckNhVjREMzBvU2F6R1pQUDN2Z1pfc2llRzdOTDYwaXMwNnM4MWd3SEhtcFZqdFNGQm82cEg2eVpMbGdYWUE0NWhKYUV6d0dVS2U1UVI0WFMzcEptRUEtMnZBNy1ZQ2lZTU1WeDJyNHBEQTExRlVLZw?oc=5",
+   "summary": "Why Are NEXTDC (ASX:NXT) Shares Up 19% Today?    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-10T02:57:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "3 ASX Tech Stocks Gaining Today: What's Moving NEXTDC, NOL8 and Capability X? - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMFIxRzVVVE9lQlg2OHVOTE1QcnktcXh4S0kxUHlvMXRDTi1NUjNYX3NiTWpjT0haX3lfaXVxYXduNUNENWhvWVNGMFBveTFyek91dWI4YUFpbkt3Q0RZMWxLdVpnejQ4Vm42aThZckpGZHN4NWo0T3Zhd1JCa1g3anpWNmtPM2VNMTlBUUJBWU5ZUndrMFphLXhzUFhRUXExY1hmVlZLNkJ4cXVxTk9ESTJn?oc=5",
+   "summary": "3 ASX Tech Stocks Gaining Today: What's Moving NEXTDC, NOL8 and Capability X?    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-10T02:57:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NextDC and miners lead ASX higher as commodities rally - Townsville Bulletin",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMVVsNUhYc0syRXowUFJpQjhQTlZkS2UyV0xzVkx6SXI0ano2M1N5UlhMdTUyZHFsUkxYUDhRNTB5RjJvS2YwSEtlOUxuNUdpZ3RnLWU2UGNZa1BBY2pPSEtsbDNhNVMzV01WNVUxT3VoVTBIbkVQemZkYmxmSm1lZVRvYi1kU0xxdTh0Z1g3SXN6Y1M4UWpsNlNENnFHOFZBdWdjSnM1VVRPakMyMklZZWdHX1ZVTnlPdWJYdHY1bUQ0YW53em1uNm1LeHprc0JtTmtqU29LZmlLU3ZwVWx2YmV2Zk96eWtFSnpzQXNaRzk5aWVyUUlrWkFHbU0zd091WVNKNGNYVQ?oc=5",
+   "summary": "NextDC and miners lead ASX higher as commodities rally    Townsville Bulletin",
+   "publisher": "Townsville Bulletin",
+   "published": "2026-12-10T02:40:40Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [
+    "QLD"
+   ],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Connecting the data centre construction industry in Australia - Inside Construction",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWVViNWZuQ1h1RXlBaE5WdUVuYzlQZVk3NUNxRmZnaGsydHZCYVFSM1NyZXMyM0g5SWVueUtxNVV5VjFTRXVIbDRkZXRoSGNJTnV3Y3c5MlFfR3Z6MEVGeHJydHJvN3MwV2dLeDlXRFRadDM3Nms4VjJ1TUJEWWZSMUlJdEcxcTRnVWJlMGFNY1VtV2tZa2dDM2g4X3BWNEdJSFE?oc=5",
+   "summary": "Connecting the data centre construction industry in Australia    Inside Construction",
+   "publisher": "Inside Construction",
+   "published": "2026-12-10T02:33:31Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NextDC shares soar as M&A fever grips data centre operator - Green Street News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWEZSNWFsWVA3bU42Y2gycTRiUTlfRmRqOVN3R3UtODRYNGQ3YXRyRFduZEFPV0JhcE12WDVSWlNrdU5sMjgzZnlsTmR2SGpGejBZaGkxdVlXYVp4Q0RkMTMyX0Z2YzJiRXJoSGZhbEgwQWk4UHRISlRkdEpmQnM1LVdwejlpSVJhbWphTGNSWldVOVZjYXVCbTNROA?oc=5",
+   "summary": "NextDC shares soar as M&A fever grips data centre operator    Green Street News",
+   "publisher": "Green Street News",
+   "published": "2026-12-10T02:32:30Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Goodman and Digital Realty push NEXTDC stake to the 19.9% takeover line - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcHhieGNNRnhkU243SDYxTFRYUTMyb3VpancyR2RMcUZhR1M4N0lLaHN6MVVDUjJLUjFsanIyeHNrY0lZaHBJQ3dTQWU1RHpOMVVzaTh0SzVLeVFrVlVabmZfTlNVby10cTE0aDhMRWJkR29DSlN5ZDNEVXk3WWdKX3N0ejljbHpDdmtVRnVqTlZ4VFpHXzg3RThKZHRsZw?oc=5",
+   "summary": "Goodman and Digital Realty push NEXTDC stake to the 19.9% takeover line    Startup Fortune",
+   "publisher": "Startup Fortune",
+   "published": "2026-12-10T02:17:19Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Australia's NextDC Open to Takeover as Digital Realty, Goodman Build Stake -- Update - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeWxjd01uLUI3elFQck9JZTVKb0JtLUlaR1hMa3VvMDk0cmhER0M5aGRtaDhJSHVZQmFjdFdJNzJHd3lZX0tfNFptOTZvLTlJSFg0MmxTOVJjSVcxS0ZxTnlOd25xcmZZdkxERWFtNC1hczFNSEZmUzNYQzk1VUtBY29VcVhVa1Z0ODNQdV9tZ0owMXowNmxSQmpYektOc2VHWEV5ai15ZF8?oc=5",
+   "summary": "Australia's NextDC Open to Takeover as Digital Realty, Goodman Build Stake -- Update    Moomoo",
+   "publisher": "Moomoo",
+   "published": "2026-12-10T01:42:44Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NextDC shares soar 20% as board tells Goodman and Digital Realty to make a real offer - Market Index",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWHpxZFE0V1V4MWZSaTBjVXg4SWFBOEhTZ0dnVF9WMEFmU1NkU2ZXREtDSjBVLWNWTlpIMURqRTBMQ1lYVnhWT29jWlpqMGRwREE5d214U3V4cWk1NHVzUy1MelI0emJCVWhiZ0JLYkwyT1h6VjhFTFdEU2JMSlFIaW0yQVFqLTBIUWlrS3pJaVp3NmVMSFpobXZja2RSZnc2VjRXTElRLVdpZmdDSmdyeHRBNG01R2hOV0hSXw?oc=5",
+   "summary": "NextDC shares soar 20% as board tells Goodman and Digital Realty to make a real offer    Market Index",
+   "publisher": "Market Index",
+   "published": "2026-12-10T01:31:36Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Amazon’s influence makes appearance in NextDC raid - The Australian",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdHdwVW9vdnNuVUxzR0w0WE1rRWZDVUdRSDlZdlQxa3dvdVlRUm54cE5NdmdYaUQ1WGg4Si1lQzZHNDVCT3J6T1FzOW5JRV9QNGdQWnY2SzYtblQtZWY2SFJXSXB4RVJESUtBTXNzbVpZVUs1X3N6YVVmaHQ3OE9kODM2MXdwR3lVcUhza20yR1JsVVBkazhiaW0tOFkwTnpraVp2b3JLQi13Y3hNeTg3UmVXSDh5WkgyUThzOXE0M3hrQlVDTGt1TkV5UTZxR1FFcGxFWnNmYmJKQ2xOaGl6cmtiVVUzWG9zTV84?oc=5",
+   "summary": "Amazon’s influence makes appearance in NextDC raid    The Australian",
+   "publisher": "The Australian",
+   "published": "2026-12-10T01:19:21Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Why Is NEXTDC (ASX:NXT) Reviewing Its Shareholding Structure After December’s Stake Acquisition? - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaTFPUzBZUTBSUmhjbXl0LVJ1ZmhMT19FTG9VVVplRGxIb2J0TW5jRnRZa2lyM01YUmctZUpuRjJiZk5oVnE4djlHc0Z4SkhSdkJfc0xUYjFiQUp2c2l1T1hTeU5PcHRaSkhaWVdOd1hzTmR0Q1pNb2E5bE00QWVuRHI5N2oxWUJmS0xxWGwxODU5cUVCUHNDSEJNeEctLUhDeFMwUzVGbTA3bzBBZ0wzVENpTV80dG5CQVozck1RTWJaOU1hZzJaRkF3?oc=5",
+   "summary": "Why Is NEXTDC (ASX:NXT) Reviewing Its Shareholding Structure After December’s Stake Acquisition?    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-10T01:14:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NEXTDC Shares Jump 18% as Board Rebuffs Goodman-Digital Realty Stake Build - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DV1dtaFV5LTh1clp5WUEwNmVCLUVkRUZmbHVic1BTT3YwZk9WTGkzSXN6d1JVOGM0aGo3TTRRRTM2dmJtODRTNms0X3RMRHNNTnlvMHcyTEhHV1NNb2RLWF9tNWIxTWU5dVBPMmt2bnZvQzc3RVE?oc=5",
+   "summary": "NEXTDC Shares Jump 18% as Board Rebuffs Goodman-Digital Realty Stake Build    BigGo Finance",
+   "publisher": "BigGo Finance",
+   "published": "2026-12-10T01:06:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NEXTDC Gives Response To Share Raid By Goodman Group And Digital Realty - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMXhSckFyaFBseFNyUTZVb0p1ZG8zbDh0eF9mT0dvMFRfZmJIZ0FHeEt1TnVURERKMXUwUVEyWGxaVnNGRFV4aVphLUZGdkpWa0pjZGN4STJpMXViaXBBRzEyZVZKN2JLWW56WkJMYUp2ZHFldXhhbkNCRFNpaC1WT052TVNBVmt4OGg5TWlIclR6bWZNQS0xSy04SUJHMVlYaWk3RU15OXZmcXFtOXc3Z1h0Ui1vUEhvZjVINk9vbVNXOVZJcTRrdTBVU3FKYS1OLUF0VGp6c1k?oc=5",
+   "summary": "NEXTDC Gives Response To Share Raid By Goodman Group And Digital Realty    TradingView",
+   "publisher": "TradingView",
+   "published": "2026-12-10T01:06:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "Goodman Group",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Australian Regulator Consults on Mandatory Firming Rule for Large Data Centres - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcXltVnVOWWZNRm9fdjJFbWQwRjJtSlpEVDd5NFNPVzZlZHRmVmJNZWk1d0pucEFrQjd4QVhXeHFzOHc3QkhxN1hQbmtnMVg5QmVxR0poMkwyTUR6R3hDanBsVExEajdJSkU5ZFBWdUp2WTBtWlRmYzJMcEJCM1psT1FlOW5WaTlKc1FLLQ?oc=5",
+   "summary": "Australian Regulator Consults on Mandatory Firming Rule for Large Data Centres    Wisevoter",
+   "publisher": "Wisevoter",
+   "published": "2026-12-10T00:45:00Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NEXTDC dares Goodman and Digital Realty to bid for control after latest share raid - Business News Australia",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcHhQNE5ldG0tNE5WbHBhMHBLY3VHcEo4aWU3YVZlTzNEQlpucnc0M3NUUmp2cGZiWGJDQkxCOTRROTNMNVI0Zk8xZjdlZUFzQmtBRnNKaWlGVjNTR0ljNjhkYUUxMG1nVm5tMFNwV0NvdGxhU0E1QWZRMnVPM1FHd3kwU05UZ2RfbDBiUjdRcU9zU21qemE2Q2VReERxdnpkd0tvLWF5X0tOcVBVS1lsa25LWjFVWkVURWV3S25JbEpQOG1Rem5RRTNWd19EaFHSAdsBQVVfeXFMTTl4eV9nX05jcVFVenRCMThaX0RRY3hyOTh5Zkh6djNYaUlmd2tlRnJpVlg1RE5hREtPQUtmVTQzdTA4Z2IxNzVKOUplSkRiNm1YWWhia1FHSmZXdi1jTjNhMFk2dTdOWGMyVzcxQzZPMnRUZFRHNzJ1akJhWFpPWnFGVVpHODJScGZvck1VMGF5X2ZUSzR6MlFjX0tWczZGTlNfdGdFUjQ4VmFQclR6aWhGUVAzZmRpbkJDZ3FUUV9LY2YwczhxVWUxTnRhdWV0am1uRldWQ0xTaE9n?oc=5",
+   "summary": "NEXTDC dares Goodman and Digital Realty to bid for control after latest share raid    Business News Australia",
+   "publisher": "Business News Australia",
+   "published": "2026-12-10T00:45:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Why NEXTDC (ASX:NXT) is in focus after Jemena revised power works for its Melbourne data centre - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcmF5VFp1cW9jQm1iVEZjdTdhdXN5bDBfUHBtdmNvV00zeVFuZU5hdmNzdnlhR2dFTi13bmNldzBhNEZhTlN4ZzJFTHpBWE1BNS1JSWFFSWxfRnRuWW41STNtNEVSSUFUbXdPSGFrS3pMSVdjdHAxQkRMQVhkaGtMVHd6NHhRWHZYZWwtbXVqWjI0LVBDdzlNb0s3QVZfOWNJcEZiSFBtZWVHcnBKeG1PRjNxUVN3em5pbGlERElXeW12VTZDMzI3RUxtRQ?oc=5",
+   "summary": "Why NEXTDC (ASX:NXT) is in focus after Jemena revised power works for its Melbourne data centre    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-10T00:45:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [
+    "VIC"
+   ],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "pubX Signs Five Australian Publishers and Two Media Agencies for Agent-to-Agent Advertising - Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOckk4aHh6QWEzcnJwd1c0X25RM2dGRkxmYVJ0T0w0VjhYYnZNTThlNm1QOGlDOWtORm4xYUd6ZmZDd3hDcHkteHFyRk5pTzNIODlvV0VOM25ZVDRFbEhXYlpnX3FkVUpIUEhKOFpoWE9OV1dNby1jWXlZeWgtbjkyMWxUOE9NdDFYZC0zS2RFNFpCMl9lbTRURmotQUU2dm9DV3lV?oc=5",
+   "summary": "pubX Signs Five Australian Publishers and Two Media Agencies for Agent-to-Agent Advertising    Wisevoter",
+   "publisher": "Wisevoter",
+   "published": "2026-12-10T00:34:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "AEMC consults on mandatory firming obligation for Australia’s data centres - W.Media",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZEJBT19aaVJWdmFBZTJIR0U5ak03azBwR2x2bkJzbVlLeFdlbDMxeGtwaUxGYVFQWVJoX3JQMUJ3NjJaSHA4TGQwU0tBdTBtUm45NTVxVlVRVGhqWURncEltZ3ByRGRkRVhPNzRKTEhzbDMyOGtCdHhyRHlhZ3I1NkJmRVpLVG9hOTNOUmJ5RFdyTW5s?oc=5",
+   "summary": "AEMC consults on mandatory firming obligation for Australia’s data centres    W.Media",
+   "publisher": "W.Media",
+   "published": "2026-12-10T00:27:00Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NEXTDC shares surge as board says Goodman-led stake undervalues company - Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWldXZk5FLXhXYzh4Z1NBSXp4cEtWRWVlb01Oc3dnUU9ydUJVZC1KUnhIZzlrMWFmZ1J1ajRPSGNTYjZTazRhSjdhWXhrLVYzeDFWZ0Y2Q0thOWQzTFV6aVM3NEFvMzVrY21iZDRPblhLelYtekotM19rWklZOFdGcHVFMC15WHpBY1p6eXhOdm1FQXlmekpIWjg5ckFULUdDTkszQ2lEcnVHaVZ4VVFEbmVNdTE1cGJaU0QwLTlQS0d2NkxqY0E?oc=5",
+   "summary": "NEXTDC shares surge as board says Goodman-led stake undervalues company    Investing.com",
+   "publisher": "Investing.com",
+   "published": "2026-12-10T00:20:49Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NZ clean hydrogen start-up Bspkl eyes commercialisation - DataCenterNews Asia Pacific",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVXh2Sms3cW9IZUJ4YTkyTmxZOExtMTA3bkVkRlU1NEZ0RFAwZ3NoamdLNmNybDYwYy0xQTFZMFExaUZhazVmQi1vN2tMcVFpeTFlY2pLN2VWRXBCSm5qRUFHTkl0X0czSzk0QVdQWlU1TDJ6TVFfMHRFOW1nQS1mcjJ5a2tneEZiNk9kN2l0blRlQVE?oc=5",
+   "summary": "NZ clean hydrogen start-up Bspkl eyes commercialisation    DataCenterNews Asia Pacific",
+   "publisher": "DataCenterNews Asia Pacific",
+   "published": "2026-12-10T00:08:18Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NEXTDC opposes $12.25 share raid by rivals - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT2gybGtUT2xjNVBYYV9mZ19hQ0M2ZDFGNjhBekxJRkc1Z1hBeEhJeXdFUDBIUnV3emFvdTF1RkY1RkJOVm8wYXEwZ0dCSFZpSkRHelhiZDBucW5zYmh2NUdMWUhwRVc3YmZmeTRZR1YyclVXYjBMa3ptZzN1ZmVhZ2QwYw?oc=5",
+   "summary": "NEXTDC opposes $12.25 share raid by rivals    grafa.com",
+   "publisher": "grafa.com",
+   "published": "2026-12-09T23:58:36Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NextDC pushes back against Goodman and Digital Realty as $465 million share raid intensifies - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZnpKQ2V5Y0FES0pnaTVVVjRXblBSUmVZbjFGTTF2UjEwTkl6YnRSaFZsd0hxazdCaW05c0lFSDZoLWNGMk4zaEhuWHpUa3N2SzRIemJ5UlhlSmZDSmtqM1padnlDSkV5ZWVySi1fbXkteVZwS3IyaXRMcFRBN0VJV0lsUGJGLXNuYTZ3?oc=5",
+   "summary": "NextDC pushes back against Goodman and Digital Realty as $465 million share raid intensifies    Yahoo Finance Australia",
+   "publisher": "Yahoo Finance Australia",
+   "published": "2026-12-09T23:58:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Nextdc Raises Concern Over Goodman, Digital Realty Share Purchases - www.marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVUt6LVlpVnBNTi1VQ3pMU1oxcWhERFUzT0x0VGR0OVVINDBBYTVjQ0pKOVBZaXVsY0pLdTU2QVE5U2dXWC1hNjRGSGJUZ0xRbXNUTTE5Y0czV2ROb3NPN1dGa0t0eTA4eGIwaGkwQWVEb05tUV9qY3lSeFdiX0dDem9vME4ydDNXQXVtd0FJOXBYZmN2QmduQXNKNUI3c0QyN1NtS29QNnNFTV9mbmFxeFNKbGx2REJPTWc?oc=5",
+   "summary": "Nextdc Raises Concern Over Goodman, Digital Realty Share Purchases    www.marketscreener.com",
+   "publisher": "www.marketscreener.com",
+   "published": "2026-12-09T23:14:17Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Nextdc Says JPMorgan Chase Reduces Stake - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdTYzMEpmU0FfM0EybGUteV9fVFpwUHdILW1MUmVvNklhU3ZXNE50cTdHNVd5TWhPZjlES192NXJDV2JYOUVFMlBFNV91bnRZcU9sZlhKaFh5azl2eGh2YW9DWWEtbEcwR3ZlYXBSNnJXT0lvTzZDX2ROTUFtNWFZYzhDWk9lT0Y5TzZHUA?oc=5",
+   "summary": "Nextdc Says JPMorgan Chase Reduces Stake    Moomoo",
+   "publisher": "Moomoo",
+   "published": "2026-12-09T23:11:24Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NEXTDC pushes back on Goodman, Digital Realty stake-building, says price undervalues control - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNb0dmS0djcDc1cTl4bXNtYkVHTWxQODZ2aENyNjJVVGZnTVJXbTZRSDNudXpOZjZMU3JxcnVsZTdjTDFvOXl4X1U3YllmX2JOT0VnNnFHeVE2Mk5wdUhiQ1NFSW5ZTDZkUVREbDUyT2NEWkhrTHMydG5sVGVhMHE0aXp1cUdQdzhjdkNudm1DZjRoNmhhRWE0cFNodWt5V1dsUTI5THhHNGNTQTR3bjRyRWE3R3o4QzZuWEJGZ0ZwMmpTMzNmVTIzSkd4OFptQm1MRkQ0eV9JVnhlNkxHYmg5TEk0VU1XVS00dUxZdG5mVGgtQQ?oc=5",
+   "summary": "NEXTDC pushes back on Goodman, Digital Realty stake-building, says price undervalues control    TradingView",
+   "publisher": "TradingView",
+   "published": "2026-12-09T23:09:31Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Nextdc In Talks With Potential Suitors, Goodman Raises Stake - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZUVUVGZ0RjRGczQ5MHkxY2x0WEhEd3B4R2pKTlpTR0pFVnlzajltR3BGWlZTOVRyNmtLSnhUQmNFVVpSdHhYMTQ5NW85NVdvMnVndEdwb1JkcHk3SmZnTWFudllNTkNKdGZSNHQzMkc4WWJSVFZpWW1LLS0zcXFWTnVWV0p2OFFLR1lnUll0emxKazFNdmNmSWVBTmFydjhjQ2FQcndQXzdjajlmT09Eb1NkSQ?oc=5",
+   "summary": "Nextdc In Talks With Potential Suitors, Goodman Raises Stake    Bloomberg.com",
+   "publisher": "Bloomberg.com",
+   "published": "2026-12-09T23:05:12Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "ASX Preview: Australian Shares to Rise as Investors Weigh Fed's Hawkish Outlook; Nextdc Slams Goodman-Digital Realty's 19.9% Stake Move - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcTIwYTR6ajAwUnh0bHpNYi1pc24tekhoWDFqaWhlWUJvVW1ZLS1RMExTVFZxQVZmZnNDMmgwQlg0NnphSEtCc0w2ZUV5bFpXcFZiUHJfM05GR28yMHF0dHRUZ0pEbFVjdl9heXFWRmcyTEd4dmN0TWVvZkVQVFZBSzdiZlc1TFV4c3lN?oc=5",
+   "summary": "ASX Preview: Australian Shares to Rise as Investors Weigh Fed's Hawkish Outlook; Nextdc Slams Goodman-Digital Realty's 19.9% Stake Move    Yahoo Finance Australia",
+   "publisher": "Yahoo Finance Australia",
+   "published": "2026-12-09T22:58:25Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NextDC is courting takeover talks as Goodman Group share raid confirmed - The Motley Fool Australia",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRDRUVjBNY0FSWnlLdk5tT2pwemh1Z3djZjJKS3F0T3hkWjVPcmVucmVQbkFIeFM2V3U1enE5NWxhVGctRlowckZ3VHVvaGo5Q0FibkI1MFBnVzdhTGtFd0o1Sk85ZGlVYXlySnBJRlpkaTRTQ2NoM185VE1sZl9WZFZsZWlyeUxlVzJ1TG5yYUZnSU4yR3VxcWVIRTN4Q1JrdFFDc2ZQcUdHUms?oc=5",
+   "summary": "NextDC is courting takeover talks as Goodman Group share raid confirmed    The Motley Fool Australia",
+   "publisher": "The Motley Fool Australia",
+   "published": "2026-12-09T22:52:44Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Goodman Group",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "The reality check: What 2026 taught us - Australian Energy Council",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oMC1tallOcFdyMXFJSHlsdHFDUFZrVjZUVTJZME9QdVh5NWZOSlhLZU1Yc3ZSNHlhVUlxemlmWHdETGh4d3VxYmVMcU1sdGVMTllHN1lSeTJXOG9TQl9JMUhwc20wMVhfeXhjTDJqeHRmTzNDelE?oc=5",
+   "summary": "The reality check: What 2026 taught us    Australian Energy Council",
+   "publisher": "Australian Energy Council",
+   "published": "2026-12-09T22:51:50Z",
+   "source_id": "gnews-grid",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Nextdc in Suitor Talks as Goodman Group, Digital Realty Build Stake of Up to 19.9% - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQd21MR1VReUdRV193QUM3NGhaZ0pDcnFSNFpzX3hKR1VjSDJFU3JsWk9OR2Fhenl5TjU5cFl3eF9sNHhFLWRBMnZfb3hWNGJ0TGF6MWxITVdiRlhObEx6SnJ3S29XTkdHMGN2WXQzS3YtZEhhWWVocTAxeTA2WFI3VnNncFI0Ni1Oek02YTJ3R2h0MWcyZU9yWDdlM3NJMFJDNlgxWEtlRzZOTDd2MkR6M2lWRmQ2UEY3Q3Y1OUdtUVpERGxpUXAzcEl0UkktclgxOC0zMDN4emZhbWs?oc=5",
+   "summary": "Nextdc in Suitor Talks as Goodman Group, Digital Realty Build Stake of Up to 19.9%    TradingView",
+   "publisher": "TradingView",
+   "published": "2026-12-09T22:26:52Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "Goodman Group",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Australia's NEXTDC board says Goodman, Digital Realty stake-building undervalues control - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdk5HRjZqX1p0bUVKV0JKMXZXOGhzbGMxZ05HcEVzS25XNUFZa0ZtRHUyV1hYaU5KYUl5QjV5dDRUUGFmbGNURTFuVk01S3ZLX2t1T0dfRktja1BvOWlVWUMyOXA3S0dQcXhUbU9aTEZ4b0FVOURKdGxIY0h0WWo2UFE5MTE5VmZHcjFRY1c4TWdub2JwLXVKQ2Ftelk5QzZwY3ZXS0NqOEVSeXd6amM2WExFRV90WU5jRXQ5TFE4QkJtYnBTNVdDZmlXcTlsaEVqYjNzRVhRTkJyd0UzTnJIdEYyZm9vLXltNlp0Rl93?oc=5",
+   "summary": "Australia's NEXTDC board says Goodman, Digital Realty stake-building undervalues control    TradingView",
+   "publisher": "TradingView",
+   "published": "2026-12-09T22:08:43Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Australia becomes latest victim in global wave of AI cyberattacks - Bilyonaryo Business",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMXpZcjhCdHdvSVptWWF1Z1JYN1hCQnVycEZXWExwVUVaN0M2c09pWmRUaWlTN3lfaE5Wck15bTBfOVB5WGc5WkV1ci1ac2JWX1JVeXpka1NoNTRCZklFV1BMRkxyY3h3OE81c1oxYW9hb05aQkxxZ2lMdXlPZWJNTUdqTXNVZGxzTVFQSFBfR2pET1k?oc=5",
+   "summary": "Australia becomes latest victim in global wave of AI cyberattacks    Bilyonaryo Business",
+   "publisher": "Bilyonaryo Business",
+   "published": "2026-12-09T21:00:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Data Centre Waste Heat in Australian Homes: Could It Work? - Energy Matters",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV3FRXzJmOVhDNkRGQWRHOWR1NUh3Vm9CQ09TVU5MaG1LUnU2Y19ocWNrT2Q2V1Q1Ykc0bFYxVS0weHBiSE9BTlhxZVpIVUlxN05TRFY0QVJMU1diTnNtdkJjNklpRi1xOFRSZWRDMzQydGpLQWpnZ05vWWVITk1DTS1aVzFYelZzYThPNGNEVzM?oc=5",
+   "summary": "Data Centre Waste Heat in Australian Homes: Could It Work?    Energy Matters",
+   "publisher": "Energy Matters",
+   "published": "2026-12-09T20:00:00Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "AI pivot putting ‘new pressures’ on Atlassian’s climate goals - AFR",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZjYySE1yR2FhU0NkRnVWYkFuZHp4RGZlbWYtR0lhVTA4Z0dQVkRMYlU5am51N0huLUhXcGplMnVxZGs4N1dJT3poWElYeks3OUFFSHF3N2FjVUFaSFFuODk5NHVyTlVvZ0hsWjU0b2FzNkpBUVJMQk5oaVZmM0lVZkRjWnhaWmRNMHdVNHZfMmU3TmNOd2RJSXFReEhfdmdiYWl4Wm9qOFZYR1MyM3VJN1dR?oc=5",
+   "summary": "AI pivot putting ‘new pressures’ on Atlassian’s climate goals    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-09T20:00:00Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Australia Post Breach Exposes Imbalance Between People and Companies - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcmN6R1NZUEZfbEc5Z2t5ZXo2QTlVUWpKMlE3M1E3U1llWHZULWVVVklJVDEyaFJJTHUya2hjZHRkT3hDT3ZHdkV5OXBXX2ZBRENkSEs5eHlfWl96MzNrTHRxVl9QRzdRdG9nZlRkYjFFYURSN3Awc2dmM1VpNHRjcXRZYk1VX3JlQXl4dzNWRjdFTkpPRnJFMndn?oc=5",
+   "summary": "Australia Post Breach Exposes Imbalance Between People and Companies    JournalArta",
+   "publisher": "JournalArta",
+   "published": "2026-12-09T18:45:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Australia Blames AI Swarm Hacks as Woolworths Breach Hits 14 Million - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeEVLVFpTZTdvUUNWR2JFS3hKcl9CYmg5elYtTFVuOU1WR2tsUFJ2OVdQTFA0ZThfMEZURjRDdzE5QkdTbnhPVFAtRmc2RVhCQTZXckZzWDlxOE1Yc3lqZFpYVGNoYnpiWjVfcmMzNlZYUjdxbnhkbVctRzhJVVFmTzlLeF9RMEtKck51YWVLZDhwaTQ?oc=5",
+   "summary": "Australia Blames AI Swarm Hacks as Woolworths Breach Hits 14 Million    JournalArta",
+   "publisher": "JournalArta",
+   "published": "2026-12-09T18:44:51Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Miners lead ASX higher amid cyber crime jitters; Myer slumps, NextDC jumps - Brisbane Times",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa1ZRQ19QY1FVbWJQZlZNRGFjbGlJY1lLOHk3TXZ4QUxmRXd5TU9iTFdyWEZZUXo5UXVGUE1NQi1QMTNkOVRqSEcweXJhS0hGTk50WDMwd2h2U3p4Qms1Yy1iSEV1akYzNnN3WFkzTTNTd2k4U25aQkhBX3dmc2V3UlNfb1hmU2ZvS05Ld0VFM2xlOEVIVnBfaV85eG01dVZ5VmMzNGprQVlTSFJkN1U3T0EzMWRkVjl1VUV2R05yOFpQRjEw?oc=5",
+   "summary": "Miners lead ASX higher amid cyber crime jitters; Myer slumps, NextDC jumps    Brisbane Times",
+   "publisher": "Brisbane Times",
+   "published": "2026-12-09T18:10:16Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [
+    "QLD"
+   ],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Miners lead ASX higher amid cybercrime jitters; Banks slip, NextDC jumps - SMH.com.au",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2FjUl9XVVBkNlFqbjJyOUlxYS1vUmxtVHVXZ3QwaG5pd2gwZVE3YkxLdzFLSlgyMk1KU0MxSF9PYTdQeUh3c0lFQldaOXkydmZab3ZoQmVrVm9SMjJDLXBxdnBJcnREcmlCS3JlRkFSU2tBYUdjeUV5Q2stZU5xOUZLQVZpaHVVbUZCVkdwMUxyYVFGMVBpVzRZMmZKb2tiTGhoZzI2Z1FHNVdBYzVhWUpjZGdLY28?oc=5",
+   "summary": "Miners lead ASX higher amid cybercrime jitters; Banks slip, NextDC jumps    SMH.com.au",
+   "publisher": "SMH.com.au",
+   "published": "2026-12-09T18:10:16Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Does NEXTDC (ASX:NXT) Trade Above Fair Value After Power Delays? - Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zSXcxX21JLTJlOUZyR08zMzFrUHhDWUIyUjlFUzBBdV9pQ1JKcEh6ZXNiLXdWYVk1Vko5NDBTeU16UHpmQjU1Mlk3SlR5cE1OUUtocm9Zbm1PaURGdl9GWmF4U2tQRVRTcFoyMnNYQWhaaFlCSmFyM1U5T1g4eUk?oc=5",
+   "summary": "Does NEXTDC (ASX:NXT) Trade Above Fair Value After Power Delays?    Yahoo! Finance Canada",
+   "publisher": "Yahoo! Finance Canada",
+   "published": "2026-12-09T17:12:27Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "EdgeConneX enters Finland with €3 billion data centre investment - Intelligent CIO",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMDR3ekxlUzBnOGZDZFlXYXB1MUVfdDI0ZDgzTFdYSklzWkRnd3A0QlB2TjliaWgzVTc4OVFXZFM5WDZKZEVjN1A3dElDMVh4b0pLc3NiZkVnODRtUzU4MXFXb1NOM191QU5lTUR0NjFZVEZoTU1zczBwS0phTGVhZzMxZGEyLTF2NlNadmRBLXVGMHpUZDRPRnlZWHBwVW1jSVJmNXM5a3h5UlFXVkZR?oc=5",
+   "summary": "EdgeConneX enters Finland with €3 billion data centre investment    Intelligent CIO",
+   "publisher": "Intelligent CIO",
+   "published": "2026-12-09T17:00:44Z",
+   "source_id": "gnews-grid",
+   "language": "en",
+   "operators": [
+    "EdgeConneX"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "ResetData secures AU$200m lease agreement with South Korea multinational - Data Center Dynamics",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXNnOEx1REliWVc1ZnktUktXamJFbWpBSldQbGRDUU9SRHVOaHVOVGl6MnBoa1RmYS1DRTRNc3MxXzlKQXNzcDlaR1hrVWVjUi0ydWNXWTNWY0xlVVFGdW9heUlQRjZUMUl5Z1FmRWdCTG5sdFZUN1JpejF1UEFqN2V5M3BQLXlZUGRiSV9HUHp4aDMwOVNSNjJuZDdOVDlZZmx1UVZld01fakRhQ01mY1BWUnJ1dw?oc=5",
+   "summary": "ResetData secures AU$200m lease agreement with South Korea multinational    Data Center Dynamics",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-12-09T16:26:05Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "20261204_DOW_Initial_Template V2.3.xlsx - AFR",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTmc5cHlZVjNXQjhHVHZLWC15dHNEZXZ1WDByRjBReTYyUGcyV2NtRE04bV83SEZydmtQbVdzSEpiSG9yLUNiV296ZzdpcUNyWGhLbzI4MWpKeHRtT2MzSVNDemtvMS1QcGMwQVpqUnNaR1RpeFZhTUgtbzU2ZHJzeDA4NmJYWWxkTW1MTFpsSQ?oc=5",
+   "summary": "20261204_DOW_Initial_Template V2.3.xlsx    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-09T13:16:36Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NEXTDC Ltd (ASX:NXT): What Did Block Trades and the M3 Power Update Signal? - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTERqX0lLcmtrZHItdVhydWRWeUFZa1REMEpfeUdYV3VEbVNZRkVybXdQLUQ3Qk9QM3IyZDVWYTJEWUVVWXdWeEVPQzlBX1JVNlJCdmU0NFhqcjQ2RDZrRngxNksxa3pQTThaYlFHMEp6STFpUTlUZU1NbWNUeGxCLU1sb1R5Q204ME54YkxacHdWelBRWkJKQUsyS05jeXp0aVY5NG9kdkNxUzNMUnMxU3phdkZIbEJBNEVpbkhRTQ?oc=5",
+   "summary": "NEXTDC Ltd (ASX:NXT): What Did Block Trades and the M3 Power Update Signal?    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-09T12:07:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "How Is NEXTDC (ASX:NXT) Adjusting Its Data Centre Expansion and FY27 Guidance? - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR0Vhc2prYnJ1eDl6bXIwN01yTDRBdDBTM3VCMjdIZUVGQndhOGNoX3c3dTI2cDRSS1BfZDQwLXZHY1RTdW5HNm5nbGFBdVVKUWtyZnJVNVYxT1V6UkRXRUpuUi1ublN0LU05Qnh4MFNZcmNHLTQxUlJFZ2ltY3NObnZ6cEQ2WHhGTU5pLWZXeHFFRHVIZFpfLWllc1NjbnY2RnJXUHpKYUVCbklmMWpsNkMzZw?oc=5",
+   "summary": "How Is NEXTDC (ASX:NXT) Adjusting Its Data Centre Expansion and FY27 Guidance?    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-09T11:35:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Goodman and Digital Realty edge closer to NEXTDC takeover line - Certified Strategic",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ0ZNa05aU25kNFl5RVBmZm1lQ2xOU1dJOTgzRU9vM0pRS09RMi11RFp0TjRBR2V4d0pOdndMS3lqU05wbldmM3laSzN2d1MtdGlHUmpFM1FTTTkxa0FsdGFJQ1VGMDlZVVBEMjNqQjloY3BJVzBqeDI4SUpCSHRqSDJPNVJVWEFWWTlBUGFXRlZMa28?oc=5",
+   "summary": "Goodman and Digital Realty edge closer to NEXTDC takeover line    Certified Strategic",
+   "publisher": "Certified Strategic",
+   "published": "2026-12-09T11:07:29Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Overload Protection Tools Market in Australia: Size, Trends and Forecast to 2035 - IndexBox",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYkpwQjVqbGFnNzhoX2s2UWk4QWk4YS1PdjYxNTdSU1dKUjNmcVpOcGJzTnRSV3dvSnh2bDg3WW43MzhJSTNwZy1zNlNQSUFhSTJPekJHMm1nYUFUZ1hRUEZZVkhNWXUzdDNwVC1YQTMtbkFRcUh3WjczQ0wtd0dkcGZoaHFoUTk4YXN3OE1iamRqZGxTSURaZWNNRWRaS3lMZmUzZmxqSmgtdmFOay1VeUhlX0dxaE0?oc=5",
+   "summary": "Overload Protection Tools Market in Australia: Size, Trends and Forecast to 2035    IndexBox",
+   "publisher": "IndexBox",
+   "published": "2026-12-09T10:42:34Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Capacity crunch threat to green grid goal - The Australian",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONnRTRlBSYklBUm05Z0dUZmJpa3diMTd6OVBEMGFndUxvYmlDRjVpUUxUM2tUMDI4THE2UmJtNmctVHczMmNWM1NmaTlrdm9PeXdxaVJnSS0wUGFuQ28yUjRfSGk5MDBiOXdzWDNNck0xUmVhRXlfZEpkV2R0X1UtejBWSDR0ZVQ1MjZleklVbUlUUXJzdy1adWdDd0VnanFGOUQ1c0pPZ0tpT0xraDVQb1VSVXhaYmt5SE42MEFPTVBxbDdUQlBIUmJiWEFVaWMyZEZkaFpwQ2QxaGRlUEdhQWtVd2hSQ3B2a0ZmekRoOHM5TjdhS0xfdkZUUzZKMV96V0Zqb2xfRGNfY0E?oc=5",
+   "summary": "Capacity crunch threat to green grid goal    The Australian",
+   "publisher": "The Australian",
+   "published": "2026-12-09T10:06:33Z",
+   "source_id": "gnews-grid",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NEXTDC shares climb after revised power plan for Melbourne data centre - Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XNFlQeTFGbmthcDNtMmpZWGZzQmdNdGczYTJJTUpuVTM5cm9mYkpmNk9RWi1zZ3ZiaVdUNHllSmQyTVF3UmgzcGpvVWx3X3htREVOU3Vic3lXcGgxb3hrOUU1SEk0OFRoX0htWDMxYXotMVFJeFE?oc=5",
+   "summary": "NEXTDC shares climb after revised power plan for Melbourne data centre    Crypto Briefing",
+   "publisher": "Crypto Briefing",
+   "published": "2026-12-09T10:02:34Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [
+    "VIC"
+   ],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Singapore’s DayOne Plans $5.4B Portugal Data Centre and More APAC Real Estate Headlines - Mingtiandi",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNY1puSTAyRGZwUHphWm9Cc2l2eGFWUFNzSGtkYVJHc29OVUQ4SWtGTWJDV2JlVl9sZ0hHLURVQlZQdm43em1uWjRGb0dJMGo5V053eTZtTktSdHZVNnFkZXBVNU4tazhBWDl4UGpLTmhsTUgzOThobTdPZFhQWjdxdVJOTUk1NFpmaGQwWldUTS1JSG5ORVF1TkpHVURwN1I2SzVTRGJuWVdGTUh0TllvVGJKV290QTFRZWI1N0JnZDZWVXA3ZHY5aldVdnBtQQ?oc=5",
+   "summary": "Singapore’s DayOne Plans $5.4B Portugal Data Centre and More APAC Real Estate Headlines    Mingtiandi",
+   "publisher": "Mingtiandi",
+   "published": "2026-12-09T09:07:44Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Cyberattack Takes Australia’s Biggest Supermarket Offline - The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZjZ4LU0tZWduNGV3a1lQLTVkdC1kQktIbkN1YmFKX05sSFZHYV8xR2VWa0lnZHhDNmhsZVdsY2ROODFpSWVjRWFHOUd0TWtLdlFuSFRuM0doYXp6eXRHak5rZ19wRm1YYXRUcERjM09zNTBwVDFGRGY5WHBjblpkN0huekY3UVlhNmhGT0tLRHItdnlZ?oc=5",
+   "summary": "Cyberattack Takes Australia’s Biggest Supermarket Offline    The New York Times",
+   "publisher": "The New York Times",
+   "published": "2026-12-09T08:03:16Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Goodman, Digital Realty raid NextDC’s register again to shoot to 19.9pc - AFR",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObGpfOVJuT1ZGLW9jWjJ4NEx1V1k3dmJ0QVZ1cXI1bC10cVBnZVpzN1o4TEo3MVpNUTZ6a2xrQ25qVDNqYlVkWWNZeVBWVWxCYTdHcnBianBTTEtTVmw4cFIzNGNXdXNlSXNFcmN4WUkzWU04OWJNSi1rTjBja1k4djUxc3MzYXlMOFI3TmZhQ1RXNmFiWkl5RVZ0aWJnMDkwZkZlSk5Xa2VzTE5YTXJjNXhHNE01UQ?oc=5",
+   "summary": "Goodman, Digital Realty raid NextDC’s register again to shoot to 19.9pc    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-09T07:51:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NEXTDC (ASX:NXT): How Its Capital Review Reshapes the Data Centre Pipeline - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTlRKelhhYldtc3A3V0dZdFFDMVJwaHB0NEVCempDbm1HNUxnUDdQajRzTVlRSEVIYXd0bnMxMkQ2VExRa2ZQY2oxR2p0cHlOczJwamluaXpNZW5aQXlyZFZ0OWE4b2FleHl1Mmw5MVROMUlOY2I0Z3pUdVZybV82bzl0R1dpNmlqM0tGTHFkTzRVTldJLVRybXhoOFFBV08zUkZld2J0S0ZDSWNySnc?oc=5",
+   "summary": "NEXTDC (ASX:NXT): How Its Capital Review Reshapes the Data Centre Pipeline    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-09T07:44:00Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NextDC Shares Double Off Lows: What Is Behind The Lates Move? - TheBull.com.au",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS3hlRVFsWG9MbHQ1VkFZaDhJQ3ZtUXJiUWtnVTkyWU1oMm1STnN4VW8tUTZlZ1JQcUhsTDJMMkN3R01uTUM1WHNpVzZEVEVQV0pQUzR6ZWw3ckVFMEVudDJJN01JNWJYTWk5b2FNeUQyeUVVYk9qM0xXdTlKLXBXX3Z0NTZTVDJ5WlA0RkxiX0JwQQ?oc=5",
+   "summary": "NextDC Shares Double Off Lows: What Is Behind The Lates Move?    TheBull.com.au",
+   "publisher": "TheBull.com.au",
+   "published": "2026-12-09T07:40:40Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "EdgeConneX Enters Finland with €3 Billion Investment in Vaasa Data Center Campus - Business Wire",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR2dKa0czTGduaERSRVB5TkJDeVY0cnhfbk9yWWpzZ3ZNc29oVXd3YWlDVFRYUDIxaTF2dUtpQUx0SDhLY1F0aFZJQmhGcmNKQWR0ZHVXczI1S192STJtaHg4OU1VYlE5bWxMVDJRclNoV3ByZUExNVkxN2VCeWVEOVZ1S1lQbDhlZDdVRElfRzAtXzdmRzkzU0tQZ3VDS2FBM3pydHMtYzNkNGFjRlMtcDIwSU9tU3hBNFNTMWVXd0J4X3Y1TzdtNjlDZVV0OThlbklGMExVVG9GYWVKOUE?oc=5",
+   "summary": "EdgeConneX Enters Finland with €3 Billion Investment in Vaasa Data Center Campus    Business Wire",
+   "publisher": "Business Wire",
+   "published": "2026-12-09T07:01:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [
+    "EdgeConneX"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Australia is on the front line of global AI cyber threats - AFR",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVmtIcVVQMEhIMmduaDJ4RWI1UFo1MzVmTkJQNWxvMjVhWDdNZmh0aFlYdTA4V2FuemZ5NWEyZk9IeU16Nk5URDdKd01zVW15WVBkYm1PN0pqYlJ5ZjBlNlllTXlBV3NQZTluQWRpQ3otMk9uMWJKMVBtSm5zVHZHdGZFTjNMaVRTRVdZeS1rbElHTVRnVXRyTGY5d3RGQW50OGpHVTVxMmd4aFNW?oc=5",
+   "summary": "Australia is on the front line of global AI cyber threats    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-09T06:55:00Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NEXTDC revises power connection plan for Melbourne M3 data centre ahead of 2027 infrastructure works - Construction Review",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaUNNNEZRRi1PdTJOaGtoaHVQdDZJRkl6SXRrNE9xcHpqWUpPQTM4RkVOdDM4U3V2dXMyUDRPczhIRG9EWHZwVE40MFJmM3RnQUpWcTVQbmRkaW9qOTNuX1drXzJLVUxueGRaNXZ4UXRaRE9MbGRiRUY4WHBOZWNCdW1DaUEzMUsxRXhSLVMzOFJYa0lFSlRYeVVSRmtDUmx0QkVTa3VTRWFSdzhSb1laMWlNUHNXUk84RzlBczFQaERueXZMc1M3bGJKU3Z0YW9JUlVlRQ?oc=5",
+   "summary": "NEXTDC revises power connection plan for Melbourne M3 data centre ahead of 2027 infrastructure works    Construction Review",
+   "publisher": "Construction Review",
+   "published": "2026-12-09T06:46:55Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [
+    "VIC"
+   ],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Goodman, Digital Realty lift NextDC interest to 14.9%, seek approval for 19.9% - Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdmJOYVZOd2l3QXlxR051c2RHOFBXdk5UNnZ2U0RaVHFfZ0tJeFRvQWljSm9nVmRRMHRRX2F5b2drandQZ2c5X0ZhOFBVWDRzaXNTSk9iWlRvYWtITFNubU8xTld2dGZGY1lBV3Rhb2JGdkl4WFRmU1hqaFVWT1lWX2szR0hXOGp3V3N5U1g4TmRnZWo4b3BwdG5fUG5JRHFKRWtWUlMwQUE2QVZDVms0WDhKbFZGQQ?oc=5",
+   "summary": "Goodman, Digital Realty lift NextDC interest to 14.9%, seek approval for 19.9%    Telecompaper",
+   "publisher": "Telecompaper",
+   "published": "2026-12-09T06:33:31Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Japan targets 20GW of new AI data centres by 2035 - Certified Strategic",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnVBbE9Hbk1XWFpJSWd3N3dLUnpBMi10Y0I3ZllMVFF2dEFZYk8xVWhSSHFKU19JTVg0UUtXVnZOT3RDcWFnY2J0SnJkSHJHeVVpbFFLZ3JYMEw3WDU2b2R6MDQxY0p2UVpVWGgzZ0tHQ2xFemo0bU51MHhseHdOTGMzWEpCSGkwam1KXw?oc=5",
+   "summary": "Japan targets 20GW of new AI data centres by 2035    Certified Strategic",
+   "publisher": "Certified Strategic",
+   "published": "2026-12-09T05:53:11Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Data Centre Imports Helped Push the Current Account Gap to AUD 37.7 Billion: What It Means for the Aussie Dollar - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWHhaQUxXb01uUWZMT2doNlhBSU8tQzQ3RzYzX2xXQXFmb2JwaVdvUWlvMzNNR082aUhIVkc1cUR6SFlnTHlINk5fbjhRQ2VnYXJCdUROcUJ1Qk42NzcwampkaVZQMnFvUUsxdnB3YkdpWGNNS0Z6eTZMVFEtazdyVldCQTd0ZTljcVY1VkEtcWlKUHBsaGpERDJJd0hIUkZXVXZub2o4SjJ0SHk3NExNRU5GN2FaV2pkdk9FcUJ5bFNVQ2JyZWN4RDJKQlAwWVR3cXdhQ1BOZnhJaGUwZVZjRzlLOVhCaTQ?oc=5",
+   "summary": "Data Centre Imports Helped Push the Current Account Gap to AUD 37.7 Billion: What It Means for the Aussie Dollar    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-09T05:53:00Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "NEXTDC Ltd (ASX:NXT): What Does a Large Block Trade Signal for Data Centres? - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNTRvOWVHR0pZNlNoRy1IWW1MLVZGX211VnR2azJUVHBYbHRGcU5HYXphQlBQV2ZEaTBGcHZjb3h4ME81NEtsWXlFQVFoUERVc3FnMHJTTFg0Z1Fnamo0U1kxbXFsbHJra3FXVmVHN2U5eThJaXZsWnJUTEJBN0JzeTR1TlBMQUpnZVNUNlpXaGhhMURCT0FoeGdManp5TVdtTE5HOTM1cWZlandXNWZ1Z21jRkFyRzhuUEhnTVV0VlA?oc=5",
+   "summary": "NEXTDC Ltd (ASX:NXT): What Does a Large Block Trade Signal for Data Centres?    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-09T05:52:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
+   "title": "Goodman Group launches fresh NextDC share raid through JPM - The Australian",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUkYyTzFuSWdIaU1aS2E1WWJLaXNQNF9BUXZTZTFCODJzYTYtTjVUMEtfSFBMYi00ZzRodHVCdGJvTVU4eE5lbi12WnBERXdaSFQ4U3BvU3gxbmtoYkg3Y1o5SEpTUmtVWVFZOTRrZHFFZUQxaE5ISzRvZzVpWkE1UzV4ZmhqUkVpNWhzZWxiNHpjQzdBQ1dha1RGN1ZQaU15MHVBazNwNlZCQWtlRkNFcDlKdk9lbkljeERnSDl3OXJpVWp2RFlIWjdVOERmTDBRSmVEU0ozU0lDUmZPWVZV?oc=5",
+   "summary": "Goodman Group launches fresh NextDC share raid through JPM    The Australian",
+   "publisher": "The Australian",
+   "published": "2026-12-09T05:33:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Goodman Group",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
   {
    "title": "Why is Nextdc stock surging today? By Investing.com - Investing.com UK",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOalRCWmhqbkk5ZEZCdTNyUDV6YWVSTm1TeTJXUjJpWDRxdVFUd3NBWG1jRURRZ1pod21EbTdEZXF3TUpOVVhidDdoWDZvQ3ctQ1lQNVo3WU9fRFMwajNOenkzYkVEQkw5U1VtbC1nWEZGeVVScEJHbFBFNDZqbExHNUh3Mm9Db1h6V254RU1kQnJYWDUtcWVpdGFB?oc=5",
@@ -155,6 +1307,20 @@
    "first_seen": "2026-12-09T05:12:50Z"
   },
   {
+   "title": "Goodman consortium lifts NextDC stake to 14.9pc with help of Canadians - AFR",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMDFtWko1ZkVBenRoaGQxY09SVnVlT3ZZY1lReWtLdVdBMXRXN0txWmNva2lnUGRzc3dkaTVTUU5ES2JvZnNUdXZyLXIyb21DYTJoeDZkYXJWZ3hIdFBtY01VelVjNjdzVUZMSl81eTZzZmw1RGNzbE1JLXVJQzJ5TXFWMzJyeW1fN1lidWpVdi1VSWNqeE50VVhyazZBUzZKNTVDajNfZFEwUmpYbVFMbmpTWUpHa3ZFcVpLdjB3TWNiU2t4d09wX2p5bHhDc1ZiVTV3?oc=5",
+   "summary": "Goodman consortium lifts NextDC stake to 14.9pc with help of Canadians    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-09T01:14:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
    "title": "Data centre operator NEXTDC shares rise on revised Melbourne data centre power plan - Reuters",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSEpkVUxzc1lyWTFQSGNvTlVOcXRfSURIaldOZE9pY3Zld3M2dVAyTS1BRHppRzdGbHRFNlJHTG9CSFlIZ2Zpb0h2c2lxLU04VzV4TlB3SVZzVHVyZlZCbTFBWnpNSHFVYm9TaU9kbld1eUVQWGFwbV9JYThWYkFuZlNmNzU3elI0Y2R2aFI2ZlY3XzNKdnpZc1NFclZDOGtVdlEzMXM3Y1Aza1ZvTTNqaWdWTWRNN1lZdWNiYkZIOFJMcFhIOGxmS0NGa211SGlw?oc=5",
    "summary": "Data centre operator NEXTDC shares rise on revised Melbourne data centre power plan    Reuters",
@@ -231,6 +1397,18 @@
    "first_seen": "2026-12-09T05:12:50Z"
   },
   {
+   "title": "People | Gladys Berejiklian News, Features and Galleries | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GZUVpd3VqMUMyU1N4S0FxYnhTUV9IRnlVeWsxTkwtcnp0T0VPVktCVGwyQ2VYdG9fcl9KV1ZjZmM5V19XY0IzUVk0ZG5Yd0NfVHplNU9ES3cxQ1Rn?oc=5",
+   "summary": "People | Gladys Berejiklian News, Features and Galleries | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-09T00:31:34Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
    "title": "Topic | Film review | Australian Financial Review - AFR",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUeDc4OUxOd2FTQWNuX3Fyd0doM2dXUVhQanpWMldLaVB0NHZMWHpaSFRCZVFOM3BHckZZY1pTdDVPN1publhjWnFfTnFjRlNzaURpZg?oc=5",
    "summary": "Topic | Film review | Australian Financial Review    AFR",
@@ -265,6 +1443,18 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-09T05:12:50Z"
+  },
+  {
+   "title": "People | Glenn Stevens News, Features and Galleries | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54c2JlRklxeHVXNGU4bmJmSmJCcEdRMlpjYklKUG9QbUo1WTYtcHFUZVBidnZkVlgteGQwaFpCdk5yaWhzYkQ0WUlZb2QzSmtZbnJlNzFDYzVPS05obzU0?oc=5",
+   "summary": "People | Glenn Stevens News, Features and Galleries | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-09T00:25:37Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
   },
   {
    "title": "People | Warren Buffett News, Features and Galleries | Australian Financial Review - AFR",
@@ -453,6 +1643,18 @@
    "first_seen": "2026-12-09T05:12:50Z"
   },
   {
+   "title": "Australia Post Hack Hits 5 Million Customers and 335,000 Current and Former Staff - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd2hjNXlsOC02VV81Njd6Wk9NbVNFQTZ3a2I3YkVGY0hibl9vTjFUVEVPaHhqcmMwNW5Va0RkYmZ0cWxMdUVncHdrdThKTlV2bGpXeGx2b3BCblZPbmlGM2prb01OUlhMRmxjaThZdlNTZGJPdEJjV3dvUnc4MzYtN2E2ODRUYmxyU1RSRk85eERnbm43c05VVTVKMFN5SVdVSnlSWERfVXFOWG9Yem9zWmhIUWV1MEpSd0VV?oc=5",
+   "summary": "Australia Post Hack Hits 5 Million Customers and 335,000 Current and Former Staff    JournalArta",
+   "publisher": "JournalArta",
+   "published": "2026-12-08T22:58:43Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
    "title": "Jemena Revises Electricity Works Plan for Nextdc Project - www.marketscreener.com",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZEpUSk9ERXFRdlZXZTVCQnZybFVsR2RjaHZ5aVFnLTE2YTQ0ZDNxOFFDWUVUcGdIRUlrX2Z3VFBPQmxDaUF6eTVBTVJTa3ZDeVRtaVR6b21IWmdyRlJhVVRaa3FTY2tyM2JqWFlvajRkeVBTazVjMlZHRnhMN3daRlVOTlI3ZjZya1ZEUDhoVEVranJaWGlyWEllWjRyZ2NtRnBUN1c4dmlrTG1UR3c?oc=5",
    "summary": "Jemena Revises Electricity Works Plan for Nextdc Project    www.marketscreener.com",
@@ -629,6 +1831,18 @@
    "first_seen": "2026-12-09T05:12:50Z"
   },
   {
+   "title": "Australia Post Cyberattack Exposes Data of 5 Million Customers and 335,000 Employees, Raising Security Concerns - InfotechLead",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMTlwS01McTlYbHVNREFmSnpuRHpxMmZwNEdnSW5zZUJNLW55bVhhclB2bVNfZXQ0N0N1X2FKZ0wydlJEWkVLTXA2RHZ2UFpoS3d5MFp2NE1MTllGbEI3alpPQkw5anRHLU1aVTVJYWRVbjhQYVF3OFlOM1FZbnduZ2xCU1h5QU5sN3FqclU4ZjZwaWN6aUtYTHZWbEE1aGdkazZNQzNiWG5ZanZhbnNvVlQ5cWE3anNuRHowVFdVeWlUYnFwclNSTWlwbzZReEtYb1k5aFpXR3lpZGhmUnBwT2p0bDPSAewBQVVfeXFMTnFmWTEtQU9pYU52ZXg5aFB4elZwcXVMS2pEWjNDQUNHSWRVY1Z2dS1qRHl1bGsxRnhSYmo2R19lWE1rTHZ1THFPNm5fZWRyQ254NmRCU1ZWd0NyV1hIV0d0ODVHM2lDaDRweDNTTVM2WHNxREVzZW0wamdqUUFjMWZrY0gzQkpFSjNZVV9MLVZPQkt6Y3V3RVhVanNMT3E5bkxrU05yZ3VzZ3NmUU56czlQQ3htM1QwSUFMOFlHMFcxa3dHd2lOU2JhejVuVkZGQjQ1NFItR19QZWpfTW43Rk1kZXBjbU45SmVRdmU?oc=5",
+   "summary": "Australia Post Cyberattack Exposes Data of 5 Million Customers and 335,000 Employees, Raising Security Concerns    InfotechLead",
+   "publisher": "InfotechLead",
+   "published": "2026-12-08T16:31:36Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
    "title": "TerraNova and AirTrunk commit Rs 79,000 crore in Telangana summit - The News Mill",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMC1NYkh2d245dV9MeG96VXdfSnNpZTViNHkyWWJuRWhoMlVoVHBURnBOME9ELWxJdW5SV0JVQzhDOXdhQktROUpNOUVTaEdTVjVCbHNCU3lUb01zYmIzSXJxeTFuMFYwZHZianJMaWthVHFST1pPN3lCT0xRSGFXRUpvRnJ5blFNZVUwdDFRc2Q1WVNGbm5KNjZjOUhZdw?oc=5",
    "summary": "TerraNova and AirTrunk commit Rs 79,000 crore in Telangana summit    The News Mill",
@@ -713,6 +1927,18 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-09T05:12:50Z"
+  },
+  {
+   "title": "Australia Post Hack: What the Data Breach Means for 5 Million Customers - Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSXRoazhXUFlTUjAwVHBFUHJQN1RqU3VLUFI3SGhDWUxCbTNuZVg1X1NsNlBZV1d2eHRxOGpOX2dDSGlvV0E1ZmJHM0FLY3Nhb3AzdlVHaXBKdHRSb2pXeGtUbUJ3bmFDWkkwNDBKbDhoLS1HSVBEaVQxX1ZIUE5nZ25seWxmMDRwbzFFc0xKQjFlUUozSDVrNGJ6cXhCSHZzQ09QQ092b2o1UVlpcThNQWJObw?oc=5",
+   "summary": "Australia Post Hack: What the Data Breach Means for 5 Million Customers    Around Prague",
+   "publisher": "Around Prague",
+   "published": "2026-12-08T11:05:28Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
   },
   {
    "title": "Andrew Charlton vows Labor will not repeat US mistakes on data centres - The Australian",
@@ -1148,6 +2374,18 @@
    "first_seen": "2026-12-08T06:56:32Z"
   },
   {
+   "title": "Australia DMO Guidelines & AEMO Grid Risks After Snowy 2.0 Delay - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVVJUSFI2Q3FqUmNlRW5Veks1aVFLRnBTMjUtOHcxTjNQcjdtUFByZjBHeUFqaDhWeFdYQnBBUW9pLW5oWXJxcV9iOGR1VllmUXhWYkNBck0tZmlIVmVGa3AtOGpTeUJxOUFoc3JXenpVMWVabmMxeUlMR1Z4djNQZjQ0S2dUSXlaTnROQ0t5ZGRrcnZTT0Q5anhmY0k3cjZuaXc?oc=5",
+   "summary": "Australia DMO Guidelines & AEMO Grid Risks After Snowy 2.0 Delay    JournalArta",
+   "publisher": "JournalArta",
+   "published": "2026-12-08T00:48:00Z",
+   "source_id": "gnews-grid",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
    "title": "Are AI data centres the new election battleground? - The University of Melbourne",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc1lHS01WaWFDb0dQa3c5d0NfbTc1akhqZ0tTNjNmR2QzcHh2RnNEWWdCZkNhZVpSanIxRjNSLVY3UmpwRGl5ZERvQjJIcWxnTzZOSjhEOXJza09aQmQyNnh6MU11NW01NVhOczNHbEtGNUpvd1RNX2FGX0hiM21jVDhpMGpoVEJmYXZYNzdORmZSQlE?oc=5",
    "summary": "Are AI data centres the new election battleground?    The University of Melbourne",
@@ -1264,6 +2502,21 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-08T06:56:32Z"
+  },
+  {
+   "title": "NEXTDC Limited (NXT.AX) interactive stock chart - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xUTFxVTVISkFPRzNJVTQ0YU1fbjdPLUliX3FVVl80NG5tQ2ZFWXZnbFBQTmdvWkt1YmowUnlQbjNCZk90Y1VyYmxBZGEwd3piSVhYTzc3eGg0Y3Q1?oc=5",
+   "summary": "NEXTDC Limited (NXT.AX) interactive stock chart    Yahoo Finance Australia",
+   "publisher": "Yahoo Finance Australia",
+   "published": "2026-12-07T20:43:21Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Interactive",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
   },
   {
    "title": "Chinese Firms Expand Data Center Investment Across Southeast Asia - SuaraGarut.ID",
@@ -2338,6 +3591,18 @@
    "first_seen": "2026-12-06T01:57:39Z"
   },
   {
+   "title": "Topic | Paul Scully | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ENnpHdlVoV2xSdWt0STdObUh6LTRENkctWktVcGhvSVFHMnp4QnBtZ2ZqS29YOFNNdEtZT0pZLWcxb1ZrSG41ZWMxZzdFZVRyMGhFcg?oc=5",
+   "summary": "Topic | Paul Scully | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-05T12:22:54Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
+  },
+  {
    "title": "Topic | Centuria Capital Group | Australian Financial Review - AFR",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mN2ZYRE56MXJ3N2w1UXRldU42Wi03RHVCV0o2OTBIS0cyUkRHT0NjRUZGZUE4RVRvRXc1SGVrYzdDNkFwTmQzcmdjUUQyd1FoUTVmT3lZY2Nmb3ExQmh3cw?oc=5",
    "summary": "Topic | Centuria Capital Group | Australian Financial Review    AFR",
@@ -2745,6 +4010,18 @@
    ],
    "states": [],
    "first_seen": "2026-12-05T02:43:06Z"
+  },
+  {
+   "title": "This Founder Raised $47 Million To Keep AI Data Centers Cool - Forbes",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVZtT1RwVjdQX0w0aHBGUjJubDhGUjVFMHFGMmF1MUN3X19zaGEzdHo4bXN2S1g3Z0F3UHFPT2EtMEFCMVR4bzFHS3dVekVISVRBdHRuemJwZ2VGNUFVT3hwX3djSlFXWXd6bTZYb0RSMEtTQ0FQSEp6UGgxamt4MERJWjJ2dExuQmNwSzJkTjhwZmFRcmxiS2JkRTJ4RWxXd3ZZTVRadUhnOUdUa1hn?oc=5",
+   "summary": "This Founder Raised $47 Million To Keep AI Data Centers Cool    Forbes",
+   "publisher": "Forbes",
+   "published": "2026-12-04T11:00:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
   },
   {
    "title": "Inside AirTrunk's US$20bn Investment for Japan Data Centres - Data Centre Magazine",
@@ -3255,6 +4532,21 @@
    ],
    "states": [],
    "first_seen": "2026-12-04T10:28:21Z"
+  },
+  {
+   "title": "Blackstone-backed AirTrunk to invest another $20 billion in Japan data centres - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORkhGTmlfTDlTSW8wV01hRlFFeVVoNVpWRi1GV1BDNXVDOWJlVmdFZVVYeU5taUVnb0FBUkpITDBaRXlGbnp4dE8xNmdpcUFWNW42bzhkdk5kM3IxeVJ0MTVsWFNrZWg5bjNsckxucVJIY0daVk1IbWY3U2k4cDFmZF9aN1g5eC1WbDdNYUwyQjZYdWhaV2JWaENCUlZUZlA5R3JyUzRmVWNlZ3hWdUVGZW0xSG42ZG5ETXBJZWp4R0NjYTV5SUdIX1JHMGtmVU5LdEpON29mRTUxUUF5OUhwQg?oc=5",
+   "summary": "Blackstone-backed AirTrunk to invest another $20 billion in Japan data centres    TradingView",
+   "publisher": "TradingView",
+   "published": "2026-12-04T02:25:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "AirTrunk",
+    "Blackstone"
+   ],
+   "states": [],
+   "first_seen": "2026-12-10T09:06:24Z"
   },
   {
    "title": "AirTrunk Plans About $20 Billion for Japan Data Center Buildout - Bloomberg.com",
