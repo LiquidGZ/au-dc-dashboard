@@ -1,30 +1,17 @@
 {
- "fetched_at": "2026-12-12T10:50:16Z",
- "added_this_run": 23,
+ "fetched_at": "2026-12-13T08:56:02Z",
+ "added_this_run": 0,
  "total_items": 4115,
  "earliest": "2019-03-18",
- "errors": [],
+ "errors": [
+  "gnews-dc-au: HTTPError: HTTP Error 503: Service Unavailable",
+  "gnews-dc-au-2: HTTPError: HTTP Error 503: Service Unavailable",
+  "gnews-operators: HTTPError: HTTP Error 503: Service Unavailable",
+  "gnews-grid: HTTPError: HTTP Error 503: Service Unavailable",
+  "gnews-zh: HTTPError: HTTP Error 503: Service Unavailable",
+  "afr: HTTPError: HTTP Error 503: Service Unavailable"
+ ],
  "per_source": {
-  "gnews-dc-au": {
-   "in_feed": 71,
-   "new": 9
-  },
-  "gnews-dc-au-2": {
-   "in_feed": 58,
-   "new": 10
-  },
-  "gnews-operators": {
-   "in_feed": 100,
-   "new": 2
-  },
-  "gnews-grid": {
-   "in_feed": 11,
-   "new": 0
-  },
-  "gnews-zh": {
-   "in_feed": 0,
-   "new": 0
-  },
   "dcd": {
    "in_feed": 20,
    "new": 0
@@ -32,10 +19,6 @@
   "itnews": {
    "in_feed": 20,
    "new": 0
-  },
-  "afr": {
-   "in_feed": 45,
-   "new": 2
   }
  },
  "by_month": {
