@@ -1,25 +1,25 @@
 {
- "fetched_at": "2026-12-25T00:57:01Z",
- "added_this_run": 31,
- "total_items": 4692,
+ "fetched_at": "2026-12-26T00:44:08Z",
+ "added_this_run": 34,
+ "total_items": 4726,
  "earliest": "2019-03-18",
  "errors": [],
  "per_source": {
   "gnews-dc-au": {
-   "in_feed": 58,
-   "new": 7
+   "in_feed": 53,
+   "new": 3
   },
   "gnews-dc-au-2": {
    "in_feed": 62,
-   "new": 7
+   "new": 12
   },
   "gnews-operators": {
    "in_feed": 100,
-   "new": 13
+   "new": 16
   },
   "gnews-grid": {
    "in_feed": 8,
-   "new": 0
+   "new": 1
   },
   "gnews-zh": {
    "in_feed": 0,
@@ -34,12 +34,12 @@
    "new": 0
   },
   "afr": {
-   "in_feed": 28,
-   "new": 4
+   "in_feed": 19,
+   "new": 2
   }
  },
  "by_month": {
-  "2026-12": 1244,
+  "2026-12": 1278,
   "2026-11": 1708,
   "2026-10": 1569,
   "2026-09": 53,
@@ -65,6 +65,145 @@
  },
  "note": "Append-only archive. meta.news_days_to_keep controls the site's default window, not storage.",
  "items": [
+  {
+   "title": "‘Where’s our cut?’ The northern Sydney suburb at the epicentre of NSW’s data centre boom - SMH.com.au",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUHh2TWpsTmlUaEo0YTVpTVVYVWQ1TXExaVA2b1pJdkxKZmhVcGJrem5lZGZiNDhLTmhBWnZocmozTnE3Y2xkTjV3Y1ptVEc4X3pBcXdrRENsWU1SUWFENjVhUHg5bVBQNENkN2J6NW51ekJnbUEwa1FJb3dDQ3IzbDhZblFTcVRzMlVDMW43cFJCWUlPbGZFUlZySUNocjlhNlBFamtnamdVSmt6UW5sc2V2M2ZFMURUZDhUN2pSeEM4V2lkSUJoX2V6ZEFyaWtxQjhmSEV5aTV5QQ?oc=5",
+   "summary": "‘Where’s our cut?’ The northern Sydney suburb at the epicentre of NSW’s data centre boom    SMH.com.au",
+   "publisher": "SMH.com.au",
+   "published": "2026-12-25T22:30:00Z",
+   "source_id": "gnews-grid",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "NSW"
+   ],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
+   "title": "New York extends data-center moratorium through 2027, lowers power threshold - dukagjini.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNclJBMGh1ejdzaUpfdjMxUGFVcV9jVXpFWko0OThYQlZGSHBjRHlqSXRMbUg3SE9vYkFMYk44eUo3cVNXTXJ4dVFqSjZyN0dZWjNuRXNlUmtsaHVVVnUzZlA4TEx1ZmlkU2pYNUMwT3dGa2QweVFFMGdDdjh3Q2tQTUFQVzE0V0pSQUNIZTNZNjkyWGFVQW1IclJLUkxJQ2JmWGY1MEs5RWx4dEpReVdxaFBIMA?oc=5",
+   "summary": "New York extends data-center moratorium through 2027, lowers power threshold    dukagjini.com",
+   "publisher": "dukagjini.com",
+   "published": "2026-12-25T21:33:47Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
+   "title": "'Building towards the next phase': data centre developer pushes ahead with project - Newcastle Herald",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN2YwZ3JtQVcwaUF4RTdMQm9CTDZpZ1NRX1ZPZGFlLXRPYXVGaEx3MEFuU2RGSFFWWkl1d2c3VXVtWHRtVnBMcTJYcXRTbVFsRHdJc1RhQ3h4SF95NzNxbGRscXhkbWpVZVJNUUQ5YjJKd0k3T25NRG1vTHh3SE5EZjlCc2NVZTdxakhSaG9MZ2t1c29KUC13MEpqbXBDMmNPYVp5OUpCN0t5eGVqY2MtSk9aRERuTHRGbjF0ZnZFRGJMbTQwYlhUbA?oc=5",
+   "summary": "'Building towards the next phase': data centre developer pushes ahead with project    Newcastle Herald",
+   "publisher": "Newcastle Herald",
+   "published": "2026-12-25T21:02:16Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "NSW"
+   ],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
+   "title": "Infratil leads brokers' 2027 NZX picks on CDC data centres - B2B News",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMWtQVHpZbkdTUk5tN0R4QmJFM3Q0Mi1XWmt0M3lxWnBNYjBBeDYtWEZkWnIydVRmZFBxbmhuc2xIZUlYMlNMYjY1bk40MWdPaDdRU2xILXJmcDNjeUdqM0JOQjExcW04SEFqQ3hIUFNXWDYxQ0xSMHpNRGtlWmI2ZEE4UDRGbUhkbHlfT093?oc=5",
+   "summary": "Infratil leads brokers' 2027 NZX picks on CDC data centres    B2B News",
+   "publisher": "B2B News",
+   "published": "2026-12-25T20:43:45Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "CDC Data Centres",
+    "Infratil"
+   ],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
+   "title": "SoftBank’s $500B Ohio data center bet tested by unit IPO pause: Bloomberg - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQ2RyX1J6NzRaYjk5SWZkV2Z3NXZ1SUdFcVI3Y2ZVZ0wzWDBBQ2lNa0J3UUJXZDRzWDB2ZmxIZEZXUFpoVFItWnBnLUpNLWlSeXprVi1FcWdVcDhiZ2o2MmswUnJGRzAtc2puSDI4azNTMlFMUHk5bnJhdDFkaXdjYzBidmZVTWQyRUR1UFNkOTZRYzB0TVpiSk42dHRGOUF6UDRMVEkyem9XOTA4czE3d0lDdklvc1NfOWpJVE41RnlWRlBtUWlmTWUyMFhkem8?oc=5",
+   "summary": "SoftBank’s $500B Ohio data center bet tested by unit IPO pause: Bloomberg    TradingView",
+   "publisher": "TradingView",
+   "published": "2026-12-25T17:22:38Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
+   "title": "Fortescue files Green Compute trademark for data centres - Certified Strategic",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN2tZNDdaakhqVEU1d2VLM0VmNTJFZlpLRW1US2dyOEZ3U3pGaXFXdExtelJxd0kxS1lCUjJscnV0bV9RTV9tM2oyVUVfcFNkV1hZN3hXakpoQWlZNEFudW1ENTFTUFdmb2JmbXJqS0ZTZU9EVUlLYWlMTUVCNUxNRG5EVEgtalBaV3VtZ2ZpTG5mT09LTVFFVw?oc=5",
+   "summary": "Fortescue files Green Compute trademark for data centres    Certified Strategic",
+   "publisher": "Certified Strategic",
+   "published": "2026-12-25T04:12:21Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
+   "title": "The five big moments that defined Australian business in 2026 - The Australian",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcm54ekJOSXdSSFIzeUFlbGlaZjVkeUF6clVrMW1vYk1uU1pBcHRyT0ZISWltX01ScEZ1LXBWbjhVY2Y5a2F3QXU1UkJWbm1TWlkyQ21EMTQwYlNLVzZSNE14YlJuN1lxUE9qTFVBYVF0d0R3V1BnWlBoYTFQc00yZEl0MDJTVGE1bjB4NmtoeVZwSWduYklITWNGWTVoWVhZOW9kNk1Kemk3d3NFcmgyZWtDN0hHbWlBbjUya3hXeEdrTWRMMUJaU3ZfeW1NYXVVcWNEMDJWbnNKMEZHZlB0b1pWYlhzZ0I3em1kRlNUNnFuMFRvZ29sOFh5UQ?oc=5",
+   "summary": "The five big moments that defined Australian business in 2026    The Australian",
+   "publisher": "The Australian",
+   "published": "2026-12-25T02:31:14Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
+   "title": "Masayoshi Son’s $500 Billion Data Center Bet Tested by Unit IPO Pause - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdU54bVloa3NGQmdHblQtTWNnS3NnMlNrbDdseXBxdHhCRkxiQkZTeWxIOXdJRXJhVU15TG1CSGd5M2dVUDJrYnZiUmo2LWlmY3BZSWZ4aUp2T2czUnFGOUs1RnpsbVk0eXdqd0xORTFhbTJFY2F2bTJDdHdNQU1hVlhsXzY4VWxsMU5BYjhHTlM5RkY5NVdyVDhrbk85Q041cEl1VHdkQmpLR29Bby1xVE5OTFQyZl9RM21Vc0Iwcl9LbFdERmQ2Mw?oc=5",
+   "summary": "Masayoshi Son’s $500 Billion Data Center Bet Tested by Unit IPO Pause    Bloomberg.com",
+   "publisher": "Bloomberg.com",
+   "published": "2026-12-25T02:03:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
+   "title": "Is this the end for Nvidia in China? - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQmREbUNzYWVrY0x1aXdCTnZYdTBSVGNtQWJCalhVQ0tIY3RZcFlHdjkxdGNZSjd0NXNwR2cycWRIQXZTNW1TREo1ZW10cGw3R0dURHV6MWM1UDlfMWZCNXVJb3lWMmwtcDdkcF9VQ1VzYWxKMmpsYVlMMzdtbWxBZlduZTB5R3J0Wnc?oc=5",
+   "summary": "Is this the end for Nvidia in China?    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-25T00:17:00Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
+   "title": "Data centres aren’t going anywhere in 2027 - Forbes Australia",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZzRzQWFEMmZUQ2pXYmdpYjNIQWZuT0FlOW1ZTW9RSjR0QVVwM2JtM0VBU1YxM0xyMTY3Q0RBOHZrUkE2ckYwVTRLT2FjTkJYUzJWSU1fRWNfd2JtSUV1cGZfQjNNeWJtS3MxUXVQLUNMbVdEdHVkcG5WMFU5RTlwc3V6Ylo1VmNQT3dhaQ?oc=5",
+   "summary": "Data centres aren’t going anywhere in 2027    Forbes Australia",
+   "publisher": "Forbes Australia",
+   "published": "2026-12-24T22:04:00Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
+   "title": "News | New York imposes sweeping data center restrictions as opposition spreads - CoStar",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZk5vcFd5bnFXTmRLeUtsSl9JRXBGMUxFUVhaLTZVQVY2MWhGUE00bzRZakxvSEIxamFtY2VIVHl0c2IwVkpMN19tMWw5dEh4SF9obmZ2RG1naDNXUUVJV0JWakE1clBPdFJmcDZRWHR6VlpWNGxYNG1GeERTcE5ST1FQSkx2a3VkU3ZlRmdQNHh1cU9GX2tmSVBUd0RMcUpFeG9rODAwcl9hblpZNmRnLXNlaw?oc=5",
+   "summary": "News | New York imposes sweeping data center restrictions as opposition spreads    CoStar",
+   "publisher": "CoStar",
+   "published": "2026-12-24T20:19:53Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
   {
    "title": "Fortescue gets serious about building its own Pilbara data centres - AFR",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbUE2eXhnUURYeHhxYVd6UHpSdW53cXRqZmlJcGFfRWFIVjhBZ29vMkIzQVNsX2NCbkRZVVppcXg1NUY1Y09mbHpXc2YwVURaT19VYU8yeDY4V29DVWhJMkIzYnVVZTRZWW5MRFRXTnc0dzgzU1U3VlRyRnhjcm55LXd3SGltaElhTENTTjNjalRnblZaM21vZHhaNHQ0d2x6WHRNWXhTZ2VCdW9lOHlQWUdteGkySTVWOGFr?oc=5",
@@ -114,6 +253,18 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-25T00:57:01Z"
+  },
+  {
+   "title": "The Race for AI Superintelligence Could Come at the Expense of Human Intelligence - International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3aDBIWTNDeDZTTmNPeEhuRUdwS2FKQUtYTVFEcmZNY2k3Z0JqVnFBX1Rlc3BoY3lmaUExTC1DeVJMRG5MU0QzR2JxTXdZc0FmMnZmRWdrUVlTOVF4REt5SE5Pczk4R21zOEdIU09FSEd5WDhYdlE?oc=5",
+   "summary": "The Race for AI Superintelligence Could Come at the Expense of Human Intelligence    International Business Times",
+   "publisher": "International Business Times",
+   "published": "2026-12-24T12:04:30Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
   },
   {
    "title": "Megaport in talks to supply $140m worth of AI infrastructure through Latitude.sh - Data Center Dynamics",
@@ -322,6 +473,20 @@
    "first_seen": "2026-12-24T00:59:54Z"
   },
   {
+   "title": "NEXTDC (ASX:NXT): ASX 100 Data Centre Group Funds Its Contracted Capacity - Kalkine Media",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbDh4VjMydE1QUzdUbnRGZ0RNbUwtNXNZaUFjMUVCcHkzT2lybWRaZ3M5cklFNjRwYWI4eG1wYVIxS0JHNWEzNG15VUZHV2dZS1FqeG9fRmRFTXoyNHJBYzRmTHJCVmRlU3VPWUF3dUpNdHBQX2JkWWkzNWllVDV4cnRaQklEQTU3ZU5KQ2czSXpqbmNSTGJSdFhsSmZLS2hacHNwTU5Kdm1rWDg5MlVDNktlZ0RjbGY1QTR2aUZFbmRaam9OeEJN?oc=5",
+   "summary": "NEXTDC (ASX:NXT): ASX 100 Data Centre Group Funds Its Contracted Capacity    Kalkine Media",
+   "publisher": "Kalkine Media",
+   "published": "2026-12-23T23:39:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
    "title": "US and China agree six-month extension of Busan trade pact - AFR",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT3llZ0FBamFnbjhrNGJJcE93bVk2ak8zbnlmNHNkMFEwZG1FQ19fbWIzbnRZUkc5UjRlMXBJckVneWdlTGpibGFyRzBPQXlWQlJsUlJEeXIwY1ZYeFR5X21qaHoyS2w4QlVtYl9NbG5rUGJtR2hzMnF6aVVwUXpuY0l1bkllejVrRDdsaDJyZjlPTnFhM1lqTERmLVJEbFpERjY3ckhCTDg4TjRjcFlfMXcyVTk?oc=5",
    "summary": "US and China agree six-month extension of Busan trade pact    AFR",
@@ -506,6 +671,18 @@
    "first_seen": "2026-12-24T00:59:54Z"
   },
   {
+   "title": "Long-Ignored Software Flaw Opens Door to Bangladesh Government Networks - International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xZHE4UEJGX3RaVUtZQk9yQVpkaWY0dkFZUzRDNDgyYzZKRkNKd05Kbk5WczhoS0s3Q3JGTWJuQ3ZNbzM3MEx5ZEY1Y21hZmtBcVdGRHZZU3Y2LU54a1NCa2ZSXzljWWZxc0FwTjNoMl9YUQ?oc=5",
+   "summary": "Long-Ignored Software Flaw Opens Door to Bangladesh Government Networks    International Business Times",
+   "publisher": "International Business Times",
+   "published": "2026-12-23T11:40:21Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
    "title": "AirTrunk Founder Buying Sydney Builder in $325M Housing Push and More APAC Real Estate Headlines - Mingtiandi",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRW53Y1FocGZFMExSNnFOSVN1MG9pYXltV2lGRy1mX3k2SUNZSDRrdTVPamk4M2o2YXBBQ0pvR1NjSVBJRzlRQVBHWkhCLTF3T05vQ0wwZVZZVHhPSTBvLWZBT1VVYTdCSm9kUENqYzByRkRwR1dna2lYc0pvcDdNRjNLTW1LWlRMV21MR3BNSHBpQTBOT1VNOXczUGlrU1BTX0hYdkRSNzhRTlJsaDRPeHdrMXZzS3piLXJlUFhhdF9SZkxRSDE3VFI0UXNka1ZPeWV3S3VKbnFHNGs?oc=5",
    "summary": "AirTrunk Founder Buying Sydney Builder in $325M Housing Push and More APAC Real Estate Headlines    Mingtiandi",
@@ -520,6 +697,18 @@
     "NSW"
    ],
    "first_seen": "2026-12-24T00:59:54Z"
+  },
+  {
+   "title": "How Will WhiteFiber (NASDAQ:WYFI) Deploy Funding From Its NC-1 Data Center Loan? - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjlNRXEtc3RNRDJyMk8zN0N0UUdZeUlkbzdSc29MN3FCN3ZQSDZoZkhHSkFiRnA2Zm1YMnNuYnlyZUhISG5jUW9SN1o5NHVqWG5sMW1PbzZNR2FuQmNiNzV5WXVqVU9RR1cybjZVS1NFUWRBVXdiR25DTWhieHRqODFKSmZRenBCbVF0TDNoR0RNbi1TVWtEZGZuSnVvcng5TDNjRXpBT0x2bU5yZzB2UGxyRS1LUQ?oc=5",
+   "summary": "How Will WhiteFiber (NASDAQ:WYFI) Deploy Funding From Its NC-1 Data Center Loan?    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-23T10:48:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
   },
   {
    "title": "European Energy deepens Aussie renewables partnership with AirTrunk - Renewables Now",
@@ -588,6 +777,18 @@
    "first_seen": "2026-12-25T00:57:01Z"
   },
   {
+   "title": "CoreWeave plans US$ 6.1 billion, 140 MW AI data center in Mississippi - W.Media",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWUFDNVZwdmt2NkVfd1Aza1ZxUGFpb1RpaHVTbUlFZWJ0TGhmTVlrVDR6cHE0SHprZ0NCRndaSnJnbF9tS1pqcTd5UG5pazV3bVpXMFA4ME8xNkM4aXc5cnUwb1o1TXlOY0xJejd4ckxyRWR3M2pYVjgyYXc2LTdwSW9Nc2ZUaDJCODRuTg?oc=5",
+   "summary": "CoreWeave plans US$ 6.1 billion, 140 MW AI data center in Mississippi    W.Media",
+   "publisher": "W.Media",
+   "published": "2026-12-23T08:37:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
    "title": "Anthropic lines up lease at AirTrunk's $3.7bn Hunter data centre - Green Street News",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ1J4aWltME5ibHBFMC1vZlJUUU9BSzFoWHNpWEdWYm0tTmNCdjJFU05wOVFqWm1CN1JUQXRYYjJiNW80bGFQbllaS19sTTYwRGM2blhicndSbEhfejJVRzBFb0VjWm56Yzl2VWpRVWQ1MVVfTEJUazFUSlNLWnhVdUUwRFk4d3UzU3lfY19jd0Y4ZmxJc2U4amdjZlkzcTFh?oc=5",
    "summary": "Anthropic lines up lease at AirTrunk's $3.7bn Hunter data centre    Green Street News",
@@ -600,6 +801,32 @@
    ],
    "states": [],
    "first_seen": "2026-12-24T00:59:54Z"
+  },
+  {
+   "title": "Top 4 FTSE 100 stock picks 2027: Rolls-Royce, IAG, Barclays, Legal & General - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZVN6UGgweEE0RW9uN2tXY0c5WHU2Z1F4Q1JQMGdTdUxxeHcySmlhRy1NRGhKSFdrenhQUXBQdGoxUEhnQ2VTdjhQZWkxYTFjMGtXVklkaEZFbHlVUmFzWUtGcXRGQllxS01CdDNoR0VGcXl2UXVDcld1WkFkZzNhRk0wWldQX1pGaE1LVk1tMDlGY2ZyYjYweFlNRjNqdFVUUkZ5QjVLalJGUXduUzFka1c1dXlfdkE?oc=5",
+   "summary": "Top 4 FTSE 100 stock picks 2027: Rolls-Royce, IAG, Barclays, Legal & General    Invezz",
+   "publisher": "Invezz",
+   "published": "2026-12-23T08:34:30Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
+   "title": "State Street Corporation Discloses 5.02% Voting Power in DigiCo Infrastructure REIT - TipRanks",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaFZXRVpac1RaU280U08wa3V5N2hoQW50X2ltYUtvZE1pOVFBU09RMm90eHJIODFTekowVlFQbzFpY2pQLXY2bGo1UTlYM3ZwYTVieXBDWkR3OVFTMktVRklraXhiN3QxVjZadnZ1Sjh4SGZuQ2hOSzFnM0J6OGF0bVo4MktXQkdSUW1PdFBJUGdhQ0UzTm00d0YwUWFNVk8zd1FkSm43dk9KWmVwVTV3b19OeHRZdWpRaVBhOU9JN3NfdjQwNmRSTTFNb2VaV0U?oc=5",
+   "summary": "State Street Corporation Discloses 5.02% Voting Power in DigiCo Infrastructure REIT    TipRanks",
+   "publisher": "TipRanks",
+   "published": "2026-12-23T07:57:28Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "DigiCo Infrastructure REIT"
+   ],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
   },
   {
    "title": "NEXTDC Limited: Class Action - TradingView",
@@ -881,6 +1108,18 @@
    "first_seen": "2026-12-24T00:59:54Z"
   },
   {
+   "title": "Market Chatter: Toronto-Dominion Bank Faces Regulatory Hurdle in Data-Center Loan Risk Transfer Deal - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdlVzUjNoWFROSDNITEllS1lIS1V5NzdFeHNFLVdxLUlsQ1dkNnB0V3gxTVhpQTdYbURnVmhrNU05VTZ3bE81RHN5U1M5czh3ZFF1MzJsVVdSazVrX1puRGZQYThqeVozOFphT3JtM3F3d2x6Nm9tMk9FRld6a1JLaFZvLVljb0IxV3hHaVpialgyZFlNaVZlRWJUVTE2bExTU0k3VFVkT3E2SjVNUmFmRWV3?oc=5",
+   "summary": "Market Chatter: Toronto-Dominion Bank Faces Regulatory Hurdle in Data-Center Loan Risk Transfer Deal    Moomoo",
+   "publisher": "Moomoo",
+   "published": "2026-12-22T19:05:26Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
    "title": "ACCC approves Anthropic’s lease of AirTrunk data centre - Lawyerly",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRGFRdUpySEg0d2pXWEVLd2lMUVlsX3ZoU0VPdm9mTkdZeGRaVzBhWmdURG1ETUx4QlB4bnI3NDI3S05feEhmcUtiNDE2Z1VKUERuNXprSFlNcWRDaVllNEplbUVjR0xfc2lBMC00cFdCV0ozNThzWXB6Q0liNVZrRE8waDF5UmJ6LUNJ?oc=5",
    "summary": "ACCC approves Anthropic’s lease of AirTrunk data centre    Lawyerly",
@@ -893,6 +1132,21 @@
    ],
    "states": [],
    "first_seen": "2026-12-23T00:52:13Z"
+  },
+  {
+   "title": "Blackstone-Backed AirTrunk Lines Up S$2 Billion Debt Package Ahead of Singapore REIT Listing - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqblVpYjJ3RlhtTC1qdXRKSnlTeW54U3VXTmI4S1ZGVUVOeXVnV18wWHRhaEh6bWNNeXF4Z2hBaWZqTVotWUFGYk41OXkzM3gyV1RCY3UwQml5UXFlMkVhRWx0S0ZVa0FQbXZkRUI5cmxkdzNRQVE?oc=5",
+   "summary": "Blackstone-Backed AirTrunk Lines Up S$2 Billion Debt Package Ahead of Singapore REIT Listing    BigGo Finance",
+   "publisher": "BigGo Finance",
+   "published": "2026-12-22T16:39:49Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "AirTrunk",
+    "Blackstone"
+   ],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
   },
   {
    "title": "Nextdc Limited Market Cap – ASX:NXT - TradingView",
@@ -1011,6 +1265,30 @@
    "first_seen": "2026-12-25T00:57:01Z"
   },
   {
+   "title": "Australia’s Albanese Needs Some Luck After Years of Global Shocks - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQl91aDd3NzVFSVF4Q2NpY084Z0lEWS1kaml3VXMxNnNhM0N2WVdvTlJwY1BOTmFzTE83dmR2ZzJ5cjgtYVNhemxodEJ4a285WUg2dVVXdTFEQmRIa2FfTnh0d3oyX0lQOTB1eXYyZC04YW1LdGFrQUMxNnRwY2VnZi1JV3lLTXIyYTZCaUZuWHRuVEJYTHdFOHJ5UU5NT1FxeTBaT29IUG41eXpBWFhmdThCOE1vUnViMTBF?oc=5",
+   "summary": "Australia’s Albanese Needs Some Luck After Years of Global Shocks    Bloomberg.com",
+   "publisher": "Bloomberg.com",
+   "published": "2026-12-22T10:59:19Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
+   "title": "News | Tritax Big Box prelets 107MW Slough data centre - CoStar",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT08tRzg2TkVyX1lncTdDVnJNVUtEMWM5ajNKdWJHc0V6UTJIcGVkN1VPRTZxRDNSRGZaMlB5dlhhaHJ2WDV2RkZlelJERjlZcnhTRWJuVnpyTXRwNjI0UTdyMGgwNlVkYTJzMWpOWUctSnVvRlpQQTZzTGtQVkhFN0tMSG1rQ0p1WXQ3UURZemZOeDg?oc=5",
+   "summary": "News | Tritax Big Box prelets 107MW Slough data centre    CoStar",
+   "publisher": "CoStar",
+   "published": "2026-12-22T10:06:51Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
    "title": "Robin Khuda’s Ondas agrees to acquire Helm as project pipeline tops $500m - Elite Agent",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeEU2dzF3VjFnN3Q1aUdweDJYT2lSSWROREJiQmZ6RERjX1plQ25xQkVFMU52UUR1SkdzWmsxQ2ZKdHVyNHlWcmtlMnpGX1ZNR0FXekRBdmd4YjY5QnZGQk9PTXlxbzB2MnpkSUY2OExRWk1SbWRSX3JESGJiaUhaV2I3YUFXR0Y2U2c?oc=5",
    "summary": "Robin Khuda’s Ondas agrees to acquire Helm as project pipeline tops $500m    Elite Agent",
@@ -1089,6 +1367,20 @@
     "NSW"
    ],
    "first_seen": "2026-12-23T00:52:13Z"
+  },
+  {
+   "title": "NEXTDC Weighs a Class Action and Rival Interest (ASX:NXT) - Kalkine Media",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcmpJN1E0MmdxU1dSUlZSSmZxVTVEWjNSazJsWVhicFNoUXZfMmEtb2czS0daMGVadjdjcDVNTk9uZ1ZOUWhvUVVvdlhDQ3lOQm9UVXhLRHhQdjY4YWZfU1UxamUzMzk3NlNJa3VPNndhSjhId09UQTJOaGY3QWR2dGpzOFIxakJVM0RwVm5WSUk5WWF1RkU1MmFTaFdPbTlZSXc?oc=5",
+   "summary": "NEXTDC Weighs a Class Action and Rival Interest (ASX:NXT)    Kalkine Media",
+   "publisher": "Kalkine Media",
+   "published": "2026-12-22T06:45:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
   },
   {
    "title": "Inside Sharon AI’s daring pitch to stuff its boots pre-Christmas - AFR",
@@ -1171,6 +1463,37 @@
    "first_seen": "2026-12-23T00:52:13Z"
   },
   {
+   "title": "NEXTDC (ASX:NXT) Faces Class Action Over Melbourne Power Delays - Kalkine Media",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMnJoQTZCU3FJQjdkLWNFQzFoNmphaVlkdUowd0Jadkl5RlhaaGhTQkFaSnI1YjFPUk9paHRZRkhaVllvN3FtV0VVRGUwVkhVQ0pLUUFOcmVEaTZEX0pmNUtBQ19WdkZiUXp3VDBZU01jT3VOMHJkdHVNNGR1Ml8zbWZmZjZYV2E5YlhGOGRZSUMtS1FJaG8zajRCZjQzRWdQVVhLTzRqWUh0QQ?oc=5",
+   "summary": "NEXTDC (ASX:NXT) Faces Class Action Over Melbourne Power Delays    Kalkine Media",
+   "publisher": "Kalkine Media",
+   "published": "2026-12-22T04:44:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [
+    "VIC"
+   ],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
+   "title": "NextDC (ASX:NXT) Draws Legal Heat as ASX Coasts Into Christmas - Kalkine Media",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZURLSWR3MTN1RE5PVEpndGs0TGVwSHVoSU9LLU5vbUJLM3JTUHZjaTRNSi1idEhmdHdZVDZKYVdQUnJ3MHE5UjVNc3dBc2U3eVNZa29PZmxZdUctSHktMmZzOUVVNFZLWHZLYkFWUzlfakZ6RlJoVmE2Nlc2bU9XZ05pQy1BWVhiY0F1eUxDVVVvdzR3OTBWU1ZYY0p0bkNSaWZaVzRSeV9kNHc?oc=5",
+   "summary": "NextDC (ASX:NXT) Draws Legal Heat as ASX Coasts Into Christmas    Kalkine Media",
+   "publisher": "Kalkine Media",
+   "published": "2026-12-22T03:56:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "AWS",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
    "title": "State Power Rankings: NSW tops Australia's data centre states - Certified Strategic",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNREhDQUJ6bnNoNERGaUhHRDd0VFJONk41VlZFeFBVbV9yWVZ2RTYyZVhBam94LUFzUGVKOHk5b19zenZ5RmgwSngwc3Q5THp2UDB1bWhSZXd0NnVXMW5Qai03SDlhZHlqbjdDWjVLbndCcHRpUnl2OFpfUW1wMXQ2LVIwNndyeEJSdGd6aDVLUnEzaEE1TVdieFlsU2g?oc=5",
    "summary": "State Power Rankings: NSW tops Australia's data centre states    Certified Strategic",
@@ -1183,6 +1506,20 @@
     "NSW"
    ],
    "first_seen": "2026-12-23T00:52:13Z"
+  },
+  {
+   "title": "NEXTDC (ASX:NXT): ASX 200 Data Centre Firm Faces Class Action Amid Bid Talk - Kalkine Media",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWlpYU1JwVllHM3dzYjkycDlKam5xWHg4Qm9ralNudWZPUUE0RFpCMHNsclQzWHFKMHQ4UTdaMU5OVjhFdkZFRnhmNFhBUTJadGY3bTkyaENQNXEzakNISkptYmF2WE1tcEV5SUpzWGVjbzlXal9XSnNxVk5kenlMbG1CdDdlMWZCVzB4MExpS3ZiQXpiMjYxLVppZy1rQ3p2UmRQOW9JbnY3RTFZZkZJLUc4enE1Q2xl?oc=5",
+   "summary": "NEXTDC (ASX:NXT): ASX 200 Data Centre Firm Faces Class Action Amid Bid Talk    Kalkine Media",
+   "publisher": "Kalkine Media",
+   "published": "2026-12-22T02:49:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
   },
   {
    "title": "Tech billionaire buys builder for $500m luxury push - The Australian",
@@ -1424,6 +1761,32 @@
    "first_seen": "2026-12-23T00:52:13Z"
   },
   {
+   "title": "News | TeraWulf arranges $5.25 billion financing for Kentucky data center campus - CoStar",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRFp2by1wU0tEb1JxQzcyMGRLVVNpc2xkZ1N0N2pWcWhlUk5Ha0lGT3l3U1VXVnVfOTV0RE9ralhWMW4wRWc5OTF4bExLd1dnRzBVSVAzVjBXNl9pRm5tSzRsNW9kdEVqVklESElrZVNoX3ZmYzBfajJaUGJ0ZktxS0xBVVJxUjl5ekR2WUdEU3h0QjB3VEY3S3lzZ0IyX01NcGhiYTRpQkhzOWFtOXgxdktKRQ?oc=5",
+   "summary": "News | TeraWulf arranges $5.25 billion financing for Kentucky data center campus    CoStar",
+   "publisher": "CoStar",
+   "published": "2026-12-21T21:17:35Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
+   "title": "NextDC Faces Board Challenge as Shares Fall on ASX - www.suaralandak.co.id",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqSm5aM29xVHlqMF90Mk4wWU9aMGxYbEdRYXRZVkVrYXgzREhHSEV4dmFhdnZraExXLWZ2eGlCbGgzUDVKdUZ4dmp6VzhTaDU2d0dpMDhUTmxHeXh1VmpvMVRrTDJINUZBV1ZNYnVHd01UVFAtQXc?oc=5",
+   "summary": "NextDC Faces Board Challenge as Shares Fall on ASX    www.suaralandak.co.id",
+   "publisher": "www.suaralandak.co.id",
+   "published": "2026-12-21T20:02:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
    "title": "Class action filed against NextDC over M3 data centre delays - Lawyerly",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR0RhWm9qRkU3d3FNM3VVYy1yeUdrMVdydURGalhDb1F0MEF5OTdJSjdlVUcwdms2TEM3ZVlpdDBGNzB6Uk1fNHBEelJjcWJLRldVNHBwZ2lDNE5WeDNMYloteG83eldYNlRCZHpVRnI3aUxiOWdhZDhnRlRkZjdkT0tOU1R2dmVMOW1JeHllbVRZbU0?oc=5",
    "summary": "Class action filed against NextDC over M3 data centre delays    Lawyerly",
@@ -1547,6 +1910,20 @@
    "first_seen": "2026-12-25T00:57:01Z"
   },
   {
+   "title": "NEXTDC Shares Trade Above Analyst Fair Value Amid Class Action - www.suaralandak.co.id",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wWG5YQ0JrWnp3YWxQZlpnLXBxOFhLSy1FNjNFREJyd2VoSGYyMnQ5UzFpcmlnVzBFcUdwZXNTejFlMzdpNGJoRVJ1amlDQURoeW9ZbmJEZWVNT3dvUkExN1htUTY1Q0UwMlNnT29WZzZhS3BZSGV5LV81eDE?oc=5",
+   "summary": "NEXTDC Shares Trade Above Analyst Fair Value Amid Class Action    www.suaralandak.co.id",
+   "publisher": "www.suaralandak.co.id",
+   "published": "2026-12-21T14:34:58Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
    "title": "Charlton Gateway data centre scheme submitted for planning approval in Greenwich - Data Centre Solutions",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPelFpSW1MeVJpenRZcnk2S1hkN2RPN0t0Sk5YT3pMZGNvQm1TNmVGNzFOUFdkUXcxSjYyNTRFVVpiRWd1SS1lNzhkRWFCOUxHalNlbGpySzFWbkgxbS1PQjFfeHdVQVNiNENqZXk1ZHdrSzNSUnh2MjJubjNyZmlndlFNdko5VzNCSTNyazl2M2lZT3U0b3dGZ1RnZ3RjV05hWkxYVF9pamQtLWJZU0dWR3d0UWtIT2I2cVhRVA?oc=5",
    "summary": "Charlton Gateway data centre scheme submitted for planning approval in Greenwich    Data Centre Solutions",
@@ -1652,6 +2029,20 @@
    "first_seen": "2026-12-22T02:28:15Z"
   },
   {
+   "title": "NextDC Faces Class Action Over 42 Percent Share Price Crash - www.suaralandak.co.id",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE82WDVHYWVNNFZodnNyemlvVGxWUTcyUFJxQ1ZVSnpJWTJwUHQyNU9mRUdWU05YX2R3T2VXZUJjVjNEYllUUDNndjJBWS00TjI5R2FIV0FMbHpISjFyTnpLbnVNVFhDVmJZQlduMTl6ZEY2QQ?oc=5",
+   "summary": "NextDC Faces Class Action Over 42 Percent Share Price Crash    www.suaralandak.co.id",
+   "publisher": "www.suaralandak.co.id",
+   "published": "2026-12-21T11:02:34Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
    "title": "Weekly Recap: SharonAI subsidiary secures up to $400M in loans and deploys 8,000-GPU cluster - TradingView",
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTk1XSkJoSzNzbFkzOTlWUUhQNHpWd3ZjTHN5enJqajVQeWNfdzdhM3c2Ny1vcWlfTi1VQjYzU0ViX2tpVm9KYzZmU29kT20ybTRQZzJldm9wV0g1RmtDSVdZc20ybmFHZXoyZXZ2YzVjakdKcnZSdm5nUTQ4UUVFcjNobkpFMWVoR0xPOFA0Q2JnV214WC12M1d3T1FYMDJSVGJabVpsXzNYallfZkkxYld6Qm1yTmpZMWN2elhhMWQ1NmFXcDV4ZEtuTkJHR2loeXZIWGxvWlpYSE44RTRHSEY2Tzc0ZDg?oc=5",
    "summary": "Weekly Recap: SharonAI subsidiary secures up to $400M in loans and deploys 8,000-GPU cluster    TradingView",
@@ -1662,6 +2053,20 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-22T02:28:15Z"
+  },
+  {
+   "title": "NEXTDC (ASX:NXT) Under Legal Cloud As Data Centre Story Shifts - Kalkine Media",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbHN4Y01mRWc4TFlnSG02S1FjRm5fRFFVXzdpUzI3V2NjNVRPUXR5cDR1WTdlV19ucnU5OGd0WEEyRXpYQ000ZGZJcmdOendORmMtY2dHaWJ6YUxEU2U4RHRZV2dBdy1VdTBpMDFXVmI2NkN4WlJ4YzhiR3lwNGRrajNqREZGNHN1cWNIVzRhVElTYnB5RFdsV3g1SHNDb1ZST2k2RUh1M24?oc=5",
+   "summary": "NEXTDC (ASX:NXT) Under Legal Cloud As Data Centre Story Shifts    Kalkine Media",
+   "publisher": "Kalkine Media",
+   "published": "2026-12-21T10:41:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
   },
   {
    "title": "NEXTDC (ASX:NXT) Ramps Up Data Centre Capacity: Contracted MW and FY27 Outlook - Kalkine",
@@ -1792,6 +2197,20 @@
    "first_seen": "2026-12-22T02:28:15Z"
   },
   {
+   "title": "NEXTDC Faces Class Action Over 2026 Profit Downgrade - www.suaralandak.co.id",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB1VVpXd1RBS0VmSVFIV0hmVDZaamJudWpmRGdzRl91R2haM0t5cDE4bG5kRnV4OU5aZkRzc2lZeFJCcmhscm5hTWVKNVlUVno2VzBueTBwTXRZaGRkb3ZCbDhIMDBBREdDZVhVel9vUW9tUGU3emxDYw?oc=5",
+   "summary": "NEXTDC Faces Class Action Over 2026 Profit Downgrade    www.suaralandak.co.id",
+   "publisher": "www.suaralandak.co.id",
+   "published": "2026-12-21T08:04:24Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
    "title": "Investors Sue Australia’s Biggest Data Centre Developer NextDC Over Share Price Crash - BusinessToday Malaysia",
    "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQazhmanBEQ2NWd2NLcjVMV3dZdExwWTl1QkF1N2RrZFJXODNEVXNDN2MtYmkwRlZVWncyMTFHMnktTUlfTWNEV3BGaWFjN2doSmNmZDBFQTNqbHJqSG9SWVJvZl9SVUs2dWM5ZFR4RFdtRVZfQjFycWUzMDVFYTZ5NHJFOFdlQnZGSjNuallTR2FYX1hHNDRTclNMd2IweVpjSFpNYnNhQkh3X245RzFDSzRudTVuVW9JOVdQZWgydXdHMTdrVkIyZElHTmNrLU5KcTVPMlJZUHU3STdQdDlTa3BZSzhrRUY0aDR0Qnp4eHBEOVlxWGppMTNjWWh5d3NKcmduSjV1U05DUVFyLW5SXzVTSmpFV0g5RnlGYjJlN2lxVEkyZWhhME9Sb0RQUTU1OEhWZWR2cnA4NV92dkVyeUJndDdaNW1aV3E1R05RRkQwRGthUVJOYm11YlNFTVd4emhweG5LOEJjQlcwZGs5RHVPNA?oc=5",
    "summary": "Investors Sue Australia’s Biggest Data Centre Developer NextDC Over Share Price Crash    BusinessToday Malaysia",
@@ -1912,6 +2331,20 @@
    "first_seen": "2026-12-22T02:28:15Z"
   },
   {
+   "title": "DGT Share Price History | Digico Infrastructure REIT - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40LUpTRVRHZUlCTVRqM2ZCaXlrWWViaERJRTZoOHhoOUEwVVJlRXoyVHZqRndJenlfcnQtZ3Vyekl5SmFSMXJtY1dMakd4NTc5SlRma1p4TXNqSGtVT1E?oc=5",
+   "summary": "DGT Share Price History | Digico Infrastructure REIT    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-21T04:59:00Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [
+    "DigiCo Infrastructure REIT"
+   ],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
    "title": "NextDC shares rise as class action against the company is launched - The Motley Fool Australia",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU2lsV0NWcDlHaHFnaW9KUmNnblRBbnNkaERlZ3lPcElCc0JIT3doTHdkRThvRFQzaDBHenJEbG53cGVOOU9SMi10R2tsX1JLRTJERHJqZHNVemFGc1JUdVVfaFE5Zi11YnBRVHREbFA0bVpJNXRtY3R5Rm5sRnFoLWFIUElKcEJzdlk4N1Y1S0JyWHJFVTVIS2pUSFFjb0JVS05tYw?oc=5",
    "summary": "NextDC shares rise as class action against the company is launched    The Motley Fool Australia",
@@ -1993,6 +2426,20 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-22T02:28:15Z"
+  },
+  {
+   "title": "NEXTDC (ASX:NXT): ASX 100 Data Centre Group Keeps Drawing Attention - Kalkine Media",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUWF6Rk1tS3ZobUtwaFMxYXNUcVJLbnpjUmlrOGx4d2pEMDZ4ME5fUFAtdGJCNDFoX21SckZKOVYxWktDTm5KVkVoSERrWVdSX0lvMzBEbDExcVZnLVVlbThsNzk4XzJnZEZGTU1CWldaU2duNHZET3RlOG1EU2hxTHBnZmU2aUZmYnM5Tl9LSEktR2tyVDYxYk9XNGU3Zl93YlVDc1RYMlc?oc=5",
+   "summary": "NEXTDC (ASX:NXT): ASX 100 Data Centre Group Keeps Drawing Attention    Kalkine Media",
+   "publisher": "Kalkine Media",
+   "published": "2026-12-21T02:00:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-26T00:44:08Z"
   },
   {
    "title": "Monash IVF soars on takeover talks; Inquest rules William Tyrrell is dead; Vanguard Australia boss exits - AFR",
