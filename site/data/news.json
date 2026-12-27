@@ -1,25 +1,25 @@
 {
- "fetched_at": "2026-12-26T00:44:08Z",
- "added_this_run": 34,
- "total_items": 4726,
+ "fetched_at": "2026-12-27T00:13:32Z",
+ "added_this_run": 17,
+ "total_items": 4743,
  "earliest": "2019-03-18",
  "errors": [],
  "per_source": {
   "gnews-dc-au": {
-   "in_feed": 53,
-   "new": 3
+   "in_feed": 42,
+   "new": 1
   },
   "gnews-dc-au-2": {
-   "in_feed": 62,
-   "new": 12
+   "in_feed": 64,
+   "new": 11
   },
   "gnews-operators": {
-   "in_feed": 100,
-   "new": 16
+   "in_feed": 98,
+   "new": 3
   },
   "gnews-grid": {
-   "in_feed": 8,
-   "new": 1
+   "in_feed": 9,
+   "new": 0
   },
   "gnews-zh": {
    "in_feed": 0,
@@ -34,12 +34,12 @@
    "new": 0
   },
   "afr": {
-   "in_feed": 19,
+   "in_feed": 40,
    "new": 2
   }
  },
  "by_month": {
-  "2026-12": 1278,
+  "2026-12": 1295,
   "2026-11": 1708,
   "2026-10": 1569,
   "2026-09": 53,
@@ -66,6 +66,78 @@
  "note": "Append-only archive. meta.news_days_to_keep controls the site's default window, not storage.",
  "items": [
   {
+   "title": "People | Joe Hockey News, Features and Galleries | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZdnZvOHZwWlYteFFUb2d0cS10UHZrRWtuNFlXQUc3Y0k4OUhWTWR2Q1l6VG8tV05uTzJvQTA0eHhhSDJNN0RLQ3B4ZzJiODh1Y3c?oc=5",
+   "summary": "People | Joe Hockey News, Features and Galleries | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-26T22:47:59Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-27T00:13:32Z"
+  },
+  {
+   "title": "The Year the Big Tech Backlash Got Real: 148 Sites Stalled - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTTlEeTAzbGNFSDlDcllFSVM2eUV5MElQc2k3NkpGT194d1N2TVpTRXp2N1hFaWhKQTdZekxWaG1hTFBHd0xoLW5WdjJSb0pvdnh4YlI5UGpUM295VlNqTWVvVHY3TkkwMkw4eEppYkttZ3ZMNXRwQzBrd1lTYmhzcmNjb3E2dUpKRS1tZlFjRDg5dGhTbVhoNlYwV1Q2NHVtaWlXMFVkYVZkdm1oMGc?oc=5",
+   "summary": "The Year the Big Tech Backlash Got Real: 148 Sites Stalled    JournalArta",
+   "publisher": "JournalArta",
+   "published": "2026-12-26T21:17:27Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-27T00:13:32Z"
+  },
+  {
+   "title": "Australia's $115 billion data centre boom is taking off. But at what cost? - SBS",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMWRhVjJkUHZUQlo4TG9aUFJwVmNXd1BTMkhqSDV2VUlOcEQ0bnRWLXV0cmZjc240dnNlN0RPSU1HQ2tDaE9Jd1ZhME5FSk5CR1pWYWF3b1drLU9XMWhEMGpETV9HS2dIblpRa0pmNXFWOVY0bklCN2pJdUR4UjVWa0FzdS1PVHFNU2hR?oc=5",
+   "summary": "Australia's $115 billion data centre boom is taking off. But at what cost?    SBS",
+   "publisher": "SBS",
+   "published": "2026-12-26T19:43:18Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-27T00:13:32Z"
+  },
+  {
+   "title": "Apex Legends Matchmaking Test: Brazil and Australia Merge - games.gg",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQjFVNnBPYWtfdXUyV2RpQklORVl1TnNoXzNCbHY5LVF4WF9iNC1aTDJmT3BiS28tS0pVWEdUVTh0NWpQb084X1RaZnhBRzlEZzd3V1dhT3hkRlNzVXRZdVVVTTVVRjZtZF9kLVBEb3lfLUMtVEg4c2FJYlBJUHFIV0o1RXhQekJWbnUxUA?oc=5",
+   "summary": "Apex Legends Matchmaking Test: Brazil and Australia Merge    games.gg",
+   "publisher": "games.gg",
+   "published": "2026-12-26T16:20:09Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-27T00:13:32Z"
+  },
+  {
+   "title": "Chinese EV innovation puts pressure on global automakers - finway.com.ua",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZlNNdUpwNHNuVmVFWXFRMUc0U3QwTmJUYU5IX0JMcllESUJOVGFBOHNRcnFXZ0ZuQmZVUEZRT21IQzBVVnpaVjBUNmU5SEYxTHYyOUQ4Y3NDU2lyV2JBMWtiY1E3TVdCLWpWN2FpX01mVGVpSUhHOUJfV2xmTjNKc0RpUjczZw?oc=5",
+   "summary": "Chinese EV innovation puts pressure on global automakers    finway.com.ua",
+   "publisher": "finway.com.ua",
+   "published": "2026-12-26T12:50:33Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-27T00:13:32Z"
+  },
+  {
+   "title": "Australia Faces New Zealand in Boxing Day Test at the MCG - Dosya Haber",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObk1rRmNUX255VUNBMk5Qa1ZiMDNPYkdScDhsRnpfS3RxZjQ2U01pMXdpUGEyMHh3SjBvUWxPUWM4WmxHWkthTU5ONUdIajFHZ2xKRWhiVnNfUF9ORnRXSzJYdUtTOGhGd0V6TExMcWI4d1N4Q29waXg0NUxVTUNlLUxUVVNDM095b19UZ3Zkb2Zfa2U3T3FlN3NxZkkyUTNkWmc?oc=5",
+   "summary": "Australia Faces New Zealand in Boxing Day Test at the MCG    Dosya Haber",
+   "publisher": "Dosya Haber",
+   "published": "2026-12-26T11:15:36Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-27T00:13:32Z"
+  },
+  {
    "title": "‘Where’s our cut?’ The northern Sydney suburb at the epicentre of NSW’s data centre boom - SMH.com.au",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUHh2TWpsTmlUaEo0YTVpTVVYVWQ1TXExaVA2b1pJdkxKZmhVcGJrem5lZGZiNDhLTmhBWnZocmozTnE3Y2xkTjV3Y1ptVEc4X3pBcXdrRENsWU1SUWFENjVhUHg5bVBQNENkN2J6NW51ekJnbUEwa1FJb3dDQ3IzbDhZblFTcVRzMlVDMW43cFJCWUlPbGZFUlZySUNocjlhNlBFamtnamdVSmt6UW5sc2V2M2ZFMURUZDhUN2pSeEM4V2lkSUJoX2V6ZEFyaWtxQjhmSEV5aTV5QQ?oc=5",
    "summary": "‘Where’s our cut?’ The northern Sydney suburb at the epicentre of NSW’s data centre boom    SMH.com.au",
@@ -78,6 +150,20 @@
     "NSW"
    ],
    "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
+   "title": "Brookfield To Sell Arc Infrastructure To Western Australia For A$3.1 Billion - Pulse 2.0",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb2lLVFBULTRRMU1IUS1LVnVYSXRmVHVadnRhdmdRVVQxZEZUa0dzRDQ1dmJoNmJnSUNaSHdsV1UtVEppaWlMRm5OdE9FTmN4U1VwVFNYZGVDbnNheTJPTGo3bFJKdjFqUGIyUklfUExja0pxY3dJZ1ZMVUR0SmpZd3dMT2JTWFJ5Z1VoUWlCTmU3WlhRYkNPYVdPNA?oc=5",
+   "summary": "Brookfield To Sell Arc Infrastructure To Western Australia For A$3.1 Billion    Pulse 2.0",
+   "publisher": "Pulse 2.0",
+   "published": "2026-12-25T22:13:07Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "WA"
+   ],
+   "first_seen": "2026-12-27T00:13:32Z"
   },
   {
    "title": "New York extends data-center moratorium through 2027, lowers power threshold - dukagjini.com",
@@ -106,6 +192,18 @@
    "first_seen": "2026-12-26T00:44:08Z"
   },
   {
+   "title": "China Vows Retaliation Against US Chip Export Curbs Over Overseas Data Center Ban - UrduPoint",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZVdHbDZkeC1scW1RUGZGclhhRVJ2QW4xSEhhMzNlTjdqMmhrNHdIeXRKaEtNVG9OaE51TE9UUXJVTW1ZSmRWdlE3UDlURUNXNHBqSk1DSHpTblRlckl4VDVWWmtOVFM2bmlEZTV1ci1vTFdIbGtXekwwZmJVVUpQTTBMLWU1NVg2ZnZxSEdsNA?oc=5",
+   "summary": "China Vows Retaliation Against US Chip Export Curbs Over Overseas Data Center Ban    UrduPoint",
+   "publisher": "UrduPoint",
+   "published": "2026-12-25T21:00:32Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-27T00:13:32Z"
+  },
+  {
    "title": "Infratil leads brokers' 2027 NZX picks on CDC data centres - B2B News",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMWtQVHpZbkdTUk5tN0R4QmJFM3Q0Mi1XWmt0M3lxWnBNYjBBeDYtWEZkWnIydVRmZFBxbmhuc2xIZUlYMlNMYjY1bk40MWdPaDdRU2xILXJmcDNjeUdqM0JOQjExcW04SEFqQ3hIUFNXWDYxQ0xSMHpNRGtlWmI2ZEE4UDRGbUhkbHlfT093?oc=5",
    "summary": "Infratil leads brokers' 2027 NZX picks on CDC data centres    B2B News",
@@ -131,6 +229,18 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-26T00:44:08Z"
+  },
+  {
+   "title": "Australia’s 2027 tech tests: teen social media ban, AI and cyberattacks - dukagjini.com",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWWFISXNmYmZWMDdBeGRqOFdZLWJJdFdOQU5RWENhdXBibXd4d2FhQWt5VTIzck5RekdSX0xKelhmWnVUVFFVR2oydjNOem9xNEpzYlNlZEwzb2lRb0U3VjZRNHQ3QXRVcmZCRml5dUkzOFBfQWJEbDR4Rl8zblRWV3RiOVY3TzhqYWxJLXAxdERTbzQ?oc=5",
+   "summary": "Australia’s 2027 tech tests: teen social media ban, AI and cyberattacks    dukagjini.com",
+   "publisher": "dukagjini.com",
+   "published": "2026-12-25T15:24:17Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-27T00:13:32Z"
   },
   {
    "title": "Fortescue files Green Compute trademark for data centres - Certified Strategic",
@@ -335,6 +445,20 @@
    "first_seen": "2026-12-25T00:57:01Z"
   },
   {
+   "title": "DGT ASX Company Announcements | Digico Infrastructure REIT - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHWUstU2hoel9wTlZhMlU2S1l5YVZLLW45WkRMYmJhWXUwTW5NZzFOZ2xiaHlUdzIxVy1PNzc5bzdiMzJMa0ZqMU5rdE5SRmZINXdxZnFkN284NjAxWVE?oc=5",
+   "summary": "DGT ASX Company Announcements | Digico Infrastructure REIT    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-24T03:15:00Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [
+    "DigiCo Infrastructure REIT"
+   ],
+   "states": [],
+   "first_seen": "2026-12-27T00:13:32Z"
+  },
+  {
    "title": "AirTrunk and European Energy advance 650 MW of projects in Victoria - energynews.pro",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc2lOZi02QkVtSENjakZsR3RYMWplNllsU0MzOHBhN3hHMXRiTWczSHV2OVMxNUZrM1YxcDY0VjlQZVBVTFZ2ZHV1SVUyTmlSVzRaMk5QNEFSeEp1OE1sZVpiU3ZZeVBudklMMVlmVWN4YUdLeXlQQnBPZkxNZWEyN3pGMHhyRmE3U2gxZ2pHS1JfeF9r?oc=5",
    "summary": "AirTrunk and European Energy advance 650 MW of projects in Victoria    energynews.pro",
@@ -535,6 +659,18 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-24T00:59:54Z"
+  },
+  {
+   "title": "why did Firmus Grid cancel its IPO listing - Startup Fortune",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54ZWpHX2llLWoyZ3ZxN3EtT3gxODVlTG5MWmhSVTdNMEFUWGJoV1E2bnlYdVBrTHpacWR1TEhWbTlvLWVDTno3Tzh3VUQ1WlhUS2hmSlBLWjVsTnJDU3B6dXJPWnVSLWlTM0xCZVFXeUdvTnRPMEx5ZXRMZGJNQUk?oc=5",
+   "summary": "why did Firmus Grid cancel its IPO listing    Startup Fortune",
+   "publisher": "Startup Fortune",
+   "published": "2026-12-23T21:38:34Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-27T00:13:32Z"
   },
   {
    "title": "News | Australia's data centre boom faces a reality check in 2027 - CoStar",
@@ -1046,6 +1182,18 @@
    "first_seen": "2026-12-23T00:52:13Z"
   },
   {
+   "title": "Banks and Pensions Heighten Cyber Defenses - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNejg3aFZKeHFxYkNwUjlHOWVxTjhkRkhRalZQZ2o0Y0xlTFdIcGVUTnl3ajVsazA5aXQ5VGx4WDdaMTJpY2cwaWxzSERJN3pWczhRVTVmQVZxTUMxWFlHNzlFVmk1MDBZS2pIUUViM2ItVEZsbHZpQWtXQWtIV1M1NHdJcE1FazJaU0RpcUFCSHQzbHRTVXA3dGxiX1FSdmU5Unk2dS1sWkRfcWhKc1R4MTV6MUgxUQ?oc=5",
+   "summary": "Banks and Pensions Heighten Cyber Defenses    Bloomberg.com",
+   "publisher": "Bloomberg.com",
+   "published": "2026-12-22T21:49:41Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-27T00:13:32Z"
+  },
+  {
    "title": "NSW data centre developers face up to $2.2bn in new network fees - Green Street News",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSzlPYXZNS1VWSzFlT1VESXhlYTRZQVQwb1F1dXU0bUF5c2hBQ0ZEblpYTWxRdXZybEdzd0dCMnkxQ0dUUkZfUzlDaVRXa2c2Q3diNjNVMkJ4SVhpZWQxZm1aUVpJX1BNTF91bTNrVEIxWmt2bG94eEJZOG1Dd2lDT3VZTTJjY2hmdWw0NjRoNlQyZHU4Q0NjZWNOUHlZU05sTnc?oc=5",
    "summary": "NSW data centre developers face up to $2.2bn in new network fees    Green Street News",
@@ -1094,6 +1242,22 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-23T00:52:13Z"
+  },
+  {
+   "title": "NextDC stock faces class action over Melbourne project disclosures - AD HOC NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSzdYS3BfV2NrcVNrNW5Sck9nMDdpNHAtSHhXcnhGYld3bFp2MUhoTlBqUWdTcm1mVXE3d1RGVExUanBNRDNLSkRJRnpkcEhtV2czajJaRkdXWmZwbkYyOE40eElIcmh2ckh3N0Rra0NhLUxlaV9uSDlfOXhmNlRfM180MVBzS01oaGl3UGRjeWhyNXhFRDJWM3g4T3YwZWNjWjFKMGZWalZVSzdqTmlNZjB5c2hZa3JvcUh2RVRaTVlEZ2tVbXFIbQ?oc=5",
+   "summary": "NextDC stock faces class action over Melbourne project disclosures    AD HOC NEWS",
+   "publisher": "AD HOC NEWS",
+   "published": "2026-12-22T19:39:52Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [
+    "VIC"
+   ],
+   "first_seen": "2026-12-27T00:13:32Z"
   },
   {
    "title": "Treasury Yields Steady Before Inflation Data - Oz Arab Media",
@@ -1187,6 +1351,18 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-23T00:52:13Z"
+  },
+  {
+   "title": "Astera Labs stock falls on China chip bill: Is a rebound ahead? - Invezz",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYnNlbjBMUVpiWmE4VTRSbHVhcUxQczNDTGw2eEU5WlkydC1ib3gxUzN0d1VnT1RDNEVlWi1ENmVRM3hHLWZRU3F5VGZwNEplVkg3VFdFTmZWekhaSmo3V1ZrbmJGR2ZXV0d3N3pXWVU4NmlOUTFFMmpjNkp1QmdMTjdFWS0yNWU0NnAxNnFPQjlLSlhmamRueTdUR3ZYbUtORkE?oc=5",
+   "summary": "Astera Labs stock falls on China chip bill: Is a rebound ahead?    Invezz",
+   "publisher": "Invezz",
+   "published": "2026-12-22T14:20:34Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-27T00:13:32Z"
   },
   {
    "title": "AGL Energy Ltd. R (N9Z1.MU) stock price, news, quote and history - Yahoo Finance UK",
@@ -1299,6 +1475,18 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-25T00:57:01Z"
+  },
+  {
+   "title": "Australian Miner PLS Eyes More Lithium Sales in Spot Market - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYmd6eGFUcm1sZGdSZlMwX09qaE50bTI0R205eXJHSGt6NTBBbFJqczNYdldUX0VxeUdjNk0xdjBYS1RzVjk3NUdoZlFldHZuZkMwU1BIc3M4bmM2UWxOZDlkVF85WHp6S0JhSlZNUXEtbmlXUEJ0WHlKN0duYWJZR0hoQ1J4YnZLRDJHMW1xckdrMUJaS2doWFhDenpsY1Q1am5Ec2ZXXzZlSHNURWRnY0JpOA?oc=5",
+   "summary": "Australian Miner PLS Eyes More Lithium Sales in Spot Market    Bloomberg.com",
+   "publisher": "Bloomberg.com",
+   "published": "2026-12-22T07:46:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-27T00:13:32Z"
   },
   {
    "title": "Tritax Big Box lands record London data centre deal worth £38 million a year - Yahoo Finance UK",
@@ -1506,6 +1694,20 @@
     "NSW"
    ],
    "first_seen": "2026-12-23T00:52:13Z"
+  },
+  {
+   "title": "BlackRock Group Reports Digico Infrastructure REIT Holding Percentage at 5.72%, Down From 8.34% - TipRanks",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNU1ZnWkNydnBlRFRJYXp4bzFXTzZuWjNRdWlNVDhDTkFxWm5Xbm1oVU1iaHVFcm9jWkFrNU9KTXRlZUJwb0xaN1hqc3p2QUx5ZFBGUXo0U1diakdSaFBZdUZwb0FQWDFlMUgwYk1UTldILWhzc1M5TGFIQXBucFFXOHhjTlhzNWNORHFkQVYxVGtyMjJHYVE4QnVCQXN2VktRWGJEOWdyN2ZzR1M5cDM5NEVZOTM2bGJDSEZPNWp0Y0h0WUNET0dxa2JEOF9nMFNmdVhDclJKcXh4M1N2?oc=5",
+   "summary": "BlackRock Group Reports Digico Infrastructure REIT Holding Percentage at 5.72%, Down From 8.34%    TipRanks",
+   "publisher": "TipRanks",
+   "published": "2026-12-22T03:08:23Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "DigiCo Infrastructure REIT"
+   ],
+   "states": [],
+   "first_seen": "2026-12-27T00:13:32Z"
   },
   {
    "title": "NEXTDC (ASX:NXT): ASX 200 Data Centre Firm Faces Class Action Amid Bid Talk - Kalkine Media",
@@ -2735,6 +2937,20 @@
     "NSW"
    ],
    "first_seen": "2026-12-21T00:00:22Z"
+  },
+  {
+   "title": "Australia Dismisses New Zealand for 384 in Adelaide Test - Demokratis.co.id",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vdHdWRFZsamtVVUlSZ0JlVDdZZHdQMzREemFnUW1FRTZaUVlIVFhDX1BwLWk2cE9QM09WMjg1ZFItdmhUQlRQbVJudkQtZzE1eERLU1cxQVVfaTNNeGVRTmpNOW9lYnZzTDFReEhjUFE1WXEzcVg0?oc=5",
+   "summary": "Australia Dismisses New Zealand for 384 in Adelaide Test    Demokratis.co.id",
+   "publisher": "Demokratis.co.id",
+   "published": "2026-12-20T06:06:34Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "SA"
+   ],
+   "first_seen": "2026-12-27T00:13:32Z"
   },
   {
    "title": "Topic | Peter Malinauskas | Australian Financial Review - AFR",
