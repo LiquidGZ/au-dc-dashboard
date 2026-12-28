@@ -1,25 +1,25 @@
 {
- "fetched_at": "2026-12-27T00:13:32Z",
- "added_this_run": 17,
- "total_items": 4743,
+ "fetched_at": "2026-12-28T00:24:20Z",
+ "added_this_run": 26,
+ "total_items": 4769,
  "earliest": "2019-03-18",
  "errors": [],
  "per_source": {
   "gnews-dc-au": {
-   "in_feed": 42,
+   "in_feed": 35,
    "new": 1
   },
   "gnews-dc-au-2": {
    "in_feed": 64,
-   "new": 11
+   "new": 17
   },
   "gnews-operators": {
-   "in_feed": 98,
-   "new": 3
+   "in_feed": 82,
+   "new": 0
   },
   "gnews-grid": {
    "in_feed": 9,
-   "new": 0
+   "new": 2
   },
   "gnews-zh": {
    "in_feed": 0,
@@ -34,12 +34,12 @@
    "new": 0
   },
   "afr": {
-   "in_feed": 40,
-   "new": 2
+   "in_feed": 47,
+   "new": 6
   }
  },
  "by_month": {
-  "2026-12": 1295,
+  "2026-12": 1321,
   "2026-11": 1708,
   "2026-10": 1569,
   "2026-09": 53,
@@ -65,6 +65,198 @@
  },
  "note": "Append-only archive. meta.news_days_to_keep controls the site's default window, not storage.",
  "items": [
+  {
+   "title": "Topic | Indigenous | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10WDA3UjUzRjJvdEsya2huX0JLZl9QYXdQNmJIU2ZHOWxHM242WDJlbWJfdHZaTUg3NjF0bEhnVm5jZ3lLNWFNS2t3T1E2dl95RmF5QzlpNjBfaW1naHhwQ0RB?oc=5",
+   "summary": "Topic | Indigenous | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-27T23:47:52Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
+  },
+  {
+   "title": "Ronald Mizen - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCc1FXampkYUJrOVBKY3lQTG42MC1DQ1JIbWs4Z1ZzcXNNVmQ2WTBfTXNIWWZ4bGQyOU1jQmx0NnVSSWxGTW5ObU12YTJmQUdBZTh0Yg?oc=5",
+   "summary": "Ronald Mizen    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-27T23:47:52Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
+  },
+  {
+   "title": "Financial Review quiz: Can you beat our experts’ 21 predictions for 2027? - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc1JvazVxaGJpYzRHcXprckc1MHBjbmptVlljX0F3S0xKbU9sN1FpMlg0SVg4UnJmdm1QcjBZSTZMcXZmSUxNOHRjT2hTU2dqTXAtcGhzSWJYSE0wbDVvbVFyYVVldDBRb19xMkJqUmEwNFM2UFUxZUZUOWFCX3FCd1o5MXE1a2U3QTcxSG5zTF9XUlZURmxmeVFiZ1lPamJtZzNyU2FpM25tRnVETzdoNXdMUFhqVmliRHc?oc=5",
+   "summary": "Financial Review quiz: Can you beat our experts’ 21 predictions for 2027?    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-27T18:00:00Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
+  },
+  {
+   "title": "Australian economic indicators for 2027 are flashing red. Labor and the RBA have a job on their hands - AFR",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSk9fUDd2SDBxb0k0RmJELVZJVWJXX2taV2hNWVlRVUp1WDVMWno3WEh1c3FCMlQ1ZVM5ZnhlaXowVnBmQlNhbGEtZTk5U19CMVdIWXFGT3NuVmszMDBQbmZsXzhUZVQyTC1DelVSWk0tRjU3MnRFYjdSM2FGRVlaT3laVlJpRVhXeGlWRWhLZXczTDNhOTMzbkpLc0w?oc=5",
+   "summary": "Australian economic indicators for 2027 are flashing red. Labor and the RBA have a job on their hands    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-27T18:00:00Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
+  },
+  {
+   "title": "17 stock tips from top fundies – and their big market trends for 2027 - AFR",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUGkwcU82TUJfc19uUURCYk5tUTNfWmIzY3RUT1lFMFdlMGxZNC1DRFdsTnZaRzBMem5oamdjdFBCbzByWXRLMTZoamNPQUpGeExTYUxnLVY2azc4NDh2VGRmYlBPbkRIVlZyRHVXMUVWdmNNZW8zU2NsNFp1b0RmV3dFemt6V0xTRUZydzJhVlFIOXZ6dUJPd0xPQVQxcHZSOHRoSlYxWWY3TU1MQS0zcjlHX3Z1QQ?oc=5",
+   "summary": "17 stock tips from top fundies – and their big market trends for 2027    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-27T18:00:00Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
+  },
+  {
+   "title": "The fight for post-Trump America starts now - AFR",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPak5OTXVJNHE0ZFlkQjc2U1dpcjJ5QlA2V1FJSUFfb2pGX1FyOFlxUklvZ0ZxdmhSSnpCRHJTLU90MHI1dVgxdTZNRV9nX2JXSlNOWXZRc1JkTFVtZFZUZllzYjVkQ0FjX2lLSjFyQ1haaWNTVjVXU1llY2RPejVmdXNMak1GQ1BfZnlaUk5ubF96ZDhUVkRXVWthTWl1bnQ0?oc=5",
+   "summary": "The fight for post-Trump America starts now    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-27T18:00:00Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
+  },
+  {
+   "title": "Where Australia's Age Pension Goes Abroad - IMI Daily",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSktLdnBoSVM1RGpVTC1Oeld0RTVvRkx3S21XSi11bDFiTlNZN1EtVS1WNUwzQnFVNTRpdUtWVzJNOUFRYno3bVdQbGhxWTZtaEl3V1BtaUtOUVhjOWxoNUJ1Mi1ZeE9CWXVPSHdTUjZhOFRGSEh6bXM4ZjFQMEJWTll3?oc=5",
+   "summary": "Where Australia's Age Pension Goes Abroad    IMI Daily",
+   "publisher": "IMI Daily",
+   "published": "2026-12-27T17:25:06Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
+  },
+  {
+   "title": "U.S. Big Tech Hires Persuasion Experts With 400 Million Won Salaries - 조선일보",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOejVwZW84OFJxTm5pd2pCUjRBMGFndDhHT0hYQTc4NnBBOTJBbl9TNmdZUDNaZFpjVDVjN3l1WkE4Vy1FdmVSWUZSSEY3NWxodkd0VnVhTkdybk1OMzY4US11dnZzcFZ3dTBDSFk5RVRkcHJDWkhLanFmTzdMR1dGVDI2UGRobl9E?oc=5",
+   "summary": "U.S. Big Tech Hires Persuasion Experts With 400 Million Won Salaries    조선일보",
+   "publisher": "조선일보",
+   "published": "2026-12-27T15:37:07Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
+  },
+  {
+   "title": "As Data Center Backlash Grows, OpenAI And Anthropic Are Offering Community Managers Large Salaries to Assuage Concerns - International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV1RNYXFoN0p4QVNGTU1nR0NQU3JmQ1BORy0tZEFicUhWdk5lQzZJWlNjQlRYak5tcnVleVhCU21BMXA0N2JfbEJxLTlSSGZEMDRKWVA5S2tjTjZQNmhFZTJzRmJrMnJPa2ktMmpRQldNd2hmYkVhTllaYk9NUzRqOXJ1WXhkWFJpQW1HbFJabw?oc=5",
+   "summary": "As Data Center Backlash Grows, OpenAI And Anthropic Are Offering Community Managers Large Salaries to Assuage Concerns    International Business Times",
+   "publisher": "International Business Times",
+   "published": "2026-12-27T13:59:40Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
+  },
+  {
+   "title": "Elon Musk's $50B SpaceX Data Centre Faces Four Appeals After Proposing Expansion to 1,351 Acres - International Business Times UK",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ3RuV0VtY0l4bkdjMDR6Nkl3VTA4OUhkMnFzNEw1dkhGS0hvbU8wYTVZZ3lYUGV3NEpZa2h2M3REOGhDRFppX052Z012OXpQNmJySGlwU19HZHQ4ajN1VFM4NXEwU0tWcGhJZ0U0UklVaFNGR2ZaSVhtenFheFNxaDVDTEM5bjBFc2lhQ05XSU92bm9xVXlMY01JQmJzLWFEMExRMFYyZE5LYjNtX2Z5MDNTaERqZG4wSXk3UGh0d3U?oc=5",
+   "summary": "Elon Musk's $50B SpaceX Data Centre Faces Four Appeals After Proposing Expansion to 1,351 Acres    International Business Times UK",
+   "publisher": "International Business Times UK",
+   "published": "2026-12-27T13:20:23Z",
+   "source_id": "gnews-grid",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
+  },
+  {
+   "title": "SoftBank Shelves SB Energy IPO Plans; $500 Billion Ohio AI Infrastructure Project Faces Financing Pressure - Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd0JGOFB4V1I2ZERRWkVjcnRaSHdSdGRmcFBESFc5Zlp0elB6b0dQdG1IVXJaOFdwSXlqaTBaVHNPVzR4cFM2UHhIb1pwX1dPNWtWX2FSQTJiVk9Cc3o0dzQ0M3R3WjJwNnZuNnFGVnZFYlRyTWNHY3JCaG5jaHFtWVljUUVPUjJKdFVWVmxjcDhvVG1vUTZNLTFvSWVlcG1qWmc?oc=5",
+   "summary": "SoftBank Shelves SB Energy IPO Plans; $500 Billion Ohio AI Infrastructure Project Faces Financing Pressure    Moomoo",
+   "publisher": "Moomoo",
+   "published": "2026-12-27T06:38:58Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
+  },
+  {
+   "title": "Big Tech Hires Persuasion Experts to Overcome Resident Opposition to Data Centers - 조선일보",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSXJqbldmR0laUWdSZkhraHVPV0doV3pLMWtxZlNQbGlTNHJGYnhDc05MR2xtVXdidnI2VGx0NzdfSnN6SG9IQ2JPbjRtTS00UTlYUHRRbWZZbGhTRGFwcHRSMmtZQ2MxcnNTRVJyb3ZBUHpVUXhHSk8yQy02WDNWakJyMVlWaTFh?oc=5",
+   "summary": "Big Tech Hires Persuasion Experts to Overcome Resident Opposition to Data Centers    조선일보",
+   "publisher": "조선일보",
+   "published": "2026-12-27T05:34:45Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
+  },
+  {
+   "title": "Kazakhstan's 1 GW Data Center Valley project moves forward amid energy and environmental concerns - Yahoo News Australia",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yZk50ZDE1VnBxWW5LYjJyQ2E5RDRlLWpPbWo3Q21mQnlzWkhQQzMybFB6VHl6dlFDOTB4RUV1elhsd0IwVldiVWxNbkgteEFFWlZzZlo1Sm85RS1idkFCZEprX2FLaXU0NldCWEc0RGxDSTJlbDBSZQ?oc=5",
+   "summary": "Kazakhstan's 1 GW Data Center Valley project moves forward amid energy and environmental concerns    Yahoo News Australia",
+   "publisher": "Yahoo News Australia",
+   "published": "2026-12-27T05:15:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
+  },
+  {
+   "title": "Anthropic pays up to $295,000 for data center community managers - MLQ.ai",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeFZ3Zm14REUwZlFXLW13MndzRkF1alJ4M1h5c3ZOTlliSzlYNHZlZjRpU256d1AtMEdsSnRYSjlQZDVaQXhna29Na0JQU0ZUbE9iVjFYbDROdGV1OXV6eVhmNWZ1aHpVNGlOQ1Rtb3lBSmM4M0VjT2xJeDJqTFlIcndGOEVUN1dyVWtr?oc=5",
+   "summary": "Anthropic pays up to $295,000 for data center community managers    MLQ.ai",
+   "publisher": "MLQ.ai",
+   "published": "2026-12-27T05:04:55Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
+  },
+  {
+   "title": "New Relic To Open Australian Data Centre In 2027 - SMBtech",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVbXRHUHZza0tfeWZFck1iRVJ1Y3dMY28zVUY0ejFuQU9iTmh1bDB2b193blB3M3hBbDNMaGhXYlZ6Yk55ZDVQalF4dTJMVFkwY2s3UnFqczJNUGFMZ09yTGY4bWpXczJzM3JUYkRiZ1g5WkdKdTRPdlNWV1RwUQ?oc=5",
+   "summary": "New Relic To Open Australian Data Centre In 2027    SMBtech",
+   "publisher": "SMBtech",
+   "published": "2026-12-27T00:18:58Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
+  },
+  {
+   "title": "Police in Australia expect 'a lot of errors' as AI scans beach crowds for weapons - The Cool Down",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON0duZTJxbDVTT0lvRkhESXR2SnZSNEllU2pRWVJLVU1yMTg0Z3g4bmtJZXdGam5SVWtJczZIdkhJbnZPaDNwQ29qaTJWMnJYSGdETFJkYWR5dHF5Y2Vlcktadm85VEZWU0IzcTlWYVhaLU1PTkR1ZVlHbkNnNEw0aEFzdi1ZNHd1?oc=5",
+   "summary": "Police in Australia expect 'a lot of errors' as AI scans beach crowds for weapons    The Cool Down",
+   "publisher": "The Cool Down",
+   "published": "2026-12-27T00:09:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
+  },
   {
    "title": "People | Joe Hockey News, Features and Galleries | Australian Financial Review - AFR",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZdnZvOHZwWlYteFFUb2d0cS10UHZrRWtuNFlXQUc3Y0k4OUhWTWR2Q1l6VG8tV05uTzJvQTA0eHhhSDJNN0RLQ3B4ZzJiODh1Y3c?oc=5",
@@ -102,6 +294,18 @@
    "first_seen": "2026-12-27T00:13:32Z"
   },
   {
+   "title": "Stronger Dollar Shifts the Earnings Case for Safran and Airbus - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa0lTN3J3cmNGaFk1Nk9SS0hZN3d2MWZvb0ROWHluTVJxbW5Uc3RxVnB0OXRkeTl4cEVtVTk2RWxhOTdvQzJTRUpXODByTG5HNDFkUVRoWDdNNGJOU3RYQV9XZ0ZGdHgxcHFXeG9zVG9SLW4wYURSR3dCbjhoSHJoajdHcUJUTmpmWUNWQlNWU0Q3eGJXdjZRSXRvWDNEWUhtQTVZ?oc=5",
+   "summary": "Stronger Dollar Shifts the Earnings Case for Safran and Airbus    JournalArta",
+   "publisher": "JournalArta",
+   "published": "2026-12-26T18:05:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
+  },
+  {
    "title": "Apex Legends Matchmaking Test: Brazil and Australia Merge - games.gg",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQjFVNnBPYWtfdXUyV2RpQklORVl1TnNoXzNCbHY5LVF4WF9iNC1aTDJmT3BiS28tS0pVWEdUVTh0NWpQb084X1RaZnhBRzlEZzd3V1dhT3hkRlNzVXRZdVVVTTVVRjZtZF9kLVBEb3lfLUMtVEg4c2FJYlBJUHFIV0o1RXhQekJWbnUxUA?oc=5",
    "summary": "Apex Legends Matchmaking Test: Brazil and Australia Merge    games.gg",
@@ -126,6 +330,18 @@
    "first_seen": "2026-12-27T00:13:32Z"
   },
   {
+   "title": "Uzbek Data Center Executives Enter Kazakhstan Market With TengriVault Ltd. - International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56NU9kTGNRNS1ad0dSb2xybGtSWFNxMjNSSnc2LWhvRzRuZkI4dXpRUVlYdTdGWEpuVlQzYTFEVmI2eGk1Rm1LTXNMek44VGNVNmhqN0pnZnRnNnlRQ09MRkRFeHhEenQ1cTM4SHZ4RFdzcWJiQ2tyUA?oc=5",
+   "summary": "Uzbek Data Center Executives Enter Kazakhstan Market With TengriVault Ltd.    International Business Times",
+   "publisher": "International Business Times",
+   "published": "2026-12-26T12:23:05Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
+  },
+  {
    "title": "Australia Faces New Zealand in Boxing Day Test at the MCG - Dosya Haber",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObk1rRmNUX255VUNBMk5Qa1ZiMDNPYkdScDhsRnpfS3RxZjQ2U01pMXdpUGEyMHh3SjBvUWxPUWM4WmxHWkthTU5ONUdIajFHZ2xKRWhiVnNfUF9ORnRXSzJYdUtTOGhGd0V6TExMcWI4d1N4Q29waXg0NUxVTUNlLUxUVVNDM095b19UZ3Zkb2Zfa2U3T3FlN3NxZkkyUTNkWmc?oc=5",
    "summary": "Australia Faces New Zealand in Boxing Day Test at the MCG    Dosya Haber",
@@ -136,6 +352,18 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-27T00:13:32Z"
+  },
+  {
+   "title": "Supré apologises to 32,462 shoppers after payment data theft - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT2EyUVVJb3NDQWVqNmlEYVBvWkdTbE5fLXI2by1pRzVKdmtEcjVNOHJWMVczUHVkdWIzU2FuTnJqT09PLW9fZUhGYVhndFVyUUw0NW1jYlFUaUFCbXhwNDV6V0NBMjFpR0JRWnNSTUtUVGJCbGp5dlMyYWdESGt0NWlMMXdEMEZvY0tzYU5mQ1FEUFNpRUdkMW1wLURGMkk?oc=5",
+   "summary": "Supré apologises to 32,462 shoppers after payment data theft    JournalArta",
+   "publisher": "JournalArta",
+   "published": "2026-12-26T08:18:50Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
   },
   {
    "title": "‘Where’s our cut?’ The northern Sydney suburb at the epicentre of NSW’s data centre boom - SMH.com.au",
@@ -431,6 +659,18 @@
    "first_seen": "2026-12-25T00:57:01Z"
   },
   {
+   "title": "Market news - Halifax",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQU1JbzVvLXRkUkFWWXQwdElkbEhjQVp3cVYxaTlPUnBkTW10cjdjQ1VLNE42N3hSWFhfYmVHcjNzdUxiMGV1ZVhOZzAxaG1vYnkteEVHOWJpMG1KQWpxT3l6aERJcklUcktvb3QyM09MWTlYUnV1TWtoNmM5aUdLWXdUSDRjVWEyTG5FVWlvaGEwSUdOdklPX0VEWQ?oc=5",
+   "summary": "Market news    Halifax",
+   "publisher": "Halifax",
+   "published": "2026-12-24T08:00:00Z",
+   "source_id": "gnews-grid",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
+  },
+  {
    "title": "Sharon AI spin-off Barry AI targets 2027 opening in Albury - Certified Strategic",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTWhodkpwYnVwWThrN3NjZWZXbElrcWVYOGFVMUJPRUtDTGVNTk5VR21GWnpTOXRNR3ZBZjlVRDktQm9zbm5Oakx5TFV6RW5yQVNjdHBDcGJYa1lJdGdlZTE0LW1qeHZfZHE4MU1zLTMySjU3cnZTSnBxMU1WdG5QQnRuc0RZY3c?oc=5",
    "summary": "Sharon AI spin-off Barry AI targets 2027 opening in Albury    Certified Strategic",
@@ -457,6 +697,30 @@
    ],
    "states": [],
    "first_seen": "2026-12-27T00:13:32Z"
+  },
+  {
+   "title": "Dicker Data Ltd (ASX: DDR) Share Price, DDR Stock News, DDR Share Price & Updates - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44Z0Q0OEdTQTQ0WWduUlVRZjYxQVc4YVZ4MENBOTMwakR5Z1NNREI2dkNEbWdnV3ZvZjd4VkxtT3BzRTQxdVVNSk5Tcmw0QjJG?oc=5",
+   "summary": "Dicker Data Ltd (ASX: DDR) Share Price, DDR Stock News, DDR Share Price & Updates    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-24T03:15:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
+  },
+  {
+   "title": "DXN Ltd (ASX: DXN) Share Price, DXN Stock News, DXN Share Price & Updates - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2WHBMQVRwOUNUcFhHRDV5aTZIU2hFUWZKMkdCaDZDSnlZTC1WTEsyTDNWSlZBckh6cWZzczV1ZkJkd3BLbi1TREdJUFNfU3FK?oc=5",
+   "summary": "DXN Ltd (ASX: DXN) Share Price, DXN Stock News, DXN Share Price & Updates    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-24T03:10:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
   },
   {
    "title": "AirTrunk and European Energy advance 650 MW of projects in Victoria - energynews.pro",
@@ -529,6 +793,18 @@
    ],
    "states": [],
    "first_seen": "2026-12-24T00:59:54Z"
+  },
+  {
+   "title": "Vietjet Plans to Start Australian Airline in First Half of 2027 - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRmgtbVp3MXdIRlNrUTZmSDJ5ckowd3hubkdTMDF3cHk1ZFBHQkV3Y0pQeVFTUWFHTy11OUdSMlhNbnlhV0w5U0FvMEhZY0tYZWpqeTJJQlJiTjdiTE9TSjFBZXkyQk9wWnFRY1FDb0t5bGowRFlzYXJhdlZIZ1MyU2ZLWHl4Z210bEVvTHJ4NjlEVmZYNkVwdzVqemFYQmFqdEpGS3p6ODJJakREclktNHJndTc?oc=5",
+   "summary": "Vietjet Plans to Start Australian Airline in First Half of 2027    Bloomberg.com",
+   "publisher": "Bloomberg.com",
+   "published": "2026-12-24T00:16:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
   },
   {
    "title": "Topic | Madeleine King | Australian Financial Review - AFR",
@@ -697,6 +973,30 @@
    ],
    "states": [],
    "first_seen": "2026-12-24T00:59:54Z"
+  },
+  {
+   "title": "Australia First Home Guarantee Explained: Buy With a 5% Deposit and No Lenders Mortgage Insurance — The Price Cap to Check First - www.mcgoo.com.au",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaUc5TnFtclBieFpleFZ5LUp0V281M0ZLZ08zMDU0NTlLcGo4VlNidk16NldQTG5sa3E2MmJOMFo1Ml9vUmlRUlZibEM1b29uYjNtaVd6R2Jtd09yWlZfVHFOVWxIM211RzVFQjl0U1NBVWRZcmVOcHFpbjlsQ0tFaHNtQTZIZ3B6WGJRVVBDVnhtRnBfU3ItdmhHakxJcWZIVDJWNG4xcUtvY0VGOU95MmRLMXFBSko1a2hkUEM1M1ZpLVJ2WDJDYVRoQk53N01hLWw1MFF5NS1aSlVhNlpWQVVsVkc?oc=5",
+   "summary": "Australia First Home Guarantee Explained: Buy With a 5% Deposit and No Lenders Mortgage Insurance — The Price Cap to Check First    www.mcgoo.com.au",
+   "publisher": "www.mcgoo.com.au",
+   "published": "2026-12-23T20:15:42Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
+  },
+  {
+   "title": "Australia Parenting Payment Explained: Up to $1,080.20 a Fortnight for Single Parents — The Child Age Rule That Decides Your Claim - www.mcgoo.com.au",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdWdNenVSdjhJNGpFYS1kei11MHUxc1lXVDRwSGFMYWRrazNlMnNKYjdLeC0tUUdPYU9tVl9USFFaOHdKd2pWRnl6dlU0WlY1ZGNJc3UtMVZ4S2NiRXVvbV9Ma2J0elNMazgweEExbzhkbFp2SmZXTGJzRTJWa1N6QjBLV18yVWluVVNRUFE0d0NpWG5fYTNFZEVldkhrNFlEVEoxNWs2eThWc2pUUUIzX3FVZ2FsbUo3TzV1WE94MV95ZVNBdHA3YXZ5NGhNZ3BoZlQyVHQtbGhEdTctSjZ0LUM1R2NmUQ?oc=5",
+   "summary": "Australia Parenting Payment Explained: Up to $1,080.20 a Fortnight for Single Parents — The Child Age Rule That Decides Your Claim    www.mcgoo.com.au",
+   "publisher": "www.mcgoo.com.au",
+   "published": "2026-12-23T20:09:23Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
   },
   {
    "title": "NextDC faces investor class action over 42% share price crash after Melbourne data centre delays - PropNewsTime",
@@ -1772,6 +2072,18 @@
    ],
    "states": [],
    "first_seen": "2026-12-22T02:28:15Z"
+  },
+  {
+   "title": "Banks and Pensions Work Overtime to Fight Australia Hacking Wave - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONy1XejJsV2prbzRaSFNNVlQwMG9QU1NCSkpoZG5TbzN2bmJpVGFvY250ckxpRnZCc3JXeFVPUDAyVTc2NFBlcFJqY3h6OEtxaXZpNWhNdnRRU0VoRG9BMHRqN2dzYlY1WVBQWUVNYXBIWVhQdVozRVJiYl9pM2Y5b2NfOEtBUHVGZGlRT2xPcGk3dWlEekhRQS1kQkNmYVpnMnlfS2RKbEJpTjJvUzJQbGt5MG9IWWlQU2N5NHhfYTdNblZTM3c?oc=5",
+   "summary": "Banks and Pensions Work Overtime to Fight Australia Hacking Wave    Bloomberg.com",
+   "publisher": "Bloomberg.com",
+   "published": "2026-12-22T01:45:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-28T00:24:20Z"
   },
   {
    "title": "Australian Dollar slips against Japanese Yen following RBA Meeting Minutes - FXStreet",
