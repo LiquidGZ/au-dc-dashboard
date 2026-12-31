@@ -1,26 +1,24 @@
 {
- "fetched_at": "2026-12-30T01:44:14Z",
- "added_this_run": 75,
- "total_items": 4934,
+ "fetched_at": "2026-12-31T01:25:23Z",
+ "added_this_run": 63,
+ "total_items": 4997,
  "earliest": "2019-03-18",
- "errors": [
-  "itnews: URLError: <urlopen error timed out>"
- ],
+ "errors": [],
  "per_source": {
   "gnews-dc-au": {
-   "in_feed": 55,
-   "new": 18
+   "in_feed": 59,
+   "new": 21
   },
   "gnews-dc-au-2": {
-   "in_feed": 61,
-   "new": 12
+   "in_feed": 60,
+   "new": 17
   },
   "gnews-operators": {
    "in_feed": 100,
-   "new": 24
+   "new": 17
   },
   "gnews-grid": {
-   "in_feed": 9,
+   "in_feed": 7,
    "new": 1
   },
   "gnews-zh": {
@@ -31,13 +29,17 @@
    "in_feed": 20,
    "new": 0
   },
+  "itnews": {
+   "in_feed": 20,
+   "new": 1
+  },
   "afr": {
-   "in_feed": 66,
-   "new": 20
+   "in_feed": 40,
+   "new": 6
   }
  },
  "by_month": {
-  "2026-12": 1470,
+  "2026-12": 1532,
   "2026-11": 1708,
   "2026-10": 1569,
   "2026-09": 53,
@@ -52,7 +54,7 @@
   "2021-01": 3,
   "2020-12": 7,
   "2020-11": 5,
-  "2020-10": 94,
+  "2020-10": 95,
   "2020-07": 1,
   "2019-09": 1,
   "2019-08": 1,
@@ -65,6 +67,674 @@
  "note": "Append-only archive. meta.news_days_to_keep controls the site's default window, not storage.",
  "items": [
   {
+   "title": "ETF Shares Data Centre Fund (ASX:DTCR): ASX Listed Fund Draws Focus to Digital Infrastructure - Kalkine Media",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZmh2NHdCbnNld1h0NUJqVlY1bk1jVnFtbDJVQTlMY3BHcXd0bnNGZnNHcTdtWEpNODQzLVNxaFZoS3haWC1aNlZKQnVmb28zRTZrNDNSNmVpbWd0MTU3REY2bE1OVkVoV1lTSnN3VWtrSVNpMzhfS3BNZk5abVhRTzlZd3JqODBuSmhESDdnVy0yOVV0c0tGOTBsZE5ldEIySFNrbnB3MmhVUXJBR2JfLTVnd1FScXFKalBWcFBmZHQ4MkluLWFJ?oc=5",
+   "summary": "ETF Shares Data Centre Fund (ASX:DTCR): ASX Listed Fund Draws Focus to Digital Infrastructure    Kalkine Media",
+   "publisher": "Kalkine Media",
+   "published": "2026-12-31T00:10:00Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [
+    "AWS"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Australia’s economy grows as household purchasing power falls - Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZVdpX0lQQmxLLXpCSGduTnM0UTYwQ0JMSzVycnppOUdkVjQ0dzRFZldDWklTTlhQakNQYXBsaG9jck5LTklEWkcySWtNek1vMHRUX2pCVkRyTnU1MEVHU0tMZlExeWc3amJFRVZYWjFRalFDM2pDczZEQmUyMW1Lb1pNTDdMMTNyVm02UEs3ZUt1WkViSmN3VnZ5dFV0NXBJNm0zZA?oc=5",
+   "summary": "Australia’s economy grows as household purchasing power falls    Traders Union",
+   "publisher": "Traders Union",
+   "published": "2026-12-30T23:56:43Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Lendlease takes $100m hit to exit Italy development stake - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZDFsZGQ1VWxJY3JiNlRYZ0xteGo0cTFiYlZSX0daSzU5NWNNOUJtSS1rdFRtcHpUMUpvVHU1dGRKdVlWMVRSRlRFS3NDRGxad1FRTEFfQ1FLTk1mTzJaZzlVOGZaY1V6bG9pbE5aTWhyZjRrTjdxdnFMYVJvbXQ2MUN4VURfSDUwU1c3bWRFUjJqR1dmNW9ERGNvRXhjWUE2ZWMwM1FJS2Jvd1lIdEVIQmtodWtPNzRn?oc=5",
+   "summary": "Lendlease takes $100m hit to exit Italy development stake    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-30T23:47:00Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "News | CoStar World News for Dec. 31 - CoStar",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0ycXRZMUtwS1lJSWVKMzUyaHVNUUJEbHN2Z2JHUTc5VFpsYzNBM21jeXdVLUctQWxTNHdLZkE1X2xRbWZybDlxbHVyYm5hbXVrLWZ5eXJNX2U5QnVmbEFoT0xIMy1sOU85dkx0OGR3NjdDY3UycnRSTjNB?oc=5",
+   "summary": "News | CoStar World News for Dec. 31    CoStar",
+   "publisher": "CoStar",
+   "published": "2026-12-30T23:37:05Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "DigiCo (ASX:DGT): ASX 300 Data Centre Trust Fills Its Sydney Capacity - Kalkine Media",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTWZhV2RXdks5anFENXlVVXNheVRKSURGdWliRWVnMkV2SGVlNTFuSnhBWkRHMTBkd2xlLTdoVmM3VnFFdll3WTRBNTFzQUpJMTVUbnBXUzRhRWliODczUkxQalFLemhjcmJ4VVowbldXVEF5QkZtMlZ1a1BHUlFNWFJ3b1d3SzJId05EZUVJWGJ4SktTeFNCWkVJUWRvVnE2UEh1QldLMW5Tb0VqeW1kdkdsQW9VM2VFZUVFX1BmZGdyUQ?oc=5",
+   "summary": "DigiCo (ASX:DGT): ASX 300 Data Centre Trust Fills Its Sydney Capacity    Kalkine Media",
+   "publisher": "Kalkine Media",
+   "published": "2026-12-30T23:31:00Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "NSW"
+   ],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Data centres test bank limits with $30B debt - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcDlaSU56cTlGSzJhb2tucGlvUGMtTWNhV3VZZ1RmUnVHQUhQdHZVU0puUl9wclBjV0VSTVZzcmpqSElQOUV2MmJwNDg0bFBXNEc3azhxcVBIY0FmMEpiQ2tXRWVqNV9aTDBpYXBaek5rS0g0dy1CWEZteXlwa2xEakNXZlFWdFF6anZEbUp2Z2hSVVR6M1UwVnhEdTRGU3IyT2Q0dS1HRndFRUZWV0lV?oc=5",
+   "summary": "Data centres test bank limits with $30B debt    grafa.com",
+   "publisher": "grafa.com",
+   "published": "2026-12-30T23:20:45Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "IREN Stock Slides 7% as $6 Billion Funding Gap Haunts Bitcoin Miner Turned AI Data Center Builder in 2026 - International Business Times Australia",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLVItXzE5RHZwWmZBRnQ3SUJhOTV1d0FuY3N0cFkxWXRoc0x4SFJYalY3d09MSlB2RHB2cjlULTNVeTJVR0lKQVB0c21jVmFKYXhXNWl1Qld5UXhnVmZmUmMwdUZoN2t5cmJ6bG1KNmtZeXM0a2pybzRld09sWHNESlJR?oc=5",
+   "summary": "IREN Stock Slides 7% as $6 Billion Funding Gap Haunts Bitcoin Miner Turned AI Data Center Builder in 2026    International Business Times Australia",
+   "publisher": "International Business Times Australia",
+   "published": "2026-12-30T22:20:46Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [
+    "IREN"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "News | NRG strikes major power deal for Texas data center campus - CoStar",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWmhJUEhRLVY4NGJubFQtZFRQWUVKMWFHRVVvMTdWNWVkZWNocHpISENmUWp2b216Y182cW90ZlcwLWxsUjRNWTFtaWlDcHhldVJwTllabXVsTHFLa3NpYUV6N0xkdHllVXdwZmhfRzFzR2dITTdMal9RTFQxN2RBSzBPREhuSE1NclY4OUJSVnlLWUlmX3FpX2ExLVpzQQ?oc=5",
+   "summary": "News | NRG strikes major power deal for Texas data center campus    CoStar",
+   "publisher": "CoStar",
+   "published": "2026-12-30T20:47:18Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Sharon AI Opens Data Center Near Albury - Brief IA",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5laWk5ZUxDbkoxZkdfRW4yc1N2SW1WYWJ0MlI1S0tXblZldmxSc1FyUW1mSzRfSDJNTFVscFduYjdzM29nZS0xOVR6WWJWTXltM1BFRWxrTW5QRHIwMEtzZ0JLRElaMTVFY283Q2Q2eWhFOUQ1azlGYTFjWVFudw?oc=5",
+   "summary": "Sharon AI Opens Data Center Near Albury    Brief IA",
+   "publisher": "Brief IA",
+   "published": "2026-12-30T18:11:29Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [
+    "Sharon AI"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Dollar to rebound even as RBA breaks with its global peers - AFR",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdGVwR3lLWWFYRGxTeWFnbE9OTzRVMjJuTVBMNG5aT0pUYlNkT2h2TjRZUmoyQTNrTDlVdGd2bjFoandaOVJ0YWRQTHBmUjdHbkNzMjZYNnc2M3M4dGZ2NXBUdWRHOVAwcEdPSlM1cnJjaU9PTlJiUnRWb1Z4UGJGT2FhcW1LMzd5a0k4MWpxdVFUREl1Xy0xbXJlVEk0ZzhfNmxJNlVBdVlpWU5EQVVfdHNYQ0t0Zw?oc=5",
+   "summary": "Dollar to rebound even as RBA breaks with its global peers    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-30T18:00:00Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Waiting to cut rates could push Australia into a recession - AFR",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZlFPRlBscHB0ZWd0UXRodVJoMDBDd0FyV3R2RmZPcDRKWld5dGd2OVNjc3liRzRsTm15cDAxQnBBZVdKUVJhYlR1ejk2OXBlaDNZbzRwY0twYmhQSVdXWkJtZ0llaGswc21Bd3NBYUhsM3lPQWJBNlpEdm1KZWhuV1hHendRNWozV3NXYlZMakt4SnJWSjU0VFp4MVRxb0JaR01zal8zSXVNWGp6UGc?oc=5",
+   "summary": "Waiting to cut rates could push Australia into a recession    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-30T18:00:00Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Monkey Sanctuary Fights Giant AI Data Center Planned Next Door, Warning 200 Animals Could Be at Risk - Gadget Review",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSGoyY0JWZ1lKZ1hUa2p6MEFQTzhaUFpvSEVsLWQwQVp2TlNrdDBCdkI2TEtiSEtJNUpBQkYzMzgxbUpNWkRkWW9UQWFFX2h2a2ZUbkUtT2l6ZmM5RE92QTBMemdJYVlCRHZESmNhQUF5Zlh6RHE0QzNla0xsbWFtNEIzalNqazN1aFFNdjFFdnRpWlRGUXN5Vm9BZUQ1Qnd3WV9IY3U3cEdXS1YtNTl0NlJDQ2lwREhvRTNkT0xzQmRrcHNfel9F?oc=5",
+   "summary": "Monkey Sanctuary Fights Giant AI Data Center Planned Next Door, Warning 200 Animals Could Be at Risk    Gadget Review",
+   "publisher": "Gadget Review",
+   "published": "2026-12-30T15:35:22Z",
+   "source_id": "gnews-grid",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Racing champion Matheson gets green light for Swanbank data centre - Green Street News",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbDh4VmlydTE4Y2ZEbnpvcUhNSlBzMkppVjZwcjVyMWRBQUxPVG81S0NpbERaT205aFdLUDM2UUNlRFlvSGk1Wkt0RUJ5NjFNTWMwZnV6SlNMdEUxNkszOUVfRExlUm1QeFlHRS1uQXBzbjE5NmN2cXA0a2NLRXhLMkpLSTM5VVdCMi1JcEprRUFPSl9jWDdYSTdEb0JwMFhQS1VIaEd3?oc=5",
+   "summary": "Racing champion Matheson gets green light for Swanbank data centre    Green Street News",
+   "publisher": "Green Street News",
+   "published": "2026-12-30T14:41:06Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Sharon AI Signs $330 Million Deal for Albury Data Center - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRk85ejkxWWRGSF9yT2gyMFhnUlp2RU1yVWI1UHlmZm9BUWxYOFBjRzZSbHFHYms4TWl3TXB2eFFBbVdqc01ubG5McTBIOVJmdHYwbmU3TzF1Rng0YW55MTEwWWQ1MlBQR3ZEbV9sYzBsR2ZrNFdKb2s4TDNWVHY3N3dWcno0NHVNYnZrTFh5VGFLN21sTTdSZDZuTy1jVW0wQlFv?oc=5",
+   "summary": "Sharon AI Signs $330 Million Deal for Albury Data Center    The Defiant",
+   "publisher": "The Defiant",
+   "published": "2026-12-30T13:43:41Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [
+    "Sharon AI"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Global Internet Customer Awards ~A$1.3m CLS Contract - AFR",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYkxhd1JYLVdhZGtYNG5tNW9MOVFNUzl0LS00eGp2cUJ6MnNkblJiOVVieXBRYU5CLVZJOVZlMnN5WkwwODVkUE1ESmY0QVpreDk5RmVHVGxMakFfajRPQ0dDUUdsN2JwLWJoUGhTNE5HOUU2SFNSZE0tSU9MS3Z4dkZiM1ZCSzdLcFFzQ0YwVQ?oc=5",
+   "summary": "Global Internet Customer Awards ~A$1.3m CLS Contract    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-30T12:13:59Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Sharon AI raises $330M for Australian data center project - StreetInsider",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR0xyazhZUV94N1JJSlRKc1FkZVREMGNxX2Z1Rlk0d3pZTEZ2ZGphaHJTNmVwUGdOcWlLNjhCa1I2RlB2THhMVlVBRHdmaDdrUU9VVXRHVGtoQmNNSDc1UFoxbk9UbUdrVVJzT3g1cU9kclpsNXppQWE5enZfejVVQ1dtLWswZmRuaHZQUHZFa3AzVndqcmhEVy00S2hxQ19DRVlQWEU0Z1dOZXZHTFNGRUVqV3ZkVmpUdGc?oc=5",
+   "summary": "Sharon AI raises $330M for Australian data center project    StreetInsider",
+   "publisher": "StreetInsider",
+   "published": "2026-12-30T12:05:39Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [
+    "Sharon AI"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Sharon AI Announces Oversubscribed US$330 Million Strategic Financing for the First 80 MW at the Albury Technology Park - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNaGY5bTM1SDMzTmxCaE9KNzJnc3pjNTN3N3kyZXhPci1zMjhOMTBTYWdKQXF3MjZHOE5OaDZHblVUc2lOYzJPczlZbGxneXJ6LTdBT3EzMVhBMkFoVUwtcm9NXzVwbHpMRHlXWkhtZGdBZVdBcGJwQTkwWEpzRjJ2QVJEaGRNT3YxRHpXTmFLekZEdmhITVVQeHNSVzJ2N1gya2pxZllfTWZaOTJxWDFTdmI2dmUxSy1TY3FSZXduazQ5UWpyeUpJNF82WE1nUlFzb2FsWGhxeWh6ZzU2M0RzdU9mb0Q3Rm5ubllxWUNQSmU1a0RPMkhZZnVPa3Exc3JudlExVTR0eERWRm9L?oc=5",
+   "summary": "Sharon AI Announces Oversubscribed US$330 Million Strategic Financing for the First 80 MW at the Albury Technology Park    TradingView",
+   "publisher": "TradingView",
+   "published": "2026-12-30T12:00:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [
+    "Sharon AI"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Stark Focus Group, Inc. Announces Execution of Definitive Agreements for up to US$280 Million in Financing to Accelerate Development of the Albury Technology Park - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNekVDX0V6S2oydVNjWWZZa1hqTTJhZTYzYUNHRHQtYmY0N2hoM3UzTzhpRmstaFl5dlMtaGZsQ3Nrbnd0WDdOaVMwSmQtS2JsRlRhNXk2cnBrNENlNnAwaFhfY3gyUUhFTUZtTElOUnhzSmMxNkpoSFpPYmozdGtPLTF6Vm4wb2hIRFdGSHlvTi04SDVQQlpER1RtVjY0YmNLTFFjdGtrQ1F3TDg4S2FDODEyU2pWT01vV0dCMHFtYnJxOUNLSjNScm5RYjJ6M0MyRlZ0NE1VOTE0S0VWYlNoamt1UUxSLVZsZlBxbW5jQktMN3NTQ2JGSzQ1YzZkeUllRktHTW8wR3pBbndqRVZYYTdBeFJhUjE2WkxXUnFqVXE4dXlzUVNGUVZYcHZERXRxWGszaEQxZVRocTlpQmtnbFp5aw?oc=5",
+   "summary": "Stark Focus Group, Inc. Announces Execution of Definitive Agreements for up to US$280 Million in Financing to Accelerate Development of the Albury Technology Park    TradingView",
+   "publisher": "TradingView",
+   "published": "2026-12-30T12:00:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Jensen Huang Is Back but Nvidia Faces a New Problem: Canceled GPU Orders and Customers Eyeing Google Chips - International Business Times Australia",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbFY3RzdkMmxiZm1VZ21JSkVrb1NhQVBqdl9kVWxXUkduZXhSTGhBQ1JPeHhQRS10MlpDcVQ4VThTV1pPUGFyZnZ2MzJIRUtyNUZrNURmQ2oxYV8zeEE1MXVOT1pENFlrZXNiRWlhZjI4cUZEbGhlZjl0QktLdkdCZHU2cGlTNkYxYzZMNjhyQlhaOHhMaEI0Qg?oc=5",
+   "summary": "Jensen Huang Is Back but Nvidia Faces a New Problem: Canceled GPU Orders and Customers Eyeing Google Chips    International Business Times Australia",
+   "publisher": "International Business Times Australia",
+   "published": "2026-12-30T11:38:36Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Energix secures grid approval for 300 MW Polish data center - Solarbytes",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOXM0cmZaNF9GQjFCc2syTzVNNkxPRzk2YlZnMTdtTlY4dUtXeEdBSWlrcWtTem1qRDF4ZUVzdU5yU01hT2FfSnhtMVlqeDBTRmVZQVEyNVZQRWNQVkk4ZmVEZmlGdXF1SkV4cFcwcjBsd2xjd0pCWmxLczdUeml0eXlpRmIwVGhNanNEOWVYcUtiSGw3c29MSmZxWnJMYVBVMXg1R1pObkYwQ3Q3SGc?oc=5",
+   "summary": "Energix secures grid approval for 300 MW Polish data center    Solarbytes",
+   "publisher": "Solarbytes",
+   "published": "2026-12-30T10:31:12Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "JD.com Selling China Sheds to REIT to Help Fund $400M Data Centre Project - Mingtiandi",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNkN5OEo5SDZvSzhVQU1xcXQzZ3VtYTRVWlBJZUh0VFNoQjBxR1lIMmRRVkRuRW5RS1FxUXJxTjN6OWNMeGtlcUxEYlBEWUlBSUY3QnZ3X1Z4WUFjTTV5dmNScERxWEwzend1cUFONWcwTzMyVDRiLXZiU0tyV2hOSnZ2T0FKTjQ4aktWZWdRTHcxSXBvc2V5c20zSEVONUM4VmlBMGY0V1BXSjBJM0VxdWF4XzFLNVFjS2JwemlMRQ?oc=5",
+   "summary": "JD.com Selling China Sheds to REIT to Help Fund $400M Data Centre Project    Mingtiandi",
+   "publisher": "Mingtiandi",
+   "published": "2026-12-30T10:10:27Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "NEXTDC (ASX:NXT) Rejects Strategic Shareholder Proposal as Data Centre Investment Continues - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeVhzZTJjWDBiNWh1VU41ZHByWldJTHlzVW1MeExqdWZBSHBSazk1d0NtSDdqdEFFNThzMERtVW9JenpseEhvdnBoZHNwVDVESExrOENuUTlxYzNheG8wRUloSHY4VnB5SnFhWi1oSTRrYmhxaTRpa2lnZlJaZ256bjkwS3pWQzRrUi16ZkNVbExzUk5lWUREbEFNVVIwSXRQR2wwY3RZVXgydDJBeXNCVzI3Sk1GVUJDeXJxZ0Z5cEdpSVRBN2J6R0oyWGFUTGR3X3V3?oc=5",
+   "summary": "NEXTDC (ASX:NXT) Rejects Strategic Shareholder Proposal as Data Centre Investment Continues    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-30T09:35:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Infratil (ASX:IFT) Backs CDC as Data Centre Pipeline Expands - Kalkine Media",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2VIbmc2U1BLMmNPbU0zQ0REYnpYWHNUZlRHbmtOWVZ6ZGwySVA1T0tpdjZBcVNiX29MOUxvdGRpa3hJLURyeHdxWHprM3RWeGRnY0dtZ1o4VnliendXU0FwX25rYWN6MU1qdkdHSTBLaW05SGNCbkdiR3BEejZ4b2hjMUxTU3lqLU5tWGxJWmFYLTkwQnFHbXppVFlodFdJRkRkQ05IeGdPTkhpOV8wVTQ4ZFd5LTA?oc=5",
+   "summary": "Infratil (ASX:IFT) Backs CDC as Data Centre Pipeline Expands    Kalkine Media",
+   "publisher": "Kalkine Media",
+   "published": "2026-12-30T09:21:00Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [
+    "Infratil"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "NextDC rejects Goodman and Digital Realty bid for two board seats - MLQ.ai",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOemFkSi1UWVdwbG1KTXJ4c2NXNzVZZFgyWmlfRWhiZjBkOFdGell1LVp6ZGgxcE5rYTZJOXdiV0NjTDZwd2hnSHM4QmZFRkc2OVVKeHhpMGFiLVdzaVBYRlpEMDdieHhqeHVOWWtDLXBpRVIzYlh3X2l2X0p3b1ktWVVPYUJhdmp3RmhYelhyWQ?oc=5",
+   "summary": "NextDC rejects Goodman and Digital Realty bid for two board seats    MLQ.ai",
+   "publisher": "MLQ.ai",
+   "published": "2026-12-30T08:45:47Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "NextDC rejects collaboration proposal from Goodman, Digital Realty - Telecompaper",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ3lPYm9WMDNnWmtkdF8zeTdrbnFGazVqNFZ5Ni02MXFLQTNoZmdQZmNVX094UU5YTmxYNjMycFBZVWp2QkJVYnNxZ2tCQ1lCRThUeU9QbUl1bXpVTzVtR1VCN1liem9peTB2RElTTEdPXzdxLVBicFNkYnZmWW9lSHJ5d3p4eXVzVGp3dTJXU1ZrV3UxSFNZME5JUEhJekVGWk0tLWxJcXRHRjZ6?oc=5",
+   "summary": "NextDC rejects collaboration proposal from Goodman, Digital Realty    Telecompaper",
+   "publisher": "Telecompaper",
+   "published": "2026-12-30T08:31:22Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Infratil (ASX:IFT): How Might CDC Data Centres and Longroad Power Shape 2027? - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOEx2a2VWNHQ3bUtvemRCa1hJeXVWOTRyUW5ZMkJCTGpLR3RfcmN0VEZrck95RlpBblozalFEV2VGM0xMQ0NGVkMtU1MxeFlReWVQNGUzUmVUTU0xZ1NoUGhNOHhZNjV3U09aUEo5ZF9OQWotUWsyc0FqR1UxajB6eDZJYVF3ZkVvMFIxT2tGQ2ZlQ2hCNlVFVkZwMVpsNmZ0MGctcGNhZ3MtSm5wc2dLMFdWcTF0QkxFdXotYw?oc=5",
+   "summary": "Infratil (ASX:IFT): How Might CDC Data Centres and Longroad Power Shape 2027?    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-30T08:30:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "CDC Data Centres",
+    "Infratil"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Goodman Group (ASX:GMG): Could Data Centres and the NEXTDC Proposals Define Its 2027? - Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcks0U3Bob3laYXlKU1FYU1ZGbnN6YkZ1ZDY3WlBMc1FscjVWM0N5T3V3X25CcFEyM1JHcVljMkdFZjlueGU1aVRJNmo2M1pNdTI0d0k4VnJTUDNpemc3LW9VNEp4R3FwaV90SXZTNTJSV3lCZXc0aXFPZUxVME9iNFc4dzN2V2s3NjFrZl9iUDUyejh5OEcyUmktOUd6ZVlwbVZmbnpseHo2OGpibTJlMVpKaEhhREtNeWZsWg?oc=5",
+   "summary": "Goodman Group (ASX:GMG): Could Data Centres and the NEXTDC Proposals Define Its 2027?    Kalkine",
+   "publisher": "Kalkine",
+   "published": "2026-12-30T08:30:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Goodman Group",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Singapore’s working biocomputer prototype raises questions about donor consent - ForkLog",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORERfUWw4NF9EZUdFTGh3M2JkdjFoRl9FRTloUnZ3dWN6aGc0RXVRMGllVlJiZzBNTEtVZl9nUWlSWF9OSk51eHpoTV95dks0TE9sNnpSRl9ndE9jWEhBdUg4bDlkZERMNTJLT2txT0g4NlhCbmxaMGFqOUpyV3RkMGd5ZjVFWmdCOVczRGt4bXlNb2xSYm5yU0VB?oc=5",
+   "summary": "Singapore’s working biocomputer prototype raises questions about donor consent    ForkLog",
+   "publisher": "ForkLog",
+   "published": "2026-12-30T08:07:02Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Key facts: Digital Realty CEO urged to buy NextDC stake; NEXTDC board rejects bid - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRTNSSmZiWnVRdDJYZlFDR1VKMU9ILXFFN2tTS2Vkd2JQRzZweU9mbnFrbVFaSjFRZk1seVJQVm5CUG0xdUdiMlFhekFMc0YzUm5YcVR5RDdnYnFYZGlZdFl0X19XU3AxR3o0YlZEc1RmT0ZpZ2tGSlhocXo0VUsyejBxc2ZwNXFjQWd5Z1I1dGx4UEMxbDhIa2xadVJqUGU4OHJDZHVTY1loa29WMWVfODgzN2Y1a210Mm1wZkpxTklNTElPMlc0dVFLSjVpTml4b0tEc2pYWEI?oc=5",
+   "summary": "Key facts: Digital Realty CEO urged to buy NextDC stake; NEXTDC board rejects bid    TradingView",
+   "publisher": "TradingView",
+   "published": "2026-12-30T08:00:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "AirTrunk advances 400 MW renewable projects in Victoria - Solarbytes",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSFQ3M0dTMVJUUUtCcWlvcDZRV25XeXNZTEJXN01zMm8zWFZvbEhEZG5wbEhOd3RELU1BcTlmR3RXX3M2OHNidXJSck1Ic0RPUWtTcUpoWkN4MzBHZnJJa0ZWZVhBdm11MUZSOWZENXB1UEx4bk5QcU84UXJJNWdxel9CVTlPS19TRE93MmNkWERxU0FyM1M3d1d5a3lWM1V6V2l4bURnNWFZREdlcHZuM1lwV1hBQQ?oc=5",
+   "summary": "AirTrunk advances 400 MW renewable projects in Victoria    Solarbytes",
+   "publisher": "Solarbytes",
+   "published": "2026-12-30T07:42:25Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [
+    "AirTrunk"
+   ],
+   "states": [
+    "VIC"
+   ],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "BE Power says Swanbank data centre could reach 500MW - Certified Strategic",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbXJHNmR5eGFVX1l2YTd3TVh6b1NRcXFPTTFGVVJyQ1NvUzVpdERaRmE1cS1aRTRGeGwwRWJUZXZjX2dUcS1oMW1JWGo5VU9rZzRoUG1oWE91NThmWHVIcXVka3FUVjdXU2djM21hYmRTcjFkNC1mSlJBM1RGcjRkMQ?oc=5",
+   "summary": "BE Power says Swanbank data centre could reach 500MW    Certified Strategic",
+   "publisher": "Certified Strategic",
+   "published": "2026-12-30T06:06:14Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "NEXTDC Drops 1% in Morning ASX Trade After Board Rejects Rival Goodman and Digital Realty Proposal - International Business Times Australia",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLVNyUXAwTWRwb1J6bzVSdkNPUHBMN1FBOFVoVEkwcXlVQWJ3VkQ1bXA1dHdtSVY1SGVkYUNlV3dNbDlQSG5xOGpSc2JJYkZ4d3ItY01PWlBCUmJoYXZFSHdUcVNoMjZnSGNLSndVS0Npa3g0VHA3ZGJDcVZtdTRqSWRUd0Q2Q29z?oc=5",
+   "summary": "NEXTDC Drops 1% in Morning ASX Trade After Board Rejects Rival Goodman and Digital Realty Proposal    International Business Times Australia",
+   "publisher": "International Business Times Australia",
+   "published": "2026-12-30T06:06:13Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Goodman says NEXTDC CEO encouraged Digital Realty to buy in - Certified Strategic",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObWl4Y3RXUXpsWnJnOW5qalkwQkNXNjVJRmgtS25pbGdwS3NDMnRQS1NsRnlOMk8xUE02T1NjWFpqS3RyR21QV0ItYUZVbEpNbjRwN0MwN0xnSWNzRFZIVk5jU2RPbGRWdGJrcnRJdFVqeXhvZkdMZXYwSWk1eHhicjcydXpkeTViWkhvb2tva2lia1h4Slo4S2ROV19tTVU?oc=5",
+   "summary": "Goodman says NEXTDC CEO encouraged Digital Realty to buy in    Certified Strategic",
+   "publisher": "Certified Strategic",
+   "published": "2026-12-30T06:03:06Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Australian Shares Close Flat; Nextdc Shareholder Ackland Not 'Seeking Control' of Company - Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMEJ2OXc1U1p2VS1YbkZNRllPRlhtazNUVnlRWXR6bUIySmZDQTZUREROS2JVOFVqTzZ3V1pjY21kall5dTlnYUJnZjlaV2ZMU2FGTjRncDVCbDkyRnpTc1E3N0s5RGsyb1NSVEtKcDJJYmNIY08zaFJPM1Uzb193U05DZzVWc1dCbEN5Zg?oc=5",
+   "summary": "Australian Shares Close Flat; Nextdc Shareholder Ackland Not 'Seeking Control' of Company    Yahoo Finance Australia",
+   "publisher": "Yahoo Finance Australia",
+   "published": "2026-12-30T06:00:42Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Ackland Says Remains Committed To Pursuing Constructive Engagement With NEXTDC - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPekdYUGwwdDRFbFZ4eFRuaXJQZmw1Q2RlRHdKLVd4YjNIa25XQ2NrRFc3aWlIRVR0a2RrNDU4NXlCSnppYkVVYlM3T0dSaTVZcVhLMlJkQTNPU1hEd1BxcTlkM3VCbWVycjNDZlZNaHIySWxaNEJROHg5U2hWWHJkOThZWGxQZ2ZzaTRteVA1Ym5NMjhFMkhWQzlOSF83dzZuT05qaQ?oc=5",
+   "summary": "Ackland Says Remains Committed To Pursuing Constructive Engagement With NEXTDC    Nasdaq",
+   "publisher": "Nasdaq",
+   "published": "2026-12-30T05:56:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "NextDC spurned suitors say chief urged share buy-in - The West Australian",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWEZDUEREaTBCRFFtU2FqM2xQU0c4bTI1TFFMdWZpQWlzdlp5ZHAwcnYyb0ZnRTVBR3J1TXE2NWVjelJFYzdMUVN2SWM1T25BdjdrbFZORTVfOTlXVzdkZDVUdVpXcVd3US1OSDB1UU5UdXlpMkxkdFNiZ1pKeHdGbXhfSXUzZEhBb3N5aFl4SHlaOXVZRW9VVDNra2RDajBkWVBQeWNYd3dHN2p1QnJZRmx2Q1ZSb3lMZ0ZGS0J1QV92R29Mdk50Z2k0TDVzQ1BQR0t2OTlhWFVuNWc?oc=5",
+   "summary": "NextDC spurned suitors say chief urged share buy-in    The West Australian",
+   "publisher": "The West Australian",
+   "published": "2026-12-30T04:56:00Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "NextDC CEO courted Digital Realty to become shareholder weeks before JV investment - Green Street News",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLU1EdW1UcWJpVDlpQVhfWjRQWlVmOWFjNnlXYlJBcG5qYV9IcE54X2FRc3A4ZWNyaHlFd195TTExMlh0N3FSVGd6UEhpN1d6dktEUERDQjItTDJTbWxScncyaWh5NnNCallGVHRMLTlzdnRvOW1RdzhSNjRmcUdlQWlZMUxzV0h2N1Y5dXpCNjAzQjFzWU5QV1h2OFRENDUzM0RxUnRfTmdRQ2xkaGYxbDFaU2pTZXBXM2dJ?oc=5",
+   "summary": "NextDC CEO courted Digital Realty to become shareholder weeks before JV investment    Green Street News",
+   "publisher": "Green Street News",
+   "published": "2026-12-30T04:46:56Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Banks near lending limits as data centres swallow $30b - The West Australian",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZDZDXzVZb0JBU1hxTVFtbk9tTzJNR3A5SUZjS0tBNDNzdVN0Tlh4bDBORjZxaGx3dzQwU3Y3X2ppNTZ0Szc0Q052eDA3QVNINlE5aF84RG5yTVlIZzJmQnJSS1N0enJFTDBHSTNvT3pQQWxncnA4TW9jTkFRX1lmRFBUSG5WQ2VxWWJBRFJFblJMTU5haXlaZzdWMXlMYThmY0JzR1BwNXU2c05nZER5dUlMalNjNDItR2hKamJPTXFYNmtwQk1zeGVRclZvSHhxVjZoOENEQkswcFlMdVE?oc=5",
+   "summary": "Banks near lending limits as data centres swallow $30b    The West Australian",
+   "publisher": "The West Australian",
+   "published": "2026-12-30T04:00:00Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "NextDC Rejects Ackland's Board And Asset Proposals - Finimize",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS01veERoNWw5Mno2ckdyVVBwRDBMUVowNjlnMGlNR3praUctOTdXVDJEN0x1Z3ZhYkJmcDBoLTNXcGlEYnFBV0tBX2lOZmtOcEV2RlFlOWsydmxxSW9PT3FHNUVldXJMMnRKRm42M2x3MmRKZUNuXzFVU0xMRzhnOWI0c2s?oc=5",
+   "summary": "NextDC Rejects Ackland's Board And Asset Proposals    Finimize",
+   "publisher": "Finimize",
+   "published": "2026-12-30T03:37:12Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Symal (ASX:SYL): ASX Listed Civil Contractor Grows on Data Centre Contracts - Kalkine Media",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTUxFdE1yYUxTbTJUQzQ0c1ZuLXk1UTMzdXBib1lfRTdjTXhsQjBaN0dZcUJQTTN2RU42cGNEcXJIWU1pbTNSQXFiTVFVS19XZ0w5T1FEb0FXMHpNcWIyNS10ekVHenpmeVdGeGEtcldSZWlPcEFLUUF0X1N6ZVBnNDlsRkZKWGJTRTVUMVFjNHMzVndVSmdOY0JLWlVSR3R5Qzgyb2ZiWXNGbHBZdG45MlRNVQ?oc=5",
+   "summary": "Symal (ASX:SYL): ASX Listed Civil Contractor Grows on Data Centre Contracts    Kalkine Media",
+   "publisher": "Kalkine Media",
+   "published": "2026-12-30T03:35:00Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Goodman-Digital Realty venture 'disappointed' as NextDC rebuffs board appointment proposals - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQT2ZGc2l5b3hEQ0ItdlA4dE5mUXhqRzJCV0FwLWRiU1V5eXNWb2dTV0pQM3NzY2NraGY5RG5RZXNZWDNHeXlPTDZjUmdkOTc4a0diOUU3b0JTdGNWajg3WmloLUhmLWhPczZrQUluRmxjTVJOek9IMjU1RVFpZjV5TWk2azdzdS10Y2hkWGJiUVlaZ1VDYXF0anpQNDNQRnFKQWNLckwycWs3QWEyRHZiUVFnaG1nUHBUbGdkcDdGejd0eWp4S1k1ZzFoVlA0RDZWajlZMllTZ1RzeXE0Vm5BbkZDdS1KX2VlQVNXQTZpTno?oc=5",
+   "summary": "Goodman-Digital Realty venture 'disappointed' as NextDC rebuffs board appointment proposals    TradingView",
+   "publisher": "TradingView",
+   "published": "2026-12-30T03:32:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Goodman-Digital-Realty-Joint-Venture „enttäuscht“, da NextDC Vorschläge für Vorstandsbesetzungen ablehnt - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0aXVrVGpUaldpOW5TSktrSFJmZl96RkVwWXk4N2FOMmdPNWRNNURVYm9pNHZyZEFZYVZMNjdJT3VabU9yalB4S2N0QXZhR2tEMWJ4ZXRlQWVOb3c2bGR6TDRYM1NoeFB1MUN0ejhpWERPcXduWTY1TQ?oc=5",
+   "summary": "Goodman-Digital-Realty-Joint-Venture „enttäuscht“, da NextDC Vorschläge für Vorstandsbesetzungen ablehnt    TradingView",
+   "publisher": "TradingView",
+   "published": "2026-12-30T03:32:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "NextDC’s spurned suitors accuse CEO of soliciting their interest - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbXFvWlBYMjBKZ0duenNSYzNMREF6SUVrMU51eml0aVdwZjk4dS15cWdQdEQxQjFfSzdDYTR1WGVBYkw2S0x3MUhDVURVX0JkbG9KbTZpQ2tBVWl6cFRGcV8taXVfUlRaSzEzX2x5MzFPaWtIUURZaTIxYnFJTFNZZ0NvMGVYNkJZVDVLbER0SXpGTEVGZ2ZsUG1UZG04SVhNWlZ4eXRVWFE5cDRJTDlWTkVpSy16clpwZmNLVG9SemNmNjZva3h1dg?oc=5",
+   "summary": "NextDC’s spurned suitors accuse CEO of soliciting their interest    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-30T03:11:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Tech Bytes: Australia pushes for tougher AI data centre rules as sovereignty concerns grow - Proactive financial news",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSjM4c0xHVncxXzZMSHBCb3NhWEZnam5HazdvNmZSZXJ2Yy1sMzNfUEJWT2Rla0czSTg3R3V5VGJJd3I2TG93NFc4V1FFMHNncS02aDY3c0YxbDFNZ0g1Q3h6R0ZYMHVBSDZFNFkwNFQ0NVY5VmdfdXkyT29WM1R3XzJIN1BUN2xTeThiQkl2S3RSUnY3eDFoUmxFazMyRjlxTXN0MnlqVzYyLXpTb2xFdEhKeHBHMGZKeTMycjdBYk1xTjVYZlZJeENlSnpuTFF1eXlod1lOcVdvd2ZRTkM5Y3lZWGFMZG1JVFNYd3ZYYk8wZw?oc=5",
+   "summary": "Tech Bytes: Australia pushes for tougher AI data centre rules as sovereignty concerns grow    Proactive financial news",
+   "publisher": "Proactive financial news",
+   "published": "2026-12-30T03:04:00Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Ackland rejects NEXTDC pushback on 2 seats - grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1BwbGMwYU1ublpNelRVNktjRDA2WTJLSEdaN3lhWnF4LUVjX0tYcjhLam4wNGF5UmM1czJiTkluQlVEOVZzcjM4QVJFWUh5dTVJZU9qVUNadHhGYXB2WDRxWXpLQ1Z0QXRySWhwaXFNQ25UR19kZERIR0JCLTRCbGJiLXk?oc=5",
+   "summary": "Ackland rejects NEXTDC pushback on 2 seats    grafa.com",
+   "publisher": "grafa.com",
+   "published": "2026-12-30T02:54:49Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "DigiCo REIT (ASX:DGT): ASX 300 Data Centre Trust Puts Distributions in Focus - Kalkine Media",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON0pRcXpDOHhyYWhKVGl2Z01NcmdZQmZXSGQySjVrU0VYUFhESlRCRGw5YlhnVjhMVEt6S3VHc3BVbS16RFYwRFJIYmNXTGVISkdZd2VJZG1tXzJCYVlTTzFfbjBkcWdxbmh5VnJyeF8zdk44Vzh6eVNTUDA5NWJVakNGc0dHTmVFXzJ2bW9xcG5ZcnlLXzJMVW1SaWFyWV9oZU5xajBSVWJPYWZaLVg2QUxQXzlGWHEtTkE?oc=5",
+   "summary": "DigiCo REIT (ASX:DGT): ASX 300 Data Centre Trust Puts Distributions in Focus    Kalkine Media",
+   "publisher": "Kalkine Media",
+   "published": "2026-12-30T02:12:00Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "CDC's 480MW Moorabool data centre cost rises to A$7.6bn - Certified Strategic",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaUZfVTVZUTZ6QzhKMHBFUEw5a1pKZ19NVzJ4c3pmbDVUbzBkT3VrZ2VBSnhwNnFiU0Jkc3I0bkNLLVI3d2NCVmRXOV83Si1ST000LVBhVzJabGFnWF9LLThZSTZPeVlIZEV4SHlqc2U2VWhOYThxb0hrMDViS3g4MFBYaHZnM0J3OFhRcA?oc=5",
+   "summary": "CDC's 480MW Moorabool data centre cost rises to A$7.6bn    Certified Strategic",
+   "publisher": "Certified Strategic",
+   "published": "2026-12-30T01:17:56Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Re: Ackland Responds to NEXTDC Board Announcement - www.marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNclJWMk1uTWROZDZDOWVVYWxhcVVObXl4bEdQYVY0ZW9fWnpxeTdKNmZXMC1WM0ZEMFM1MTAzWVBUSDFZVURfQ3c2TUJ0NEJwT3NJajYzdGN3MmtjOXJGM0xLTHFMeHhXYzRhX0V3SmZOR184bXJSVTdvaEV1MjEzbUJsN3Rub1IzUnBTLVhJdTVTVUVZVnFheXhDSGJsY254dnU4?oc=5",
+   "summary": "Re: Ackland Responds to NEXTDC Board Announcement    www.marketscreener.com",
+   "publisher": "www.marketscreener.com",
+   "published": "2026-12-30T01:08:05Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "NEXTDC (NXT AU)'s Disciplined Rejection Of Goodman/Digital Realty's Half-Baked Proposal - Smartkarma",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYmNpcW9TWVNRQnI3MlhtSEFYazZxdzdsRzJkQVhEazdRa0VkN3FrY011d2J1SFFtQlNiOU5NSXB1bVhpWHk2SUxMUzhjN29xbkNOY1o3M0wxQ0ZyTk42WWhzdlZLMnlEdGxSWkZEcjlpRXpwS280U01PYXZQWUJzeHBTVE1tR1FFekhKUFFmYThmeHk1YWlxTV9rRXFsekNXSWpCUU9HRTE2a2s1c0xmbWg4MlpUZ0JMdTJKYkpR?oc=5",
+   "summary": "NEXTDC (NXT AU)'s Disciplined Rejection Of Goodman/Digital Realty's Half-Baked Proposal    Smartkarma",
+   "publisher": "Smartkarma",
+   "published": "2026-12-30T01:01:05Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Cloud leads, AI races ahead in Australian ICT - FutureCIO",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBxeUVqVnFNWWE0T0ZlWkljalVpRkxkRWE4TlA5dVZvamgxcWRwN2d5YWktZDlFeEk0WEVYR3VJYUNKdWRybzNoYlJZVGVWNVU1dm4tRU1GWlBxZWFEMlBWaklpUkoyVUVSMFJPNVJMNXN6OVFqSHBz?oc=5",
+   "summary": "Cloud leads, AI races ahead in Australian ICT    FutureCIO",
+   "publisher": "FutureCIO",
+   "published": "2026-12-30T01:00:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
    "title": "Data Centre Investment Shapes Australia's Growth and Business Financing - Kalkine",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZDVjRlY1YU1Ta2hTQllCeklkWE9ZYzRtQ1lZRDhMbmVZYmpwM2NZektSV0hzclpCbFJReU82cEVHZkNuRnhfbnRSSFZlSzFCd2JzUFZ5M3RQdUhjdjZEdFAyUHgzYzlPcUdOdUFQVFhtR3ZGdlNYSDREVTFnLVJiUzRmNWJOUmJoQTh2eXhhQU9rQ0daOVN3T1VDaS1xT0UtUHlMLWhPZ3BkUzBWb1JNc1BR?oc=5",
    "summary": "Data Centre Investment Shapes Australia's Growth and Business Financing    Kalkine",
@@ -75,6 +745,33 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-30T01:44:14Z"
+  },
+  {
+   "title": "Goodman-Digital Realty venture disappointed as NextDC rejects board, asset deal - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMEhkX25sUWcydElpUEZnaFo5dU91NkZXdFZobU10QVo1TF9xejZPOEpsSjk4RkZJbDg0cUxncl9ONGYwOWM0aDRzVFg4dXQ0SXN3WV9SVlhmMUtFalIzSU5sYWVyZ1Z3MG42RjVza2VTNXY3TGlsLU1XTlF6S01zS1JNeEh2V3R6a2UwRWg2dkNoQkN1dnpKNU9fQ1Fmbmx3dXNnRm43bVFXdkk1M2haWmE1dHNUbHVNVXZTY2paVjdmaThMbm4xZnhJcE1Gdw?oc=5",
+   "summary": "Goodman-Digital Realty venture disappointed as NextDC rejects board, asset deal    NewsBreak: Local News & Alerts",
+   "publisher": "NewsBreak: Local News & Alerts",
+   "published": "2026-12-30T00:45:39Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Musk, Zuckerberg, Altman to face US Congress AI hearing - The Australian",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcVN3a2JRLUl0QTRiYndZbmJPS0pKLXNnYXl5bm5VV3pOUEV3MlQzSTlmY0pyNlQ3ZUh3ckpsMTVqRjJpb2NTR2g2V2tRMUNPb0RxamczdHNwcDk0dmRnMl9NMnhNNm1sN1hLTV9QdUFMd2QwR3YtaGo2cDBQQzE2RjlDZG1WMjBYY3NNMFJSMzVjb1hmbmVpRFdINjVlV2o1ZGJZcG1pTW4zSTYya2VVVWxISjhTR2UxYjBBU01XMVhDVW53ODN0ZWJDODd2aGJzakJDS1p5bDVwUFNtZXloQg?oc=5",
+   "summary": "Musk, Zuckerberg, Altman to face US Congress AI hearing    The Australian",
+   "publisher": "The Australian",
+   "published": "2026-12-30T00:44:33Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
   },
   {
    "title": "Nextdc Shareholder Ackland Says Not Seeking Control of Company - www.marketscreener.com",
@@ -103,6 +800,21 @@
    ],
    "states": [],
    "first_seen": "2026-12-30T01:44:14Z"
+  },
+  {
+   "title": "Goodman and Digital Realty hit back after NEXTDC rejects their bid for more control - Business News Australia",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb2ZpNEdwSlJsSkN4YVAwZzgwTU5zMlFLUEItd2tDZS00S2dnN0FqMEN6d0JEUElFOURuOGpOczg4eXMtM0tJdXN6VFRaa2JaTy1DZXBEZnRjZThFa0JzR0JjTGRRRXBFRHVwRjVhT0JHWG5XWkg1SEJvQllRNWZrRmpVOWMxWVg5aHdwMENkVUpueXdCVTcwVkx2SmZNb0wtMmx1TExuV2hkOHF0cG9qSENZdDdMWllrWXp2RG5nYWNTVTRrWG5B0gHTAUFVX3lxTFBDaVNwWGYwU0w2TzIyUk1makk1REs3MzktQVdJemcxRzFxMjRTS0JkX2F3YlJxOU1td0lrcHdFdkhSMUV5UEdwcEpvUS1MUjloM1JGRE1Sb1dSX2dwdG1FZFpjLVJNSEtSek9nUHFiNzVzRVhlRHV6ZHpUdG1qVjF2emdYM2VJd0NSbi1zVnBJSkl2NmNqbUdNWVllODBGRkRfbUoyU3dGT0toMXRUZjE0WUV3T001UFpEMVNqUk9JWGdPRDdQaGE1WUs2RUJ3X1pHalU?oc=5",
+   "summary": "Goodman and Digital Realty hit back after NEXTDC rejects their bid for more control    Business News Australia",
+   "publisher": "Business News Australia",
+   "published": "2026-12-30T00:29:10Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
   },
   {
    "title": "NextDC CEO allegedly urged Digital Realty to buy shares - The Australian",
@@ -174,6 +886,33 @@
    ],
    "states": [],
    "first_seen": "2026-12-30T01:44:14Z"
+  },
+  {
+   "title": "Joint venture Goodman-Digital Realty delusa da risposta NEXTDC a proposte su cda e asset - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxbzljaTZvZmdNTXhmdHlEN1ZuSlhLRjRoMDdSM2xrY3pVTEtSQ3U1Y1B1ME5xbFJWNEVIRktmWEdxUnhzVEI2WUFZWjJQTnFEem10bW85TWllZlhIREk0X2lHYjQyZVNTUGFGSEU4dXdPc2dwaWZvQw?oc=5",
+   "summary": "Joint venture Goodman-Digital Realty delusa da risposta NEXTDC a proposte su cda e asset    TradingView",
+   "publisher": "TradingView",
+   "published": "2026-12-30T00:08:00Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "ASX Santa rally ends as traders desert real estate stocks - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWDNURlB3a3lDV2p6MzFCaEJ0eFhYVU1qdU90ZTVFc2w4WXFTNjVBa0t1WkV0UjI0S0w2ZkM4ekNfdG9ITll3c05EMk1JbFU5THFWLXVfODB3RlY3clB0YTNJUmxvLUluS05ubWVVSDRCQldxZTNYaTVWaThIVndnYTRzdVNJS3RMbG5XQ29FU0h5LWV2NU9jRFBIdjY2cHRPNURqbzZVTWI?oc=5",
+   "summary": "ASX Santa rally ends as traders desert real estate stocks    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-29T23:56:00Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
   },
   {
    "title": "Goodman Group Joint Venture Ackland Responds to NEXTDC Board Rejection of Value Proposals - Kalkine",
@@ -266,6 +1005,32 @@
    ],
    "states": [],
    "first_seen": "2026-12-30T01:44:14Z"
+  },
+  {
+   "title": "Football Australia Opens Door to Ange Postecoglou Return - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZDNJQmlKSW45SDktckdCeEZiVlRUd1hKRWtFNF8yUFAtNkZDcUE5RWlBMUFFcXlDR0Uwd1puSmxjTG1Wai1vaG51OUNqV0JkZTRLYUhCWm9lWDJHRTJDRGpSaW5vVUZZWmtwb3VXTDg4cTQyOEJTelhWUHF1dHQxSlRJY0w4TTZrWmo3cy01MExUYmg2ZGhiNVZDSQ?oc=5",
+   "summary": "Football Australia Opens Door to Ange Postecoglou Return    JournalArta",
+   "publisher": "JournalArta",
+   "published": "2026-12-29T19:09:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Citi keeps Australia's Goodman at 'buy', sees NEXTDC partnership hopes alive despite snub - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdk9zaVVEcG5kRjBvOHVZcVBIOUhvdE02OFVmTkpPV2NPY2NBRlQ5dnBHOUw4VEJXVTFCS2JqbzJJOW1nS3pCSFVJVEppVi1Kc2lNV3pHOS1zT0tzR0M0S1FCT09mcGNxdHMyTUJRSmtnZ3hEc3JFOEw3OG1yT2ZrZWFPZGduU3ZSM3N3MEd6UlJObkYta0hBSk9RZ0FkQ2Jvb3ZYaUJIQ2xDcFUyejFnNkpSUkROUVFVU1Y1M2hIVFlDUjJ2Q2NTV2E1N29FUEhJRU9qV2FxZjdEY0ZZb1hCSGs1QURrTmE3eWZwMg?oc=5",
+   "summary": "Citi keeps Australia's Goodman at 'buy', sees NEXTDC partnership hopes alive despite snub    TradingView",
+   "publisher": "TradingView",
+   "published": "2026-12-29T18:32:29Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
   },
   {
    "title": "How Investors May Respond To Macquarie Tech Group (ASX:MAQ) 15 Year Anthropic Lease - Yahoo Finance",
@@ -505,6 +1270,18 @@
    "first_seen": "2026-12-30T01:44:14Z"
   },
   {
+   "title": "Petition · Stop the largest SA data centre from being built - Australia - Change.org",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHeldUUERsRldDNVZ2bFFuZjdXNDQ2aWVGYWk2Ylg2LTI0cVJYX2lyX3FfR0VQUnFTSG9OMmlUM25SZU1IMHVMZ1lrYkVEcHZfMHlQZG5aZmYxYnpUSGtVWmZZLWx5V2QwWU9pMnMtTTd5LW9PNzUyRnhtSDVfUQ?oc=5",
+   "summary": "Petition · Stop the largest SA data centre from being built - Australia    Change.org",
+   "publisher": "Change.org",
+   "published": "2026-12-29T06:30:15Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
    "title": "Goodman And Digital Realty Deny Control Intentions - Sharecafe",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcXJfREFpQ2pXX2RFUVNOdi1MZmdsZk5CdVAydXNTeXcxaHM0MnRtVHNtSm1mS1FsRmlnd0lFSWRpTWtfc1NXZHppLWRNYXR5ekgyRzNmSGx3a0RGQ1dFS1NjeVo4MVRrc1J0alFXLWlmYVhJOE1XQXBBMXpjRU9HUXU0dUdhU2h2NkJJUVZRb0dscFo1SkE?oc=5",
    "summary": "Goodman And Digital Realty Deny Control Intentions    Sharecafe",
@@ -570,6 +1347,21 @@
    ],
    "states": [],
    "first_seen": "2026-12-30T01:44:14Z"
+  },
+  {
+   "title": "NEXTDC rebuffs Goodman-Digital Realty proposal",
+   "link": "https://www.itnews.com.au/news/nextdc-rebuffs-goodman-digital-realty-proposal-631278?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+   "summary": "Tells them to pay up for control.",
+   "publisher": "",
+   "published": "2026-12-29T05:53:00Z",
+   "source_id": "itnews",
+   "language": "en",
+   "operators": [
+    "Digital Realty",
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
   },
   {
    "title": "Daily Wrap: Janus Shares Tumble After Battery Fire Halts Australian Operations - TradingView",
@@ -1406,6 +2198,18 @@
    "first_seen": "2026-12-29T03:18:37Z"
   },
   {
+   "title": "Eleven graphs that explain how 2026 radically transformed Australia’s economy - SMH.com.au",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcjA0dlBuVWVDWFVEVGNVb1BESXd5QUUzc2EwOG9wS3lsZUJPdWpiQkYwS1Z5ajNLQm52bkxSaHd4YldsWGxnMEtYNV9qX3FaWTE2ZF9pMFhoalNHOVMyVzN5ZF9RMWpQZ083QkthRm5YbWtGZTgycUpaZWdVdTNvQmJhOUstWGh0a3NEb21NaE1UaUNkZkdyZ2FadUVXNERQRTFkUFJjbnE4UG8taHc5RG0wZXB6UTUxMHBSZmhBWjRQekVDc0NiUTVCUDJYVmdhU1pOaQ?oc=5",
+   "summary": "Eleven graphs that explain how 2026 radically transformed Australia’s economy    SMH.com.au",
+   "publisher": "SMH.com.au",
+   "published": "2026-12-28T17:00:00Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
    "title": "Nvidia Stock Slides as Blackwell Chip Ban for China Nears, but Its $130 Billion Forecast May Limit the Damage - International Business Times Australia",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGpHTVBwaDJlbkxnbnQ2Q1ZWR1NuN3dFUHZVeDd3eWhaa0tzRWN6VUNFc0czSkpuR1VxRHhkVVpSRUkzTEgyMEctYk8zRDlURFJaRHZwUVU3Y2paTjVDWDhNTzRRQm5YTjh1OHliLTdMZTlPY1FFWWZsYTJORkFYcURmeTQtXzhMUzVWSGVBMEU?oc=5",
    "summary": "Nvidia Stock Slides as Blackwell Chip Ban for China Nears, but Its $130 Billion Forecast May Limit the Damage    International Business Times Australia",
@@ -2231,6 +3035,18 @@
    "first_seen": "2026-12-25T00:57:01Z"
   },
   {
+   "title": "Suburban data centre fight fuels engagement in politics – AAP - Michael West Media",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVXdFVElVRmVmTDk5RktDM01RU0s0d3BuM3V3aV83ME1vOHdqNFR6SHVrcTBiZVFyQXZvSkpka2ZkTEhBWWs4cWVYeUJJV2tkTXZ4emEyVVloSWl4VFRYQy11Q3V5SEx4MHZrd0VVcHJhOHlMNlUxVEplT215UmYxOGxPaVVHV1RRcDN4T1ZOMlU?oc=5",
+   "summary": "Suburban data centre fight fuels engagement in politics – AAP    Michael West Media",
+   "publisher": "Michael West Media",
+   "published": "2026-12-24T16:46:45Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
    "title": "Suburban data centre fight fuels engagement in politics - www.thesenior.com.au",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa0NSVUxOcWExdzEyZVFPTXhDQmJIQlZIejBqXy1RUE14dnl1dUplajV2cjJOSHZZUHFGNXp5bUl0d0RqV2tnbXFrMTU2NWh3ZGp3X2VoR2owSGVwTUVhaWNhR1M0R3I3MS05TW9Ec2hPcU9RWmlaeEVzOFVlVXh3WXdpd0J6a3pxNnY3bFJEeDJMNHBkY3kydl94TXQwRzEw?oc=5",
    "summary": "Suburban data centre fight fuels engagement in politics    www.thesenior.com.au",
@@ -2331,6 +3147,20 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-29T03:18:37Z"
+  },
+  {
+   "title": "Queensland Police Officers Told to Carry Only Two in RAV4s - JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdFJ4SlI1clcySFdyYktJOE5yN1Z1bWZkUE5wNUFLMTJETWw5eXNBTWFLWXpScjB2QUJ5ZlVidDJTOGtDd3lvMkoxZXhSaE81MmNkYjN5WFVueVF3WnBzdmdkVm94bV9fT0hMVjRtT29md21HMkNVVlhuak5SbVJ1MWlqM1pqUWo0TmYydnZB?oc=5",
+   "summary": "Queensland Police Officers Told to Carry Only Two in RAV4s    JournalArta",
+   "publisher": "JournalArta",
+   "published": "2026-12-24T08:42:32Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "QLD"
+   ],
+   "first_seen": "2026-12-31T01:25:23Z"
   },
   {
    "title": "Obayashi to Acquire UK's Multiplex for ¥86 Billion, Expanding Overseas Operations in Australia and Europe - finance.biggo.com",
@@ -63037,6 +63867,18 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-01T09:38:58Z"
+  },
+  {
+   "title": "RFF News, Analysis, Announcements & Results | Rural Funds Group - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ycml3RmdQYVE2NkQ4b214emNRckFDQ1pYd2JhbmVMMFh0YXM3QVJpd1RpMjEtR2ticGxKMTNvMllORTlnT28weEFORQ?oc=5",
+   "summary": "RFF News, Analysis, Announcements & Results | Rural Funds Group    AFR",
+   "publisher": "AFR",
+   "published": "2020-10-19T22:49:19Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2026-12-31T01:25:23Z"
   },
   {
    "title": "APE News, Analysis, Announcements & Results | Eagers Automotive Limited - AFR",
