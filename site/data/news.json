@@ -1,25 +1,25 @@
 {
- "fetched_at": "2027-01-01T01:44:18Z",
- "added_this_run": 47,
- "total_items": 5044,
+ "fetched_at": "2027-01-02T01:45:13Z",
+ "added_this_run": 70,
+ "total_items": 5114,
  "earliest": "2019-03-18",
  "errors": [],
  "per_source": {
   "gnews-dc-au": {
-   "in_feed": 49,
+   "in_feed": 50,
    "new": 8
   },
   "gnews-dc-au-2": {
-   "in_feed": 63,
-   "new": 16
+   "in_feed": 65,
+   "new": 11
   },
   "gnews-operators": {
    "in_feed": 100,
-   "new": 7
+   "new": 1
   },
   "gnews-grid": {
-   "in_feed": 5,
-   "new": 1
+   "in_feed": 4,
+   "new": 0
   },
   "gnews-zh": {
    "in_feed": 0,
@@ -34,13 +34,13 @@
    "new": 0
   },
   "afr": {
-   "in_feed": 65,
-   "new": 15
+   "in_feed": 99,
+   "new": 50
   }
  },
  "by_month": {
-  "2027-01": 13,
-  "2026-12": 1564,
+  "2027-01": 68,
+  "2026-12": 1575,
   "2026-11": 1708,
   "2026-10": 1569,
   "2026-09": 53,
@@ -50,12 +50,13 @@
   "2022-04": 1,
   "2021-10": 1,
   "2021-08": 1,
+  "2021-07": 1,
   "2021-06": 1,
   "2021-04": 1,
   "2021-01": 3,
   "2020-12": 7,
   "2020-11": 6,
-  "2020-10": 96,
+  "2020-10": 99,
   "2020-07": 1,
   "2019-09": 1,
   "2019-08": 1,
@@ -67,6 +68,232 @@
  },
  "note": "Append-only archive. meta.news_days_to_keep controls the site's default window, not storage.",
  "items": [
+  {
+   "title": "Energy Balance And AI Investment – Analysis - Eurasia Review",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT19PcU1DdUdvaWtPVmJnNkVxaTNwRUE3U2todUY3TGVLVmNoeE0yMjRKd3U3czVJcmlFRHlaQ3I4ak9MYVVXUFNrSkhNUElmSjI0dFVpN0tvVVVOM3JIYWpieGNwbk5hdXRWUFNJRWJFejQzeC1CTzFBcXF2MUV3VEttb2NJSlRU?oc=5",
+   "summary": "Energy Balance And AI Investment – Analysis    Eurasia Review",
+   "publisher": "Eurasia Review",
+   "published": "2027-01-02T01:02:11Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Data centre boss announces $2.4m for food relief and threatened wildlife - Region Canberra",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZDFCVHpPLWdHMGloMGtxRUlVRWNWdUllZV96b202d05NTWttS1J3RVlSNENFRDlJUE9Oa0xxZmcwM1ExbkpwT00yVzV0WGFwUGQ3TVZEaWVKWFViRXczNjZvSUVlTWZvQ0Z4M0diVUphRi1ZTHJaZFJpaG5YRTNmNEcxbnl6Z1YxZUY3elRxckFmeDJiSmNKWkltZjhqQ0RyRWRpTXRKSDNYMFVL?oc=5",
+   "summary": "Data centre boss announces $2.4m for food relief and threatened wildlife    Region Canberra",
+   "publisher": "Region Canberra",
+   "published": "2027-01-01T21:51:31Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "ACT"
+   ],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Australia Faces Growing Recession Risks as Economy Weakens - BeritaJejaring.co.id",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05NHctY09PVV84SVRybW4wZThMemlUcEp4VFdXUERjSW00OW9tdUc3VHdPOHdZdlJ6dG9Tc09YWU0zbU1JQ0tNMGk4QlhGNkFvLU9uSmpkNUh3TlJWbEZqNVdnY0JfSUYxbWp0bGhxWkxZb0E?oc=5",
+   "summary": "Australia Faces Growing Recession Risks as Economy Weakens    BeritaJejaring.co.id",
+   "publisher": "BeritaJejaring.co.id",
+   "published": "2027-01-01T08:33:21Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Residents 'overwhelmed' by giant data centre plan - Yahoo News Australia",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZUpoczh2czBSZ195NjljTEYycy1rOXgyOUhOcWtLcHpOZkJCYXl3NkdwMEFaMXBNMGNZZW15dkYxNmdWaGFNc292QzVJQS1ocWc0ekkyUU10X01DYXBhWWVqQ3MxVmxoTmM1UTI0VF9LeUp6bkVEZl9mc3pDOFYtc1lMRlVicUE?oc=5",
+   "summary": "Residents 'overwhelmed' by giant data centre plan    Yahoo News Australia",
+   "publisher": "Yahoo News Australia",
+   "published": "2027-01-01T07:29:00Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Revealed: Firmus in secret Canberra pitch - The Australian",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQaTlkeXc2Z2oyWkRtVW5ZWXNlVGRxVGdrdEU4RWZFN21RUHFJZkY2RGNzamxkNGNrcmpYempkbU5sSEcyd1JoVHkxTnVYeFZmMUloTldIckRIQjhxZmhkWWtDS3ZHR1oxNU9Ca1BvU0NtR0ZHNVppU3owSWhWb0lyaW1OWV9WcmdRY0lYUUlndWxRT0ZCOUQ4VE5LZF9xSm8xN0s3MnQ2MTFaMUIzdVQ5WnA5LVgyRWFUdkhKWjlqd1V6QnVXc2x2ajRVS2Q5X2RzY0tFZzFENVBsTlN1OWVNYjBXT1dSaVRGSC0tMFh5Z3c1RTQ2dVltZU9UbzNiZGhxWkE?oc=5",
+   "summary": "Revealed: Firmus in secret Canberra pitch    The Australian",
+   "publisher": "The Australian",
+   "published": "2027-01-01T06:04:05Z",
+   "source_id": "gnews-operators",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "ACT"
+   ],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Five data centres approved, two refused in December quarter - Certified Strategic",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNblBmaGR0TFFoS3V2ZUVTQllCOWU0VXhHZ3JFbHh0NFFneFgwNDduMHBIWElmeDJZcEo0aUZCY2RtVG1UMzFTdXUzOW1xSFBiUEk2Z3pjSkJLSHM0V2JYR1VBWFBQQ0FBSUpST05XV3FJUjBqOExYV29uMWZlMDVMdXdRdE9ZTzZ4aXZYSWVDa2dGY0xBRWc?oc=5",
+   "summary": "Five data centres approved, two refused in December quarter    Certified Strategic",
+   "publisher": "Certified Strategic",
+   "published": "2027-01-01T05:27:33Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "NEXTDC won't be 'stolen', says chair in Goodman fight - Certified Strategic",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNckJubDFCVkdRSjBiRHEwWG1QVDlwTDIwOEFBNnJ3ZVNzSkFfQkgyT2hzVkxfMnVvSVhwd0dVU09PdmItWDFIaGRXa0F4MGtUWmFVOGhXcnZ2R3paMXd1cFZYd01aUG9sNGNJczduS28ybkNqMFRreUFoX2RBUWhVeHVXX0hxZWduNGxVMkg1MFc?oc=5",
+   "summary": "NEXTDC won't be 'stolen', says chair in Goodman fight    Certified Strategic",
+   "publisher": "Certified Strategic",
+   "published": "2027-01-01T04:45:19Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [
+    "NEXTDC"
+   ],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Australian AI Cloud Sharon AI Raises $330M for Albury Data Center - Wowtale",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YWHF1M0Y5VHJrZk01czV3ejNzbkMxM0Q2Tk5MNjJscnIzUU5QeE9FQ2l3ZUdwQTdlRndRekZoWTVLcTdGbXhoeWpmUmpRenRwUGlF?oc=5",
+   "summary": "Australian AI Cloud Sharon AI Raises $330M for Albury Data Center    Wowtale",
+   "publisher": "Wowtale",
+   "published": "2027-01-01T04:33:16Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [
+    "Sharon AI"
+   ],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "ESDS Software Solution Starts Sydney GPU Cluster Operations With 8,208 GPUs - Sahi",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUTU1ZVVZNVY0MDEtN3NvVjJIU212ZnFXT3BqVEFQNl90cWR2Zno3dlRPa1E2b2RlNmNhdjhVbldQN2dGS1dyaktrU09tNUxfTVl1RFhFZDJjdm5HT2h2NXNXcHRZdzBzUTIzRVVzSkZpXzduUU5YTHJVVHcxbTFBek40OU40R28zcUJZdEQ3VHpadzhJZnBSdHRXWkV1ZENseEdV?oc=5",
+   "summary": "ESDS Software Solution Starts Sydney GPU Cluster Operations With 8,208 GPUs    Sahi",
+   "publisher": "Sahi",
+   "published": "2027-01-01T03:51:09Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "NSW"
+   ],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Oxford Innotech Bags RM14 Million Data Centre Infrastructure Orders - BusinessToday Malaysia",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLUY4bUlaVXU5VmxBV09aaTFDVlZjNWtXY0NrR1dPSGhqQm53bm56OFkzRmExbE5KN3VtbEp6V1p4b295el8wcDVvS01LQXVkd01pcDVWMFZBb0RTbzgwWHdyU1FIRlRIdEg0eWUyWXhCNThKZGxMcXJxY1hhdlljSTB3TWwtcVk5UXRKQU5lYUVuUDdMZ1NGOURnTkZTRnliek9ZbHhGYWhzaWZzeE92NGhB?oc=5",
+   "summary": "Oxford Innotech Bags RM14 Million Data Centre Infrastructure Orders    BusinessToday Malaysia",
+   "publisher": "BusinessToday Malaysia",
+   "published": "2027-01-01T03:24:18Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Data Centre Boom Revives Australian Geothermal Energy Sector - Finance News Network",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWXliUmRtanRtYkNGalhFQkpsdHpJbnB1c3M3WTJWUjlaMndITExhaFdVSTd0bzdxTmExNUxzcmdvajdiX2oxYjNvc2J6RnBqZHMwVER5UWdNdDJJVkJOa19JLXVsZm9WNjFndE4yTFVHODRaOTNMZ2ZaNWFnSzBMWA?oc=5",
+   "summary": "Data Centre Boom Revives Australian Geothermal Energy Sector    Finance News Network",
+   "publisher": "Finance News Network",
+   "published": "2027-01-01T02:21:09Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "People | Lang Hancock News, Features and Galleries | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00WmR6aU1RM21DSVd0dXRJRlpwUE5tczdVLWNNVERRQk14Sk9XUzJVSGwzMEpKMVVuNnFwUXJkaGljd3J2X3hMZHVWMW0wWVdmR2hncQ?oc=5",
+   "summary": "People | Lang Hancock News, Features and Galleries | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T02:01:20Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Sian Powell - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NMThLaU9HRmJyUmE2TEIxckxjdnEwU0ZhUjE3MFpvZkQ2T0kyQS1ITlVwMWZIZkwwWVhKT0hLN2hFWElIdmJrVXl6dnNPWUhhSDlN?oc=5",
+   "summary": "Sian Powell    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T01:57:14Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "People | Sally McManus News, Features and Galleries | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTejVnLXNOQjh1dnZYc29hZDc2bnYzSXgzQ0RacGRoV0gtYVp6T25FQ0oxX3ZyZU1SRlZLMFg4b29kbzRFbWwxbnlUOWlFRDRBV21teDhn?oc=5",
+   "summary": "People | Sally McManus News, Features and Galleries | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T01:57:14Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Topic | UEFA | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBISWRlU2prU3JURGZBSUVQaUxDWWw3VmpLOGx3eE1OczNUN21Wb1VJX3JraXhlcnViZGJpQkdCdlJWbWlTd3p4QnMycw?oc=5",
+   "summary": "Topic | UEFA | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T01:55:13Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Topic | Sustainability | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ueFBLMm5IcXMxcU5KWkhvYl9WVUN1QVVnTGF2UnlUQ3dUU1R6VzgzcnZwcmpFVXhQdEtJeEhBcGQ0VTN4bG81ZDhmQVR1SzlybVdGbnFDMnNtMHNMNXVoMzdGbklWSDg?oc=5",
+   "summary": "Topic | Sustainability | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T01:53:14Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Topic | Russia-Ukraine war | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIUnZka29BY0JQWjFMOTl5QlF0d1hUQnRvMHZMa3hJNTFEYTdpM0lsYjYzc1BsQm96bVFuMU9CNkJmQlZCWTdGMkUwall1MDRzazExRkFHZHJqNGIteFE?oc=5",
+   "summary": "Topic | Russia-Ukraine war | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T01:44:53Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Topic | Emergency services | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sVEtnd1ZzbjNZYi1fOFpFMk1zRjdGdUVFNHNseXoyUEowXzFLZDU5RWt4aGtkQi1UWjdpNXJrcEtTeUZfcS1CeGhqRHBxdy1vb1h0djg0TjdJYXV2?oc=5",
+   "summary": "Topic | Emergency services | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T01:37:54Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
   {
    "title": "Topic | Gaming & wagering | Australian Financial Review - AFR",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PX2toZmFCWEdPcHhrTTV4dEc4d01RUUZJQ1FublFXT21BaXpZLXBtYUd1TV9WbmNyZHlCbllITXJUM05LNDhwNHlPSm8xZGNtX2FiLXJfMVNLUEhqNUE?oc=5",
@@ -90,6 +317,116 @@
    "operators": [],
    "states": [],
    "first_seen": "2027-01-01T01:44:18Z"
+  },
+  {
+   "title": "Myriam Robin - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xLVRrNGtMVnhoM0l0b2p2am9JenZrVmQxNFdSdlpqWjh5QVM2MkZQdG9CS3BSV3RiVEhQcXh6eXppWTFONF9pb1gyTzI5TmVDZ0VwSw?oc=5",
+   "summary": "Myriam Robin    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T01:34:02Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "PRG News, Analysis, Announcements & Results | PRL Global Ltd - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qVWxTUGJHdXZwWVBjZ3dXR09adGx5cTljRlYtX1Z0bmRoU2dKODZVazNES2ZlV1pNZTVIdGo0ZzZPcElMT2U5Zm5Xaw?oc=5",
+   "summary": "PRG News, Analysis, Announcements & Results | PRL Global Ltd    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T01:31:13Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Topic | Manufacturing | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1WWhNekFXNVU2aXF0QXMtb3NnaGphUEVlRThqUlhhSm4wNlg4b3dyQWVRUkV1aXNRWHhSOVJSNHpVTkI3ZW0xdDF3aFFrdXVPemRmeUtR?oc=5",
+   "summary": "Topic | Manufacturing | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T01:31:13Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "People | Ken Henry News, Features and Galleries | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OVFByaE9jZGVpbHRvU1N6V0NUeFg1bGZnVEp1S3NXOVVselIyUjl3M1Q0dGhkS2d6YWpCLTdOdW81eUxwdjNQOXdQRDlOb1Y2ZnRlck1QSGlIS0lj?oc=5",
+   "summary": "People | Ken Henry News, Features and Galleries | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T01:25:15Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Topic | Melbourne Storm | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZQklxN052OFpISkkyVERMbkVScnYzZWw4RVE0M3BIUHFlYklZWlRmSTdMRlVEaElqZDd1T1JVcXVIdzRsOHNHWlZJeWZ3cjF6TjhSRU5YbHc?oc=5",
+   "summary": "Topic | Melbourne Storm | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T01:22:14Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "VIC"
+   ],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Topic | Fashion designers | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVTmhLa2R1bjdaZUd6bFhkVGFpcklZaTZxRHk4eEFyMTlqSU5BeEYyUnNTa1FtTGdHLXhBMndVSm4wUWF4U19zcTBIR195QWdZUnFtMEJtZG5nX2Nz?oc=5",
+   "summary": "Topic | Fashion designers | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T01:21:14Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Topic | Hospitals in crisis | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4ybnVzUFUyM3I2d2kxMVl2SU1aazQtbDJ4STJpZzNqSXB6YVhRdVhfdm56aWl0dDBvX2NoWGdnZkJ0aER5LTBfeGZ6XzlRVkw5ZkptWEwxR2lKbzhpQmVR?oc=5",
+   "summary": "Topic | Hospitals in crisis | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T01:19:10Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Floyd Alexander-Hunt - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FMDdOZmdTZF9XS2wza2ZValJmQnh3VHNvVWZsSlZRUEN4TjZXNk1NREhYVlBPdEhybmVfbmJsTHY3Q1Z0YmUxem9uYWxZOU1jUUNPbWVDVmhCVnJSLVNz?oc=5",
+   "summary": "Floyd Alexander-Hunt    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T01:17:10Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "PNI News, Analysis, Announcements & Results | Pinnacle Investment Management Group Limited - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BTWtWWnFtbDM2R0NTUktibmtNWTlPV1BUOW56S3JPUndaMnZlUHJ5a01ETk9jdlczdHZQQjQyc210TDlrQjBucFlwVQ?oc=5",
+   "summary": "PNI News, Analysis, Announcements & Results | Pinnacle Investment Management Group Limited    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T01:15:14Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
   },
   {
    "title": "Topic | Corporate ethics | Australian Financial Review - AFR",
@@ -176,6 +513,18 @@
    "first_seen": "2027-01-01T01:44:18Z"
   },
   {
+   "title": "Company | IFL | Insignia Financial Ltd News, Analysis, Announcements, and Results | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XUmhpUE1tY2F0c2V3aXJlcmVyTUhETDN1UUpZQTlZVHlvMzYzbGJRdmoyc1RhSGktZi1JVDRRZ3RMN1N0UTVxZW9icVl2MTk4RDRhSS1pM0NrSFlTVGlGNWtQUQ?oc=5",
+   "summary": "Company | IFL | Insignia Financial Ltd News, Analysis, Announcements, and Results | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T01:03:10Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
    "title": "Topic | Executive pay | Australian Financial Review - AFR",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92X2tJZkVXeDhjMFRLU0JxTHBZYkNELU4xU1cwbEIyTXowNGc2STlPbzNadFlaRlZWRHd2WnotaVZXVmRjbS00QXhTY2F5ekRWb3gwSk04WQ?oc=5",
    "summary": "Topic | Executive pay | Australian Financial Review    AFR",
@@ -200,6 +549,308 @@
    "first_seen": "2027-01-01T01:44:18Z"
   },
   {
+   "title": "Meg Heffron - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fYnZkNFROVXNZbFlxUHlRdGFDeFhLNjJBRWhkM1dRWkZyNER3Q0tDSjZ3TkVya3JGZFNyWm9fbDMxOWo3MmM3enhzWGQtMUpKNXlz?oc=5",
+   "summary": "Meg Heffron    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:57:37Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Topic | Sydney crime | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56YnhRaV9yQy1qMjFsdFk1ZG9oZlhkbURtaWRaek13SjMxenJ1WG5ISEtxeWQ4UGIzaWNIWTd5Qzk1RmhkZ3owTlI2UkluMXNRejAwNQ?oc=5",
+   "summary": "Topic | Sydney crime | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:53:09Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "NSW"
+   ],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Industrial and Commercial Bank of China - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE55TUlZNWNIZjI4WnJNRUVYeld1cEtGVUY1RURCVGYtMl80S292RmRqcF9QOTU2M3UtdlE2RVlHSEtLajlFekJYOWZB?oc=5",
+   "summary": "Industrial and Commercial Bank of China    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:47:11Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "QBE News, Analysis, Announcements & Results | QBE Insurance Group Limited - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5YWjFENlphelBYMV9kbjlQY1BvRFJpaGx0RkhsMTlQbW8za0tIcHhGSjBHUk9oUy1fZ3Z5RFpFMjc2OHYyTG5SelFOcw?oc=5",
+   "summary": "QBE News, Analysis, Announcements & Results | QBE Insurance Group Limited    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:45:09Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Topic | Film | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBTR3pZR3RYakRyZW9KYkdBU3BWaE0xcDk1RFBtc1N4aHppVU9scmhXcW1FMkhOaWJhTG52V3doNmFFTndHUzlhOVlB?oc=5",
+   "summary": "Topic | Film | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:45:09Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Lucy Slade - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15ZEhab2VDb1VDOGJtUXhLMmtMUzFkYzJ5Y2dpbEE4XzNCXzh0UC12M09CRWcwS0hZVUJhcDlmNzcxdFFCZGstZG1FdU1pU0Jldnc?oc=5",
+   "summary": "Lucy Slade    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:39:55Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Topic | Political expenses | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Wdm1qYlo0ZjJ4bGVETUxmNTJwMVdHQ0t5YzBvYUJQcjRrSjFPVVpfdVVNNHBtMnFMVUtHalB3MkZIUTFSTWpGbnlVSlNablJmVzF2YkhQSHU0ODBXTEE?oc=5",
+   "summary": "Topic | Political expenses | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:39:08Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Topic | AFL off-field behaviour | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RWGVsTDdnanBHd3RSd3J6WTU3NTVPV1hpS0xaMm9mNU1kdkFFR0hoYTh0ZGt1Z0dRVkd0bU1XSWdNUnlXbDFmdVJwS09CeHVWREdBWVhHSWxLSlFpczhEUFMwUDc?oc=5",
+   "summary": "Topic | AFL off-field behaviour | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:37:34Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Rachael Bolton - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EeGJsbFFHR1p5Zlg2aGsyV0ptbDRBYnpQN2Z0R1RLVlB4V0djeXdRa3ZMVWdrV3pqT2xkXzEwSTk2WF81WHBvWTFDX0JYVjJHNkNUZ093?oc=5",
+   "summary": "Rachael Bolton    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:37:19Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Iran | Latest News Headlines | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1jdzBFNU0tR0d3LVpMSnltcWpUcVpGZkZ4ZllfSXFuTGRxTlBHRVBmTlEzUUtIU0FxQlc0REl4Zmd1TjZodElNOXJ3?oc=5",
+   "summary": "Iran | Latest News Headlines | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:35:55Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "MYS News, Analysis, Announcements & Results | MyState Limited - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Pb1RlR09IUXphdGwyT3ZyMDkyak1SbjJmRTVSVkJBYXc4RWEtWk5ZTDNWdTFCZUIyUHZUOGZXdGxfTl9tYU5XcENrVQ?oc=5",
+   "summary": "MYS News, Analysis, Announcements & Results | MyState Limited    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:35:08Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Terry Pontikos - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE44bHk2SkNZLWdPY2JkM3l0RzNyOTlQYUtUSnk1NUJKS2tDMEZuTUg1bnRmcnBpaS05V3ZnZ0JvWUV4SW1lRHBtaGVQUEEtTERxUTdCbXNIcw?oc=5",
+   "summary": "Terry Pontikos    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:30:36Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "People | Chris Bowen News, Features and Galleries | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5YTVqeU55UnBqN2J4ZkZOUHhUNHM1NU8wUUxvTVBtMWktdjA2TUpDbHpEZUxISVFjNUtUVUg1VmJ6Z1RpY3pjWnl4b3ZxaWtLSlBJ?oc=5",
+   "summary": "People | Chris Bowen News, Features and Galleries | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:30:07Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Anjali Nadaradjane - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZSWVPUTdpM3hmQnRJSE10cGYzeVVPbFRHclRVSVhkQUhiRTZEQi03NXdZbGtyeVBnZGoyNTZrR0RuaGFHTXdXdWxJenY3V1NPSV81NzliMTVydnl5?oc=5",
+   "summary": "Anjali Nadaradjane    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:27:16Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Topic | Amanda Bardwell | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKR0Z5TDJLQUlxcTRIZktfWTFOMWN6NEt6Wmt4SkRneEpwd2tQMUhsOHhLLS1LdXkyTWJhVC1tWnd2bmpVQjBPMnp5akJSaUFDdVdRWklrci1Jdw?oc=5",
+   "summary": "Topic | Amanda Bardwell | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:26:18Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Topic | Stock picking | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE10VUxmb3dITHRiaFJJQ0YzZHFrOE9mS2JjVmtDMmdiNkVxbmJ0bUVWbGlPSElGSk00UGUwRmZ6VG5KY2ptejlUR01rOTBYQ2k0RUxGangzcw?oc=5",
+   "summary": "Topic | Stock picking | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:23:08Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Topic | Retirement living | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmbFJ1WHMtVzJMZFlVNmV5cHFVNG9UT09xaXJJZHFTeVgxQS1FQlNOSWRNc0ZwYThOMTdFTW9jYXVSbnMtS3pURUk4bXZlOEdqa1R3TG9kRmRlM0E?oc=5",
+   "summary": "Topic | Retirement living | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:21:14Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Alex McDermott - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0cVBFaGZhMTI2Zm9YQ1hwdmFRLUtycFB1ZnZwQXpQT3ZBcDhyMnltWG02cXY0RFlZbnZyRnpkREdIUzZnRWw1YWJOSUFaZFBreFhVN1Qtaw?oc=5",
+   "summary": "Alex McDermott    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:20:47Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Obituaries - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OSmtYYklFVUg4VDYtaUIzVHdwM3hpOFhQYlA1MklXbDlrbGNZTTMxQVZ5c2Jac21mSVlPVDZNdzZ4cU9wZmtZLWE1WDhaQmpFenc?oc=5",
+   "summary": "Obituaries    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:20:26Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Topic | Wearables | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LUld3VVZoTUJXRlluUVJtLTZ2RnV3QloydXllRE05ZGdZaHNFeEp3V0U2d1VxZ2haSE9rbl9neFUzcTRjNkJvc1ljX0ZhR0Fq?oc=5",
+   "summary": "Topic | Wearables | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:16:21Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "SXY News, Analysis, Announcements & Results | Senex Energy - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rdHVndzljTUhNcUhFM2d1Vy1QNGUtRTV0QTZzbUZqUkRlT3liV2VOVDFuM2RweUg1N01OMm8xMkVCbTh5aDFZYk9ESQ?oc=5",
+   "summary": "SXY News, Analysis, Announcements & Results | Senex Energy    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:14:53Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Topic | Body image | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xLXlZeTRFbHNiWmE3ZjQtdVhZMldfOUE1eGJRSk01dmNYT2tlUDlSTHFDMkREZDdnQmN3d0I1VUpvd3h3ZUpNakNwQ3V6RDc1UkE?oc=5",
+   "summary": "Topic | Body image | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:13:49Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Company | Bain & Company News, Analysis, Announcements and Results | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uck5ITHJmNmM4QzFzd1NzNzd2cWV2d1dtZ2R2M3h6ZWgwQUhSZlZnd0FmOEs3bnlkN3RFNUlSUFB1djFobnNBbGZyRVFrS1haQzhKRG45U20?oc=5",
+   "summary": "Company | Bain & Company News, Analysis, Announcements and Results | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:10:08Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Topic | Life insurance | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KVzVZemxRdk1JZ0czUzVsemE5eW02ZzJWZDdFNHE1ZnV0MVo2bm9aWFVJV0lCQ1pEWnFicDBfbVNiY0ptckllUVFDdHVKUWdMcDZpQlBLYw?oc=5",
+   "summary": "Topic | Life insurance | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:08:51Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Topic | Trains | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ya1VIajNOSVduTU1CNzl6ZXl3bXlGdnJjalJOSHBsZmpFaTlTZWdUTVdfazg4Z3F4WEF2ZEpVU1dManJ1c2xWSV9KWlo?oc=5",
+   "summary": "Topic | Trains | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:08:39Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
    "title": "Mark Mulligan - AFR",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxVllwUUszVXN3YmNJemN5THNmcmYtZWtzOERYeFZUTFRvMlNKVzZXUXBvRnZsOUcwbU5mRWxoTXRwWjcxVHlyd3ZHNm8zT2lMcGtDOG5B?oc=5",
    "summary": "Mark Mulligan    AFR",
@@ -212,6 +863,18 @@
    "first_seen": "2027-01-01T01:44:18Z"
   },
   {
+   "title": "Rebecca Pike - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmUXk5ZEozZmxDNTVaTlFhTnlHeEY0YXFVaVVtY0dNb2ktM0Z0cDlqTzdubTRpUEEtLVFSVWdJX0lsOWQ5dF8wbmFCbXloV2tQb2xlZw?oc=5",
+   "summary": "Rebecca Pike    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:01:37Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
    "title": "Campbell Kwan - AFR",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ha3NseDJWY1B6VUcxUld5bGpKVjNFMVFfTDc0a1BpMjhnNXNHZXBkNHV1NlFGTGhPZGtRWWVzLVVQTEc1SXhVUnNKa1FiX3ZWdHNwSXpR?oc=5",
    "summary": "Campbell Kwan    AFR",
@@ -222,6 +885,18 @@
    "operators": [],
    "states": [],
    "first_seen": "2027-01-01T01:44:18Z"
+  },
+  {
+   "title": "People | Tiger Woods News, Features and Galleries | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TUzlPZ2FMM0Y3QXlKSGlUbF9MUEhxUmVUZGgwRDBJQTExMFVFYVBOeURzSFhqODNUbU4xenhTb0YxRWJIY2U4Y3dWLVE4Z0RlNGln?oc=5",
+   "summary": "People | Tiger Woods News, Features and Galleries | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2027-01-01T00:01:00Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
   },
   {
    "title": "News | Microsoft, Google reach deals for Western US expansion; Energy firms boost data center stakes; Underwater building project draws flak - CoStar",
@@ -315,6 +990,18 @@
    "first_seen": "2027-01-01T01:44:18Z"
   },
   {
+   "title": "Convert 5 DATA to AUD — Data Center Coin to Australian Dollar Converter - CoinCodex",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBac0RORWhDOVpNRkEtZkZzcGFBUGw1OGZQMGFOY1I2YXNhc25fR25yMVZIeXFLMzhJWTF4LWFqQ0NPR1kzNURhS0Vxa00xNHJDNHNlMVVoN05uWGpodkN5bTZTLVBhbWlaMzR0Tg?oc=5",
+   "summary": "Convert 5 DATA to AUD — Data Center Coin to Australian Dollar Converter    CoinCodex",
+   "publisher": "CoinCodex",
+   "published": "2026-12-31T13:20:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
    "title": "Oxford Innotech lands RM14.1mil repeat data centre orders - NST Online",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQS01aTRzczc2d3BuLVdpQnhmR0luN3RSelZPcHVhM3pXT2hJVnFkX1VZZjJFS3FNRnFsVFBnVGhNNFY2Z0VKOERsN1dldTVFd2NHV2c4NGdZOXE4ZUpTSjViNVVPcGpMa0Nvd0hNYXU5S0ZpRnB0N3JITkFJVXByZUUtd1lyWUR0UzhQQVczVHM1TGgyZjZZMVJVTmlQV0hhVHdHOFdOVVlwRXFVNFpVdGxVd23SAboBQVVfeXFMTkJ2MHRrMmJFMHhHX2pBT1AwVk5kRFM0Q1FTSEpIQ014VGpuMksta0RYaEpBLXlZQWRFSlZsc2hhX054Zjg3RzlpOF9lNndOLTI3Mm56V2E2czY2cnhCSVI4OVVLMVNMY2p4MlFnS2lQRzFDYjZOSlRiVGcwUjNRTlhVa3FYR1c4Sk5uZzhYTFVFRW9ndDhBTEVNNWZwaEZ1M3pmVURhUWdEU1NGQlQ3SHR3Ni0yS3FsUVN3?oc=5",
    "summary": "Oxford Innotech lands RM14.1mil repeat data centre orders    NST Online",
@@ -369,6 +1056,18 @@
    "first_seen": "2027-01-01T01:44:18Z"
   },
   {
+   "title": "Battle for Australia’s Data Centre Infrastructure Intensifies - Crypto News Australia",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRXJGTVNwdW02VVZPVWQ3NXJZSUlaa2ZUTWZuMXl3RFFxSXpBQVBjSEJGTHJXVVZ2Tl93ZWZHZC1jRFZXTXl3bGUtUXFSMElTcDRIWXBkZUhEMnZVSTZBOWFEbE5sOHRHZERqMnhOaEVyUXNBWFhsMFhIREFUeFlqMThTMzktZ0FfSEgwWVRxSmpBSkFXQUFJTktrUUYyLWdG?oc=5",
+   "summary": "Battle for Australia’s Data Centre Infrastructure Intensifies    Crypto News Australia",
+   "publisher": "Crypto News Australia",
+   "published": "2026-12-31T09:10:07Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
    "title": "Sharon AI Agrees $330M Financing to Equip Albury AI Data Center Site - AI Insider",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOVdwUW5ETmJweldsZGI5QTlYVl9yaVdNUzd4THp5dU03X1BMSXVJRXBMNFNYa1pfanhPcGQyc2lvNmtydkpoNVg2bVI5OXVqcnlKamE4NUNmWEtLUk9KTkhMbjMwcklZR25zaXgxeTdmNVA3TGozRXF2c0N0SmFKU2VuNjRFVzFhbV9jbEhCXzQzaTYwdU1ZaGJob0dockRCb0hUME0yN3Y?oc=5",
    "summary": "Sharon AI Agrees $330M Financing to Equip Albury AI Data Center Site    AI Insider",
@@ -381,6 +1080,18 @@
    ],
    "states": [],
    "first_seen": "2027-01-01T01:44:18Z"
+  },
+  {
+   "title": "Australia Men and Women Qualify for LA 2028 Olympic Cricket - Dosya Haber",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVUFrWDhqNlg2dk8xY3Z1MW8tY3EyUThqUU1PMEdQUnhBblZFLTR6SzYwUC1US0Nyb3dRelRsSW9xTExGWXVGZGdfeU9veWdxOXhUcUlrajlxUjJGQ2lKTFR6WllCdmFvQm1udE91X2dEYk16c3A1cG0yMzlZZllVeC16SlpNaktXbVNWU3ZrTVBUYzZCUzNFVEtseWxiMkRxUGZHMw?oc=5",
+   "summary": "Australia Men and Women Qualify for LA 2028 Olympic Cricket    Dosya Haber",
+   "publisher": "Dosya Haber",
+   "published": "2026-12-31T08:00:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
   },
   {
    "title": "Sharon AI Ends Deals Over US Chip Rule: 27 Megawatts of Capacity Need Customers - Tech Times",
@@ -483,6 +1194,30 @@
    "first_seen": "2027-01-01T01:44:18Z"
   },
   {
+   "title": "The Fed is gearing up for a fight and is far from done with rates - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUWdCZjk0WEZ5cFVQZDBZX3Zfb05GOXh6ejltcHljOE9mb2V0NE1iaDdmbm5NNHI5cFVUUm9EZ0RLWi1NOUZIRVhmVXNORDU2VnFoUzlER3p6QmNPZlhiTE9IR25kdF90cVhoOTB6UGhJb0VaRmpNN1pmZHZVV3lTUzJRT0k1Zk9LV2M0TUhFN0ZHYTJRS19zeWVwM0dGMnFocHg2V3Jva3M1ajZfZ2xnd0h3cw?oc=5",
+   "summary": "The Fed is gearing up for a fight and is far from done with rates    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-31T00:32:00Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
+   "title": "Australia's Woolworths loses $647 million in sales to cyberattacks, recovery underway - The Star",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObGRvWk4xQ2oyYml5eWtxNXlKbWNqX3VSd1JWWW80ZlFnaV91Y3VTMkZFYzh1aF9lWklFYWNjaUVGMmw4LWlxNUJzbnRmTU9zWjBSSGliUjlKTy03TnVJUDZlYV9JYmhWcVNsN092NUQzOTdsMTRFeEpMeWF0NzVHNTBHRWdwWUFmd2dQbTFtSHVTWVlOeUkyWHF2YTVnWDJkSkl3NzZiOG5JSHJ6b3FZZmxaTnpjaGZhRHFnaFIzb0NMMlZRaGc?oc=5",
+   "summary": "Australia's Woolworths loses $647 million in sales to cyberattacks, recovery underway    The Star",
+   "publisher": "The Star",
+   "published": "2026-12-31T00:21:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
    "title": "ETF Shares Data Centre Fund (ASX:DTCR): ASX Listed Fund Draws Focus to Digital Infrastructure - Kalkine Media",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZmh2NHdCbnNld1h0NUJqVlY1bk1jVnFtbDJVQTlMY3BHcXd0bnNGZnNHcTdtWEpNODQzLVNxaFZoS3haWC1aNlZKQnVmb28zRTZrNDNSNmVpbWd0MTU3REY2bE1OVkVoV1lTSnN3VWtrSVNpMzhfS3BNZk5abVhRTzlZd3JqODBuSmhESDdnVy0yOVV0c0tGOTBsZE5ldEIySFNrbnB3MmhVUXJBR2JfLTVnd1FScXFKalBWcFBmZHQ4MkluLWFJ?oc=5",
    "summary": "ETF Shares Data Centre Fund (ASX:DTCR): ASX Listed Fund Draws Focus to Digital Infrastructure    Kalkine Media",
@@ -519,6 +1254,18 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "ASX limps out of 2026 with weakest gain in four years - AFR",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSlJrY2hGX3BsamtvLWdFekh6YzFnY1VkYThzNzc0NzdxV1FjRFdUS2FoZHhXZ1JHYTdFcVcxa2drSXFpTHJmdjdNNnlZWmp5cFhJbUYxUm5FS2VtTzl4VU8ycElGTTFqV0xidDRvcm96MUVicnN1bUdwX25XZmRBQmR2Z0Y0Y2s4TEFmbWJpZHFrUm95dzlkb1QyQXBQeHJnUGdTM2xSMA?oc=5",
+   "summary": "ASX limps out of 2026 with weakest gain in four years    AFR",
+   "publisher": "AFR",
+   "published": "2026-12-30T23:53:00Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
   },
   {
    "title": "Lendlease takes $100m hit to exit Italy development stake - AFR",
@@ -583,6 +1330,18 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Hut 8 Stock Falls 7% Even as Bitcoin Rises While AI Data Center Debt Fears Shake Crypto Miners Turned Tech - International Business Times Australia",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rS05hV3p2YUpzbnJKTXI0TWJWNG91WklNcjJ3NG1HeFFRdXZpejQzU3VxeVI0MTVRbnQ1Rkc0LWlrQVFzRVItYmM5M3lQSHBFR3VTSkcwbi1oam1KRWFjTG1hTlVGdEh5NTNfRk1XdDJGNHFTaWRWSnJzTm9aUQ?oc=5",
+   "summary": "Hut 8 Stock Falls 7% Even as Bitcoin Rises While AI Data Center Debt Fears Shake Crypto Miners Turned Tech    International Business Times Australia",
+   "publisher": "International Business Times Australia",
+   "published": "2026-12-30T22:21:15Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
   },
   {
    "title": "IREN Stock Slides 7% as $6 Billion Funding Gap Haunts Bitcoin Miner Turned AI Data Center Builder in 2026 - International Business Times Australia",
@@ -957,6 +1716,20 @@
     "VIC"
    ],
    "first_seen": "2026-12-31T01:25:23Z"
+  },
+  {
+   "title": "Melbourne's Data Centre Boom: Inside the Multibillion-Dollar Race to Build Australia's AI Infrastructure - Tech Business News",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeGJEV3l6X3dqRGhNX1RkZ3NldlB0WWFTc25uWTB6NkNYU3dYaHhIUkZfcFVBaEstYkozaHBSRXpLbXpzQ210ZkNEcUFVdHJfMDh2b0x6VTlGSmFvaXFjQmxGQkZ5SEhDWGVjUUMzSGxIWGNtVHVJX0w5ZUlyTU96T01jaG1BcmRJYUp2bGMzS2tRbDZPNmo3RG5Ja09zblFfTUxlSXNzS3ViRFlYZF9GRnRjZi1nVFo2S3BBMXVIUmtGbV9VTWQ3WElyQWUtM29remFKdg?oc=5",
+   "summary": "Melbourne's Data Centre Boom: Inside the Multibillion-Dollar Race to Build Australia's AI Infrastructure    Tech Business News",
+   "publisher": "Tech Business News",
+   "published": "2026-12-30T06:40:47Z",
+   "source_id": "gnews-dc-au",
+   "language": "en",
+   "operators": [],
+   "states": [
+    "VIC"
+   ],
+   "first_seen": "2027-01-02T01:45:13Z"
   },
   {
    "title": "BE Power says Swanbank data centre could reach 500MW - Certified Strategic",
@@ -1819,6 +2592,20 @@
    "first_seen": "2026-12-30T01:44:14Z"
   },
   {
+   "title": "Stockland (ASX:SGP) - Stock Analysis - Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZQ2JpZm5VSnkwT08zcXB5WXNmSVJLdVZucEpaVVVsWFA0R1F1NHZBQVdXMDJYV2pHVkgyS3BoQTljd1d1OVRTcXYxS1p6dzdpdzZ5SDc3endWQ3pnRXZyX2pEUXl6ZXg1YWhDcklrRjNTN0pkVWVN?oc=5",
+   "summary": "Stockland (ASX:SGP) - Stock Analysis    Simply Wall St",
+   "publisher": "Simply Wall St",
+   "published": "2026-12-29T08:00:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [
+    "Stockland"
+   ],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
    "title": "Why New Cloud DC chose Oakajee for its A$4 billion AI data centre - Certified Strategic",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdmI5R3VkLVVVZXEwV1NXb3kxdkxOSFUzenlubWZaYkNONERsYk12dUF4TXhYTDQwdWRnUzF4a0lOS0FNUTdfeFI0UFA1OXU5WUQ4YjNoV3otT09fLVE1WjVTNEVVTWlDRGNUQXhXNTBMVkQtTS1jbTc4VHluZjhobU1n?oc=5",
    "summary": "Why New Cloud DC chose Oakajee for its A$4 billion AI data centre    Certified Strategic",
@@ -1965,6 +2752,18 @@
    ],
    "states": [],
    "first_seen": "2026-12-30T01:44:14Z"
+  },
+  {
+   "title": "List of 1,938 Enterprise Infrastructure Startups in Oceania & Market Trends (Dec 2026) - Tracxn",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM2VlUVZ2WFEyTENSTGMyMVlNbG9CMFRrV1M4OEZjTzJ3aENJZzZIWTluam80RWw1bHR1d3E5RE1EVXpiVER5YmplSFotTnY3QjRUekF1d1JmQ2R0emR6SEZMQmQtTlRIYmdNbE9tNmpyM29kRnJjSzAwVzIyRGUxMHJ1M19LNlI3OGV6TEpUVExnc3ozelE0ZlhjMVRRVUdFT1ZrQ3BrZG5LM2ZaRnczWjEzakpvVlcxY2laSg?oc=5",
+   "summary": "List of 1,938 Enterprise Infrastructure Startups in Oceania & Market Trends (Dec 2026)    Tracxn",
+   "publisher": "Tracxn",
+   "published": "2026-12-29T05:00:56Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
   },
   {
    "title": "Here’s a radical thought. Why not take NextDC’s suitors at their word? - AFR",
@@ -2821,6 +3620,18 @@
    ],
    "states": [],
    "first_seen": "2026-12-29T03:18:37Z"
+  },
+  {
+   "title": "SoftBank’s $500 billion Ohio data center bet tested by unit IPO pause - Crain's Cleveland Business",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNakhlWDZnX3Uzc0hQQXg4ck5fSHpPd3cyR2tFYmM2Z0xpZ0psSVNMUnRodUVqWkdaX0tGQkVwVmNJMUdYdHJ6OEdlelg3T2FyclVJeEtQdFFUaXV4NVdXY08zNW9tbHZfR05sazhobjJOUllyWWF4dXNTbGRYd016YmVB?oc=5",
+   "summary": "SoftBank’s $500 billion Ohio data center bet tested by unit IPO pause    Crain's Cleveland Business",
+   "publisher": "Crain's Cleveland Business",
+   "published": "2026-12-28T15:03:00Z",
+   "source_id": "gnews-dc-au-2",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
   },
   {
    "title": "Top 10 MSSPs in Australia in 2026 - SOCRadar",
@@ -63228,6 +64039,18 @@
    "first_seen": "2026-11-30T02:18:43Z"
   },
   {
+   "title": "People | Ruffy Geminder News, Features and Galleries | Australian Financial Review - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15aWVFMEJLbGVQd0F4czN6SDBObERwMGQzZmlMTlViMk9keEMybGlOSFVZZ3dyQ2JUaG1GcDMxMTFWYS01RGt2azFLUzdrUVpwbEFxSC1rdw?oc=5",
+   "summary": "People | Ruffy Geminder News, Features and Galleries | Australian Financial Review    AFR",
+   "publisher": "AFR",
+   "published": "2021-07-07T21:49:29Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
    "title": "People | Ann Sherry News, Features and Galleries | Australian Financial Review - AFR",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BYjlXUlVNX1RvdWc1RUlHSVdtU1VRS0xaQ1pLYnlfZzVSbzVfekZvWFFhdVM2SndVVkNqWEhvVzloSGhMal9nbWdNR1c3WUt6WTlWYWdYT21GRWIybVE?oc=5",
    "summary": "People | Ann Sherry News, Features and Galleries | Australian Financial Review    AFR",
@@ -63828,6 +64651,18 @@
    "first_seen": "2026-10-12T07:22:17Z"
   },
   {
+   "title": "PPS News, Analysis, Announcements & Results | Praemium Limited - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yQm53QkdKc3NYalhDSUVQQ3ZqWUw2dVhBcTJiUk93Z3N3RkRjdzZhRDRxdWFjWXQtZ09EZGZIenEyQUlzV20yU3pJYw?oc=5",
+   "summary": "PPS News, Analysis, Announcements & Results | Praemium Limited    AFR",
+   "publisher": "AFR",
+   "published": "2020-10-20T03:08:03Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
    "title": "NAN News, Analysis, Announcements & Results | Nanosonics Limited - AFR",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxT2U3a1QxOGtlMzZNSlBxMTZvOEF3cGs1ZURzMF9XQUhjT1ZRQWFpbXdJYnB5U3hVelFPcXZ3cDg4TVIxMGNnVHFoRQ?oc=5",
    "summary": "NAN News, Analysis, Announcements & Results | Nanosonics Limited    AFR",
@@ -64200,6 +65035,18 @@
    "first_seen": "2026-11-03T02:42:32Z"
   },
   {
+   "title": "EML News, Analysis, Announcements & Results | EML Payments Limited - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4Z3ZPbl8xZFlzWFM3dFZJQkFEYUx1eEVXRTNuV05MaWNwMnhnYk8tZERvT3piWVpONGZmTVhaMlBTa3FDX3JQRjRTQQ?oc=5",
+   "summary": "EML News, Analysis, Announcements & Results | EML Payments Limited    AFR",
+   "publisher": "AFR",
+   "published": "2020-10-20T00:19:49Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
+  },
+  {
    "title": "PRU News, Analysis, Announcements & Results | Perseus Mining Limited - AFR",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSc2VpbFMxYllGUkpkNWw3Z1RlTUJDMmpEaHFPSDBsd0dyUTM5bHdndENvc0lvSUt3S1lIeDYzekY4bW80TnFBamdqTQ?oc=5",
    "summary": "PRU News, Analysis, Announcements & Results | Perseus Mining Limited    AFR",
@@ -64222,6 +65069,18 @@
    "operators": [],
    "states": [],
    "first_seen": "2026-12-22T02:28:15Z"
+  },
+  {
+   "title": "CTP News, Analysis, Announcements & Results | Central Petroleum Limited - AFR",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlSFA0YllXSjd4QnFfc2hsVUtmWXgxNXRudXZiN0hGclBobXFuZ1JoQ0RDY19fWHB3NlB4bllJVWFheWZncUM0OWRTRQ?oc=5",
+   "summary": "CTP News, Analysis, Announcements & Results | Central Petroleum Limited    AFR",
+   "publisher": "AFR",
+   "published": "2020-10-20T00:13:46Z",
+   "source_id": "afr",
+   "language": "en",
+   "operators": [],
+   "states": [],
+   "first_seen": "2027-01-02T01:45:13Z"
   },
   {
    "title": "DJW News, Analysis, Announcements & Results | Djerriwarrh Investments Limited - AFR",
